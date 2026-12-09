@@ -1,0 +1,271 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T07:49:40Z",
+  "seconds": 112.1,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.199692,
+  "sets": [
+    {
+      "set_id": "05-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/05-spring-advanced-junior.pdf",
+      "seconds": 29.5
+    },
+    {
+      "set_id": "09-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/09-spring-basic-junior.pdf",
+      "seconds": 23.7
+    },
+    {
+      "set_id": "12-fall-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/12-fall-basic-junior.pdf",
+      "seconds": 21.4
+    },
+    {
+      "set_id": "16-spring-basic-junior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 4: no point value found"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "20-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/20-spring-advanced-junior.pdf",
+      "seconds": 40.7
+    },
+    {
+      "set_id": "24-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/24-spring-advanced-junior.pdf",
+      "seconds": 36.3
+    },
+    {
+      "set_id": "27-fall-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/27-fall-basic-junior.pdf",
+      "seconds": 22.3
+    },
+    {
+      "set_id": "30-spring-basic-junior",
+      "status": "error",
+      "problems": [
+        "RenderError: LaTeX failed: (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def)\nNo file 30-spring-basic-junior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(umsa.fd) (umsb.fd)\n! Double superscript.\nl.33 ...must be inserted into the expression $7^7^\n                                                  7^7^7^7^7$ to specify the ...\nNo pages of output.\nTranscript written on 30-spring-basic-junior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 96, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 69, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 349, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen), render_dir, set_id)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: LaTeX failed: (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def)\nNo file 30-spring-basic-junior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(umsa.fd) (umsb.fd)\n! Double superscript.\nl.33 ...must be inserted into the expression $7^7^\n                                                  7^7^7^7^7$ to specify the ...\nNo pages of output.\nTranscript written on 30-spring-basic-junior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n\n"
+    },
+    {
+      "set_id": "32-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/32-spring-advanced-junior.pdf",
+      "seconds": 33.4
+    },
+    {
+      "set_id": "34-fall-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/34-fall-basic-junior.pdf",
+      "seconds": 37.1
+    },
+    {
+      "set_id": "36-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/36-spring-advanced-junior.pdf",
+      "seconds": 35.1
+    },
+    {
+      "set_id": "05-spring-advanced-senior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "underlined symbol 'Примечание 1:' in the source: its meaning is not converted; check the original",
+        "underlined symbol 'Примечание 2:' in the source: its meaning is not converted; check the original"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "09-spring-basic-senior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem numbers are not 1..N: [1, 2, 2, 3, 3, 4]",
+        "problem 2: no author found",
+        "problem 4: no author found",
+        "problem 2: heading says (Москва); check whether this is a regional alternative",
+        "problem 2: heading says (Кроме Москвы); check whether this is a regional alternative",
+        "problem 3: heading says (Москва); check whether this is a regional alternative",
+        "problem 3: heading says (Кроме Москвы); check whether this is a regional alternative",
+        "problem count 6 differs from inventory count 4"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "12-fall-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/basic/12-fall-basic-senior.pdf",
+      "seconds": 19.1
+    },
+    {
+      "set_id": "16-spring-basic-senior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 3: no point value found"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "20-spring-advanced-senior",
+      "status": "error",
+      "problems": [
+        "RenderError: unknown scoring rule, add its translation to SCORING_NOTES: 'Итог подводится по трем задачам, по которым достигнуты наилучшие результаты; очки за пункты одной задачи суммируются.'"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 96, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 69, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 349, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen), render_dir, set_id)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: unknown scoring rule, add its translation to SCORING_NOTES: 'Итог подводится по трем задачам, по которым достигнуты наилучшие результаты; очки за пункты одной задачи суммируются.'\n"
+    },
+    {
+      "set_id": "24-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/24-spring-advanced-senior.pdf",
+      "seconds": 39.6
+    },
+    {
+      "set_id": "27-fall-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        3
+      ],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the page mentions a solution, hint or answer",
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/senior/basic/27-fall-basic-senior.pdf",
+      "seconds": 19.0
+    },
+    {
+      "set_id": "30-spring-basic-senior",
+      "status": "error",
+      "problems": [
+        "RenderError: LaTeX failed: (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def)\nNo file 30-spring-basic-senior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(umsa.fd) (umsb.fd)\n! Double superscript.\nl.30 ...must be inserted into the expression $7^7^\n                                                  7^7^7^7^7$ to specify the ...\nNo pages of output.\nTranscript written on 30-spring-basic-senior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 96, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 69, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 349, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen), render_dir, set_id)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: LaTeX failed: (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def)\nNo file 30-spring-basic-senior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(umsa.fd) (umsb.fd)\n! Double superscript.\nl.30 ...must be inserted into the expression $7^7^\n                                                  7^7^7^7^7$ to specify the ...\nNo pages of output.\nTranscript written on 30-spring-basic-senior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n\n"
+    },
+    {
+      "set_id": "32-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        1,
+        6
+      ],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/senior/advanced/32-spring-advanced-senior.pdf",
+      "seconds": 53.7
+    },
+    {
+      "set_id": "34-fall-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/basic/34-fall-basic-senior.pdf",
+      "seconds": 27.2
+    },
+    {
+      "set_id": "36-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        1,
+        4
+      ],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/36-spring-advanced-senior.pdf",
+      "seconds": 24.7
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "set_id": "24-spring-advanced-junior",
+  "output_path": "pilot/junior/advanced/24-spring-advanced-junior.pdf",
+  "output_sha256": "9d5a5e381e86191d07960d586872f77533dc45606f1c0d39a6b95d227de32968",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 6,
+  "title": "Tournament of Towns - 24th Tournament 2002-2003 - Spring Round - Advanced Paper (A-level), Junior: Grades 8–9 - 2 March 2003",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/24/index.php#turnir24vom",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/24-spring-advanced-junior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "46456ade60533d43",
+    "cached": true
+  },
+  "meaning_flags": []
+}

@@ -1,0 +1,35 @@
+{
+  "set_id": "02-single-advanced-senior",
+  "output_path": "pilot/senior/advanced/02-single-advanced-senior.pdf",
+  "output_sha256": "867fbf47f9eba270e672dcca0399283aac5501210b5a8914c05ed7df8173298e",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 2nd Tournament 1980-1981 - Advanced Paper (A-level), Senior: Grades 9–10",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/02/index.php#s",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/02-single-advanced-senior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "7ba1fc8eb46ff9aa",
+    "cached": true
+  },
+  "meaning_flags": []
+}

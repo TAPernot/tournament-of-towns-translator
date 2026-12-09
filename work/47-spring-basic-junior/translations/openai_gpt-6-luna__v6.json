@@ -1,0 +1,65 @@
+{
+  "set_id": "47-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "c3fd79bd1be425d0",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "35226cfb928a8555",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Kolya wrote the number $111\\ldots111$ (60 ones) on the board. Olya chose some 30 consecutive ones and replaced each of them with an 8. Prove that the resulting 60-digit number is divisible by $999\\ldots999$ (30 nines).",
+        "author_en": "Mikhail Murashkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A teacher gave 30 pupils a test with 10 questions, each of which has exactly one correct answer. Each pupil answered five questions correctly and got five wrong. It turned out that no two pupils gave the same incorrect answer to the same question. What is the smallest number of papers that must be looked at to guarantee that we can choose 5 questions and state the correct answer to each of them?",
+        "author_en": "Tatyana Kazitsyna",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There are 7 discs inside rectangle $ABCD$. Two discs of radius 2 touch each other and side $BC$, with one of them also touching side $AB$ and the other touching diagonal $AC$. The other 5 discs have radius 1 and all touch side $AD$, forming a chain: neighbouring discs touch each other, with one of the end discs in the chain also touching side $CD$, and the other touching diagonal $AC$. Find the side lengths of rectangle $ABCD$.",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "There is a box in each cell of an $N \\times N$ board. A prize is inside one of them. An empty box weighs 100 grams, and the box containing the prize weighs as much as all the boxes in the cells that share a side with it combined. The host has a two-pan balance with no weights; any number of boxes can be placed on each pan. For one attempt, you can tell the host which boxes to put on each pan (and which boxes not to weigh), and the host will report the result: whether the balance is in equilibrium, and if not, which pan is heavier. What is the smallest number of attempts in which you can be guaranteed to find how much the prize weighs, if\n(a) $N = 4$;\n(b) $N = 7$?\n(It is not necessary to find out which particular box contains the prize.)",
+        "author_en": "Mikhail Evdokimov, Aleksandr Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "At a sports parade, 2026 athletes lined up in a circle, numbered consecutively from 1 to 2026 clockwise. Each athlete was looking at either the neighbour on their right or the neighbour on their left. It is known that exactly 100 pairs of neighbours were looking at each other. Then every athlete with an even number turned around and is now looking at their other neighbour. How many pairs of neighbours are now looking at each other?",
+        "author_en": "Lyudmila Smirnova",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

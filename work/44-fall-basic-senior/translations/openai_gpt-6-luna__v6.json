@@ -1,0 +1,65 @@
+{
+  "set_id": "44-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "aa38839c5eed166e",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "2ee2435677f83676",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/44/fall-44-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "What is the largest positive integer $m$ for which $m! \\cdot 2022!$ is the factorial of a positive integer?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A large circle is inscribed in a rhombus, and each of two smaller circles touches two sides of the rhombus and the large circle, as in the figure on the right. Four dashed lines were drawn through the points where the circles touch the sides of the rhombus, as shown. Prove that they form a square.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "2022 points are marked on a line so that every two neighbouring points are at the same distance from each other. Half of the points are coloured red, and the other half are coloured blue. Can the sum of the lengths of all segments whose left endpoint is red and whose right endpoint is blue be equal to the sum of the lengths of all segments whose left endpoint is blue and whose right endpoint is red? (The endpoints of the segments considered do not have to be neighbouring marked points.)",
+        "author_en": "Aleksandr Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "An acute, non-isosceles triangle is given. In one move, one of the triangles obtained so far may be cut along a median into two triangles. Can all the triangles become isosceles after several moves?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A $2N \\times 2N$ board is covered with non-overlapping $1 \\times 2$ dominoes. A lame rook moved across the board, visiting each square exactly once (each move of the lame rook is to a square sharing a side with the current one). Call a move longitudinal if it is a move from one square of a domino to another square of the same domino. What is the\n(a) greatest possible number;\n(b) smallest possible number\nof longitudinal moves?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

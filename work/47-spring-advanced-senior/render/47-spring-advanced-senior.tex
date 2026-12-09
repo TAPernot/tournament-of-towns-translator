@@ -1,0 +1,55 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,bottom=3.2cm,footskip=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\hypersetup{pdftitle={Tournament of Towns - 47th Tournament 2025-2026 - Spring Round - Advanced Paper (A-level), Senior: Grades 10–11 - 15 March 2026}, pdfsubject={Unofficial English translation of https://www.turgor.ru/problems/47/vs-47-sl-avt.pdf},
+  pdfauthor={}, pdfcreator={tot-archive-agent}, pdfkeywords={}, colorlinks=true, urlcolor=black}
+% The disclosure sits at the foot of every page, so it can't spill onto a page of its own.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\parbox[t]{0.86\textwidth}{\scriptsize Unofficial English translation of the Russian original,
+  \url{https://www.turgor.ru/problems/47/vs-47-sl-avt.pdf}. Problem text, authors and notes translated by a language model (openai/gpt-6-luna, prompt v6) and checked
+  automatically; numbers, points, dates and the scoring rule are taken from the source by code. Solutions are not included. Diagrams are copied from the Russian original.}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\problem}[2]{\par\bigskip\textbf{#1.}\ \textit{#2}\ }
+\renewcommand{\author}[1]{\par\hfill\textit{#1}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Tournament of Towns}\\[3pt]
+47th Tournament, 2025–2026\\
+Spring Round --- 15 March 2026\\[3pt]
+{\large\bfseries Advanced Paper (A-level), Senior: Grades 10–11}
+\end{center}
+\begin{center}\itshape The final score is based on the three problems with the best results.\end{center}
+\problem{1}{[4 points]}
+Each face of a regular octahedron (see figure) is divided along its midlines into equilateral triangles (32 identical small equilateral triangles in total). What is the greatest number of these triangles that can be coloured so that no two coloured triangles have a common vertex?
+\par\smallskip{\centering\includegraphics[width=61pt]{figure-1.pdf}\par}\smallskip
+
+\author{Mikhail Evdokimov}
+\problem{2}{[5 points]}
+There are two hundred balls in one hundred colours, two balls of each colour. The host has distributed them arbitrarily among one hundred boxes, with two balls in each box; the player does not know which balls are where. On each turn, the player points to any two boxes, after which the host, without the player noticing, chooses one ball from each of these boxes and swaps them. If at some point each box contains balls of different colours, the player wins a prize. Can the player act so as to guarantee winning a prize, no matter how the host swaps the balls?
+\author{Nikolai Chernyatyev}
+\problem{3}{[6 points]}
+In a convex quadrilateral $ABCD$, the sides $AB$ and $BC$ are equal, and $L$ is the intersection point of its diagonals. The circumcircle of triangle $ABD$ meets the side $BC$ at $Y$, and the circumcircle of triangle $BCD$ meets the side $AB$ at $X$. Prove that the angles $\angle XLA$ and $\angle YLC$ are equal.
+\author{Fyodor Nilov}
+\problem{4}{[9 points]}
+A set of $k$ consecutive positive integers is called unsuccessful if it is impossible to choose a prime divisor of each of these integers so that no two of the chosen divisors are the same. Is the number of unsuccessful sets of $k$ consecutive positive integers finite for every positive integer $k$?
+\author{Yuri Bogomolov, Aleksandr Terteryan}
+\problem{5}{[10 points]}
+Does there exist a convex pentagon with the following property: for every point on its boundary, there is a square inscribed in the pentagon for which that point is one of the vertices? (A square is considered inscribed if all its vertices lie on the boundary of the pentagon.)
+\author{Egor Morozov}
+\problem{6}{[10 points]}
+There are $2n$ rooks on a $2n\times 2n$ chessboard ($n$ is a positive integer). Prove that one can choose either $n$ rows or $n$ columns and remove all the rooks in the chosen rows or columns so that the remaining rooks do not attack one another.
+\author{Vitaly Gribennik, Mikhail Savvateev}
+\problem{7}{[12 points]}
+Petya has thought of a polynomial $P(x)$ with real coefficients. On each turn, Vasya can name any polynomial $Q(x)$ with real coefficients, and Petya must reply with: • whether the maximum value of $P+Q$ is attained and, if so, what that value is; • whether the minimum value of $P+Q$ is attained and, if so, what that value is. Prove that Vasya can ask questions one after another so that at some point he stops asking them and names a number $t$ such that $|P(2026)-t|<10^{-100}$.
+\author{Leonid Shatunov}
+
+
+\end{document}

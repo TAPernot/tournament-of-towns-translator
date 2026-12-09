@@ -1,0 +1,79 @@
+{
+  "set_id": "30-fall-advanced-junior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "7ac907d2d18c275a",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0030356,
+    "request_hash": "42a96e307fc65bd3",
+    "cached": false
+  },
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2008F_JAproblems.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "100 non-attacking queens are placed on a 100×100 chessboard. Prove that there is at least one queen in each 50×50 corner square.",
+        "author_en": "A. Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are 4 weights, each weighing an integer number of grams. There is a balance scale with a pointer that shows which of the two pans has more mass and by how many grams. Is it possible to find out the weight of each stone in 4 weighings, if in one of these weighings the scale can be wrong by 1 gram?",
+        "author_en": "D. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Seryozha drew a triangle $ABC$ and drew a median $AD$ in it. Then he told Ilya the length of the median $AD$ and the length of the side $AC$ in this triangle. Based on this data, Ilya proved the statement: angle $CAB$ is obtuse, and angle $DAB$ is acute. Find the ratio $AD/AC$ (and prove Ilya's statement for any triangle with such a ratio).",
+        "author_en": "I. Bogdanov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Baron Munchausen said that he has a map of the country of Oz with five towns. Every two towns are connected by a road that does not pass through other towns. Each road on the map intersects no more than one other road (and no more than once). The roads are marked yellow or red (by the colour of the bricks they are paved with), and when walking around each town (along its perimeter), the colours of the roads leading out of it alternate. Can the Baron's words be true?",
+        "author_en": "A. Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Given positive numbers $a_1, a_2, \\dots, a_n$. It is known that $a_1 + a_2 + \\dots + a_n \\le \\frac{1}{2}$. Prove that $(1 + a_1) \\cdot (1 + a_2) \\cdot \\dots \\cdot (1 + a_n) < 2$.",
+        "author_en": "S. Slobodnik",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "On the sides $AC$ and $BC$ of a non-isosceles triangle $ABC$, isosceles triangles $AB'C$ and $CA'B$ are constructed externally, with equal base angles $\\varphi$. The perpendicular drawn from vertex $C$ to segment $A'B'$ intersects the perpendicular bisector of segment $AB$ at point $C_1$. Find angle $AC_1B$.",
+        "author_en": "A. Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "In an infinite sequence $a_1, a_2, a_3, \\dots$, the number $a_1$ is 1, and each subsequent number $a_n$ is constructed from the previous $a_{n-1}$ by the rule: if the largest odd divisor of the number $n$ has a remainder of 1 when divided by 4, then $a_n = a_{n-1} + 1$; if the remainder is 3, then $a_n = a_{n-1} - 1$. Prove that in this sequence\n(a) the number 1 appears infinitely many times;\n(b) every positive integer appears infinitely many times.\n(Here are the first terms of this sequence: 1, 2, 1, 2, 3, 2, 1, 2, 3, 4, 3, \\dots)",
+        "author_en": "A. Zaslavsky",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

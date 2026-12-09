@@ -1,0 +1,65 @@
+{
+  "set_id": "45-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "54a4d4888dbff9ad",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "7ab5369acb43289c",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "If Vasya divides a pie or a piece of pie into two parts, he always makes them equal in mass. But if he divides it into more parts, he may make them any way he likes, but they must all have different masses. After several such divisions, Vasya cut the pie into 17 pieces. Could all the pieces have been equal in mass? (The pieces cannot be combined.)",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "An $8 \\times 8$ chessboard was repainted in several colours (each square in one colour). It turned out that if two squares are diagonal neighbours or are a knight’s move apart, they must be different colours. What is the smallest number of colours that could have been used?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Five equilateral triangles are arranged as shown below. The three large triangles are congruent to each other, and the two small triangles are also congruent to each other. Find the angles of triangle $ABC$.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Two pirates divide 25 gold coins of different denominations, laid out in a $5 \\times 5$ square. The pirates take turns taking one coin from the edge (a coin can be taken if there is no other coin to its left, right, below or above it). Is it true that the first pirate can always play in such a way as to guarantee that he gets at least half of the total loot?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are $N$ boas, and their mouths are of sizes 1 cm, 2 cm, ..., $N$ cm. Each boa can swallow an apple of any diameter (in cm) that does not exceed the size of its mouth. But it is impossible to tell from their appearance which boa has which mouth size. In the evening, the keeper can give each boa as many apples of whatever sizes he likes as he wishes, and during the night each boa will swallow all the apples that fit into its mouth. What is the minimum total number of apples the keeper must give the boas in the evening so that in the morning he can determine with certainty, from the result, the size of each boa’s mouth?",
+        "author_en": "Tatyana Kazitsyna",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

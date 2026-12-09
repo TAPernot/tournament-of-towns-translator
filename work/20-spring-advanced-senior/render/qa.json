@@ -1,0 +1,34 @@
+{
+  "set_id": "20-spring-advanced-senior",
+  "output_path": "pilot/senior/advanced/20-spring-advanced-senior.pdf",
+  "output_sha256": "44e622fd888ed5dbfc0ccc045e807a78387c7ad8b02a1b8dbc394630c8da440c",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 6,
+  "title": "Tournament of Towns - 20th Tournament 1998-1999 - Spring Round - Advanced Paper (A-level), Senior: Grades 10–11 - 28 February 1999",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/20/index.php#turnir20vos",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/20-spring-advanced-senior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "fd778506d3f46f02",
+    "cached": true
+  },
+  "meaning_flags": []
+}

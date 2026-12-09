@@ -1,0 +1,67 @@
+{
+  "set_id": "05-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "028432b44ff85bf1",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 5: translator note: The source appears to misspell the Russian word for “natural” as атуральных; this is reflected in “atural” in the translation."
+  ],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "d97f5ed36f62a9c7",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "An infinite square grid with cells of side length 1 is given. The distance between two cells is defined as the length of the shortest path a rook can take from one cell to the other (the path of the rook’s centre is considered). What is the smallest number of colours needed to colour the board (each cell is coloured with one colour) so that any two cells at distance 6 are always coloured differently? Give a colouring and prove that fewer colours do not suffice.",
+        "author_en": "A. G. Pechkovsky, I. V. Itenberg",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "At a dancing lesson, 15 boys and 15 girls lined up in two parallel columns, forming 15 pairs. For each pair, the difference between the boy’s and the girl’s heights was measured (the difference is taken in absolute value, that is, the smaller height is subtracted from the larger one). The greatest difference was 10 cm. On another occasion, before forming the pairs, each column was first arranged in order of height. Prove that the greatest difference will be no more than 10 cm.",
+        "author_en": "A. G. Pechkovsky",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Consider the $4(N-1)$ boundary cells of an $N \\times N$ table. The consecutive $4(N-1)$ integers (not necessarily positive) must be written in these cells so that the sum of the numbers at the vertices of any rectangle whose sides are parallel to the diagonals of the table, including “degenerate” rectangles—the diagonals—is always the same number (for rectangles, 4 numbers are added; for diagonals, 2 numbers are added). Is this possible? Consider the cases:\n(a) $N=3$;\n(b) $N=4$;\n(c) $N=5$.",
+        "author_en": "V. Boltyansky",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Cut an isosceles right-angled triangle into several triangles similar to it, so that no two of them are the same size.",
+        "author_en": "A. Savkin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Prove that there are infinitely many pairs of consecutive atural numbers such that every prime factor in the factorisation of each number occurs to at least the second power. Examples of such pairs of numbers are $(8,9)$ and $(288,289)$.",
+        "author_en": "A. Andzhans",
+        "translator_note": "The source appears to misspell the Russian word for “natural” as атуральных; this is reflected in “atural” in the translation."
+      }
+    ],
+    "notes_en": ""
+  }
+}

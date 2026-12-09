@@ -1,0 +1,21 @@
+{
+  "set_id": "04-round1-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v1",
+  "figures": [
+    "1 image(s) in the HTML source",
+    "problem 2 refers to a figure ('рисун')"
+  ],
+  "diagrams": [
+    {
+      "number": 2,
+      "kind": "diagram",
+      "description": "Two diamond-shaped arrangements of edges: $A,B,C,D$ on the left and $M,F,G,E$ on the right. The left and right arrangements are joined by long horizontal edges $AM$ and $DE$."
+    }
+  ],
+  "problems": [],
+  "request_hash": "d313746588ec82da",
+  "cost_usd": 0.0,
+  "cached": true,
+  "fake": false
+}

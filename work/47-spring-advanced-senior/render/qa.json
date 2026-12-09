@@ -1,0 +1,38 @@
+{
+  "set_id": "47-spring-advanced-senior",
+  "output_path": "pilot/senior/advanced/47-spring-advanced-senior.pdf",
+  "output_sha256": "f9d8cc1a6284bc6e4c4855fdb0008724ce18eaa7e7501287197fe6ff330f2225",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 47th Tournament 2025-2026 - Spring Round - Advanced Paper (A-level), Senior: Grades 10–11 - 15 March 2026",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/47/vs-47-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/47-spring-advanced-senior/render/page-1.png",
+    "work/47-spring-advanced-senior/render/page-2.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "80dd75c8a12b1564",
+    "cached": true
+  },
+  "meaning_flags": []
+}

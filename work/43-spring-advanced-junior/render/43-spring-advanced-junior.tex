@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,bottom=3.2cm,footskip=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\hypersetup{pdftitle={Tournament of Towns - 43rd Tournament 2021-2022 - Spring Round - Advanced Paper (A-level), Junior: Grades 8–9 - 2022}, pdfsubject={Unofficial English translation of https://www.turgor.ru/problems/43/vs-43-sl-avt.pdf},
+  pdfauthor={}, pdfcreator={tot-archive-agent}, pdfkeywords={}, colorlinks=true, urlcolor=black}
+% The disclosure sits at the foot of every page, so it can't spill onto a page of its own.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\parbox[t]{0.86\textwidth}{\scriptsize Unofficial English translation of the Russian original,
+  \url{https://www.turgor.ru/problems/43/vs-43-sl-avt.pdf}. Problem text, authors and notes translated by a language model (openai/gpt-6-luna, prompt v6) and checked
+  automatically; numbers, points, dates and the scoring rule are taken from the source by code. Solutions are not included. Diagrams are copied from the Russian original.}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\problem}[2]{\par\bigskip\textbf{#1.}\ \textit{#2}\ }
+\renewcommand{\author}[1]{\par\hfill\textit{#1}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Tournament of Towns}\\[3pt]
+43rd Tournament, 2021–2022\\
+Spring Round --- 2022\\[3pt]
+{\large\bfseries Advanced Paper (A-level), Junior: Grades 8–9}
+\end{center}
+\begin{center}\itshape The final score is based on the three problems with the best results; points for parts of the same problem are added together.\end{center}
+\problem{1}{[4 points]}
+Find the largest positive integer $n$ with the following property: for every prime number $p$ greater than 2 and less than $n$, the difference $n-p$ is also prime.
+\author{Igor Akulich}
+\problem{2}{[7 points]}
+Prove that three copies of half the size can be cut out of any convex quadrilateral. (In each copy, the corresponding angles are equal to those of the original, and the corresponding sides are half the length of those of the original.)
+\author{Aleksandr Yuran}
+\problem{3}{[7 points]}
+For each of the nine positive integers $n, 2n, 3n, \ldots, 9n$, the leftmost digit in its decimal representation was written on the board. The number $n$ was chosen so that the number of different digits among the nine digits written down was as small as possible. What is this number?
+\author{Alexey Tolpygo}
+\problem{4}{[10 points: (a) 5, (b) 5]}
+Several cells (not necessarily neighbouring ones) in a white $100 \times 100$ grid are coloured black. In every row or column that contains black cells, their number is odd, so one of the cells is the middle one by count. All black cells that are in the middle of their rows lie in different columns. All black cells that are in the middle of their columns lie in different rows. \\
+(a) Prove that there is a cell that is in the middle of both its row and its column. \\
+(b) Must every cell that is in the middle of its row also be in the middle of its column?
+\author{Boris Frenkin}
+\problem{5}{[10 points]}
+Two triangles intersect in a hexagon, which cuts off six small triangles from them. The radii of the inscribed circles of these six triangles are equal. Prove that the radii of the inscribed circles of the two original triangles are also equal.
+\par\smallskip{\centering\includegraphics[width=97pt]{figure-1.pdf}\par}\smallskip
+
+\author{Andrey Kushnir}
+\problem{6}{[10 points]}
+7 gold, 7 silver and 7 bronze medals were made for a tournament. All medals made of the same metal must weigh the same, and medals made of different metals must have different masses. But one of all the medals turned out to be non-standard—it had an incorrect mass. A non-standard gold medal can weigh only less than a standard gold medal, a bronze one only more than a standard bronze medal, while a silver one may differ in weight from a standard silver medal in either direction. Is it possible to find the non-standard medal in three weighings on a balance with pans, without weights?
+\author{Aleksandr Gribalko}
+\problem{7}{[12 points]}
+A convex polygon $M$ is drawn in the plane, and a prime number $p$ is given. It turns out that there are exactly $p$ ways to partition polygon $M$ into equilateral triangles with side length 1 and squares with side length 1. Prove that the length of one of the sides of polygon $M$ is $p-1$.
+\author{Nikolay Belukhov}
+
+
+\end{document}

@@ -1,0 +1,78 @@
+{
+  "set_id": "36-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "615391f84a2b3a78",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "1d1b8ac5980ae549",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Is it possible to colour the faces of a cube in three colours so that each colour is present, but faces of all three colours cannot be seen at the same time from any viewpoint? (At any one time, only three faces with a common vertex can be seen.)",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Points $K$ and $L$ are marked on side $AB$ of triangle $ABC$ so that $KL = BC$ and $AK = LB$. Prove that segment $KL$ subtends a right angle at the midpoint $M$ of side $AC$.",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Petya added 10 consecutive powers of 2, starting with some power, and Vasya added some number of consecutive positive integers, starting with 1. Could they have obtained the same result?",
+        "author_en": "N. I. Avilov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "What is the smallest number of squares into which a 15-step staircase (see figure) can be cut? Cuts may be made only along the cell boundaries.",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are $2n+1$ numbers ($n$ is a positive integer), among which one number is equal to 0, two numbers are equal to 1, two numbers are equal to 2, . . . , and two numbers are equal to $n$. For which values of $n$ can these numbers be written in a row so that, for every positive integer $m$ from 1 to $n$, exactly $m$ other numbers are placed between the two numbers equal to $m$?",
+        "author_en": "I. F. Akulich",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/36-spring-basic-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "615391f84a2b3a78",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "1d1b8ac5980ae549"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

@@ -1,0 +1,40 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:58:32Z",
+  "seconds": 72.7,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.248481,
+  "sets": [
+    {
+      "set_id": "06-spring-advanced-junior",
+      "status": "error",
+      "problems": [
+        "RenderError: maths uses commands not on the allowed list: ['Gamma'] in '$\\\\Gamma$'"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 114, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 78, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 398, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen, printable), render_dir, set_id)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: maths uses commands not on the allowed list: ['Gamma'] in '$\\\\Gamma$'\n"
+    },
+    {
+      "set_id": "07-fall-advanced-junior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 7: part points differ between heading and text: heading {'а': 3, 'б': 5}, text {'а': 3}"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "02-single-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "diagrams": "described",
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/02-single-advanced-senior.pdf",
+      "seconds": 33.6
+    }
+  ]
+}

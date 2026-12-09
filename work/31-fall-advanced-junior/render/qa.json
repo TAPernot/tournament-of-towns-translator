@@ -1,0 +1,38 @@
+{
+  "set_id": "31-fall-advanced-junior",
+  "output_path": "output/junior/advanced/31-fall-advanced-junior.pdf",
+  "output_sha256": "81f2a5b1bcb5c76401b7fc9890247a95a67649953dbc5e47a39071d1cc2d0cff",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 31st Tournament 2009-2010 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 25 October 2009",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/31/os31sl.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "rulings": [],
+  "used_fallback": false,
+  "page_images": [
+    "work/31-fall-advanced-junior/render/page-1.png"
+  ],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_JAproblems.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "56c851ecc4e15d31",
+    "cached": true
+  },
+  "meaning_flags": []
+}

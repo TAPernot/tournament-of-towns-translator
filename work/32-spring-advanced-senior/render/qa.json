@@ -1,0 +1,42 @@
+{
+  "set_id": "32-spring-advanced-senior",
+  "output_path": "pilot/senior/advanced/32-spring-advanced-senior.pdf",
+  "output_sha256": "d663826159c2740bc14c2d8d8c6a73dfe502d79052b70df5f699772eabd33459",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 32nd Tournament 2010-2011 - Spring Round - Advanced Paper (A-level), Senior: Grades 10–11 - 13 March 2011",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/32/vs32sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "rulings": [
+    {
+      "number": 3,
+      "by": "anthropic/claude-sonnet-5.5",
+      "prompt_version": "v1",
+      "verdict": "reviewer_right",
+      "reason": "\"Не задели\" means the cuts did not touch the bases or each other, which also rules out mere contact, whereas \"did not intersect\" is weaker and could allow touching at a boundary.",
+      "findings": [
+        "changed: \"Спилы не задели ни оснований, ни друг друга\" -> \"The cuts did not intersect either base or each other\". \"Не задели\" means did not touch, which also excludes mere contact at the boundary, whereas \"did not intersect\" only excludes crossing, a weaker condition."
+      ],
+      "translator_reply": "kept its English: In this geometric context, cuts that do not intersect have no points in common, so they do not touch either.",
+      "before": "A piece was sawn off (with a flat saw) from each of two sides of a beam in the shape of a triangular prism. The cuts did not intersect either base or each other.\n(a) Can the cuts be similar but non-congruent triangles?\n(b) Can one cut be an equilateral triangle with side 1, and the other an equilateral triangle with side 2?",
+      "after": "A piece was sawn off (with a flat saw) from each of two sides of a beam in the shape of a triangular prism. The cuts did not touch either base or each other.\n(a) Can the cuts be similar but non-congruent triangles?\n(b) Can one cut be an equilateral triangle with side 1, and the other an equilateral triangle with side 2?"
+    }
+  ],
+  "used_fallback": false,
+  "page_images": [
+    "work/32-spring-advanced-senior/render/page-1.png",
+    "work/32-spring-advanced-senior/render/page-2.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": null,
+    "request_hash": null,
+    "cost_usd": 0.0
+  },
+  "meaning_flags": []
+}

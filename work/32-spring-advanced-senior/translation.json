@@ -1,0 +1,140 @@
+{
+  "set_id": "32-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "f625bd34e81c2c0b",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": null,
+    "request_hash": null,
+    "cost_usd": 0.0
+  },
+  "control": null,
+  "reused": {
+    "1": {
+      "from_set": "32-spring-advanced-junior",
+      "from_number": 3,
+      "model": "openai/gpt-6-luna"
+    },
+    "6": {
+      "from_set": "32-spring-advanced-junior",
+      "from_number": 7,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Baron Munchausen has 50 weights. The weights of these weights are distinct positive integers not exceeding 100, and their total weight is an even number. The Baron claims that it is impossible to put some of these weights on one pan of a balance and the rest on the other pan so that the balance is in equilibrium. Could the Baron’s words be true?",
+        "author_en": "A. K. Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "In three-dimensional space with a Cartesian coordinate system, a rectangular parallelepiped is given whose vertices have integer coordinates. Its volume is 2011. Prove that the edges of the parallelepiped are parallel to the coordinate axes.",
+        "author_en": "M. I. Malkin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A piece was sawn off (with a flat saw) from each of two sides of a beam in the shape of a triangular prism. The cuts did not touch either base or each other.\n(a) Can the cuts be similar but non-congruent triangles?\n(b) Can one cut be an equilateral triangle with side 1, and the other an equilateral triangle with side 2?",
+        "author_en": "A. V. Shapovalov — part (a), P. V. Sergeev — part (b)",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "There are $N$ blue sticks and $N$ red sticks, and the total length of the blue sticks is equal to the total length of the red sticks. It is known that an $N$-gon can be made from the blue sticks, and also from the red sticks. Is it always possible to choose one blue stick and one red stick and recolour them (the blue one red and the red one blue) so that an $N$-gon can again be made from the blue sticks, and also from the red sticks? Solve the problem\n(a) for $N = 3$;\n(b) for an arbitrary positive integer $N$ greater than 3.",
+        "author_en": "A. V. Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The sides $AB$ and $CD$ of trapezium $ABCD$ are chords of circles $\\omega_1$ and $\\omega_2$, respectively, which are externally tangent to each other. The measures in degrees of the arcs $AB$ and $CD$ that are tangent to each other are $\\alpha$ and $\\beta$. Circles $\\omega_3$ and $\\omega_4$ also have chords $AB$ and $CD$, respectively. Their arcs $AB$ and $CD$, lying on the same side of the chords as the corresponding arcs of the first two circles, have measures in degrees $\\beta$ and $\\alpha$. Prove that $\\omega_3$ and $\\omega_4$ are also tangent to each other.",
+        "author_en": "F. A. Ivlev",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A square table is given, with a number written in each cell. It is known that in every row of the table, the sum of the two largest numbers is $a$, and in every column of the table, the sum of the two largest numbers is $b$. Prove that $a = b$.",
+        "author_en": "R. B. Bapat",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Two firms take turns hiring programmers, among whom there are 11 geniuses. Each firm may choose any programmer as its first hire, and each subsequent hire must know someone previously hired by that firm. If a firm cannot hire a programmer under these rules, it stops hiring, while the other firm may continue. The list of programmers and their acquaintances is known in advance, including information about who the geniuses are. Can the acquaintances be arranged so that the firm that enters the game second can hire 10 geniuses, no matter how the first firm acts?",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "repairs": [],
+  "disagreements": [],
+  "problem_models": {},
+  "rulings": [
+    {
+      "number": 3,
+      "by": "anthropic/claude-sonnet-5.5",
+      "prompt_version": "v1",
+      "verdict": "reviewer_right",
+      "reason": "\"Не задели\" means the cuts did not touch the bases or each other, which also rules out mere contact, whereas \"did not intersect\" is weaker and could allow touching at a boundary.",
+      "findings": [
+        "changed: \"Спилы не задели ни оснований, ни друг друга\" -> \"The cuts did not intersect either base or each other\". \"Не задели\" means did not touch, which also excludes mere contact at the boundary, whereas \"did not intersect\" only excludes crossing, a weaker condition."
+      ],
+      "translator_reply": "kept its English: In this geometric context, cuts that do not intersect have no points in common, so they do not touch either.",
+      "before": "A piece was sawn off (with a flat saw) from each of two sides of a beam in the shape of a triangular prism. The cuts did not intersect either base or each other.\n(a) Can the cuts be similar but non-congruent triangles?\n(b) Can one cut be an equilateral triangle with side 1, and the other an equilateral triangle with side 2?",
+      "after": "A piece was sawn off (with a flat saw) from each of two sides of a beam in the shape of a triangular prism. The cuts did not touch either base or each other.\n(a) Can the cuts be similar but non-congruent triangles?\n(b) Can one cut be an equilateral triangle with side 1, and the other an equilateral triangle with side 2?"
+    }
+  ],
+  "repair_prompt_version": "v1",
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/32-spring-advanced-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [
+        "problem 3: meaning check: changed: \"Спилы не задели ни оснований, ни друг друга\" -> \"The cuts did not intersect either base or each other\". \"Не задели\" means did not touch, which also excludes mere contact at the boundary, whereas \"did not intersect\" only excludes crossing, a weaker condition."
+      ],
+      "request_hash": "f625bd34e81c2c0b",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "e209fc7248dc7677"
+    },
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "repair",
+      "problems": [
+        3
+      ],
+      "request_hash": "28795888d4a0abaf",
+      "review_request_hash": null,
+      "review_model": null,
+      "problems_found": [
+        "problem 3: meaning check: changed: \"Спилы не задели ни оснований, ни друг друга\" -> \"The cuts did not intersect either base or each other\". \"Не задели\" means did not touch, which also excludes mere contact at the boundary, whereas \"did not intersect\" only excludes crossing, a weaker condition.",
+        "problem 3: translator disagrees with the meaning check: In this geometric context, cuts that do not intersect have no points in common, so they do not touch either."
+      ]
+    },
+    {
+      "model": "anthropic/claude-sonnet-5.5",
+      "step": "arbiter",
+      "problems": [
+        3
+      ],
+      "request_hash": "df5225eed6055549",
+      "cost_usd": 0.006972,
+      "problems_found": [],
+      "settled": [
+        3
+      ]
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

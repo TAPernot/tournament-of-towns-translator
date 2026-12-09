@@ -1,0 +1,45 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T14:56:14Z",
+  "seconds": 4.9,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.41112,
+  "sets": [
+    {
+      "set_id": "32-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "ruled": [
+        "3: reviewer_right"
+      ],
+      "reused": [
+        1,
+        6
+      ],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/32-spring-advanced-senior.pdf",
+      "seconds": 4.9
+    },
+    {
+      "set_id": "46-fall-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [
+        1
+      ],
+      "ruled": [
+        "7: translation_ok"
+      ],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/46-fall-advanced-senior.pdf",
+      "seconds": 4.9
+    }
+  ]
+}

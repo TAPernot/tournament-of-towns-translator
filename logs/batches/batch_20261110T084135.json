@@ -1,0 +1,36 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:41:35Z",
+  "seconds": 56.2,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.215683,
+  "sets": [
+    {
+      "set_id": "30-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/junior/advanced/30-fall-advanced-junior.pdf",
+      "seconds": 24.1
+    },
+    {
+      "set_id": "30-fall-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/30-fall-advanced-senior.pdf",
+      "seconds": 32.1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "set_id": "30-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "d07ffa4b6877801f",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "7462470e060a5360",
+    "cached": true
+  },
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2008F_JAproblems.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "There are 100 queens placed on a $100 \\times 100$ chessboard, no two of which attack each other. Prove that each corner $50 \\times 50$ square contains at least one queen.",
+        "author_en": "A. Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are 4 stones, each weighing a whole number of grams. There is a balance with a pointer that shows which of its two pans is heavier and by how many grams. Is it possible to find out how much each of the stones weighs in 4 weighings, if the balance may be wrong by 1 gram in one of these weighings?",
+        "author_en": "D. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Seryozha drew triangle $ABC$ and drew its median $AD$. He then told Ilya the length of the median $AD$ in this triangle and the length of the side $AC$. Using this information, Ilya proved the following statement: angle $CAB$ is obtuse, and angle $DAB$ is acute. Find the ratio $AD/AC$ (and prove Ilya’s statement for every triangle with this ratio).",
+        "author_en": "I. Bogdanov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Baron Munchausen said that he had a map of the country of Oz with five towns. Every pair of towns is connected by a road that does not pass through any other town. Each road intersects at most one other road on the map (and does so at most once). The roads are coloured yellow or red (according to the colour of the bricks with which they are paved), and as one goes around each town (along its perimeter), the colours of the roads leading out of it alternate. Could the baron’s words be true?",
+        "author_en": "A. Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Positive numbers $a_1, a_2, \\ldots, a_n$ are given. It is known that $a_1 + a_2 + \\ldots + a_n \\leq \\frac{1}{2}$. Prove that $(1 + a_1) \\cdot (1 + a_2) \\cdot \\ldots \\cdot (1 + a_n) < 2$.",
+        "author_en": "S. Slobodnik",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "On sides $AC$ and $BC$ of a non-isosceles triangle $ABC$, isosceles triangles $AB'C$ and $CA'B$ are constructed externally, with these sides as their bases and with equal base angles, each equal to $\\varphi$. The perpendicular from vertex $C$ to segment $A'B'$ intersects the perpendicular bisector of segment $AB$ at point $C_1$. Find angle $AC_1B$.",
+        "author_en": "A. Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "In the infinite sequence $a_1, a_2, a_3, \\ldots$, the number $a_1$ is equal to 1, and each subsequent number $a_n$ is obtained from the preceding number $a_{n-1}$ by the following rule: if the greatest odd divisor of $n$ leaves remainder 1 when divided by 4, then $a_n = a_{n-1} + 1$; if the remainder is 3, then $a_n = a_{n-1} - 1$. Prove that in this sequence\n(a) the number 1 occurs infinitely many times;\n(b) every positive integer occurs infinitely many times.\n(Here are the first terms of this sequence: 1, 2, 1, 2, 3, 2, 1, 2, 3, 4, 3, …)",
+        "author_en": "A. Zaslavsky",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/30-fall-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "d07ffa4b6877801f",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "7462470e060a5360"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

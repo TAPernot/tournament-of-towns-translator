@@ -1,0 +1,78 @@
+{
+  "set_id": "45-spring-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "bd4440b179dcab64",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "1dbdd925febd7b39",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "In a sequence of real numbers $a_1, a_2, \\ldots$, each term, from the third onwards, is equal to half the sum of the two preceding terms. Prove that all the parabolas of the form $y = x^2 + a_n x + a_{n+1}$ (where $n = 1, 2, 3, \\ldots$) have a common point.",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "An arbitrary rectangle is divided into right-angled triangles as shown in the figure below. A square with one side lying along the hypotenuse is inscribed in each triangle. Which is greater: the area of the largest square or the sum of the areas of the three other squares?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "If Vasya divides a pie or a piece of pie into two parts, he always makes them equal in mass. If he divides it into a greater number of parts, he can make them in any way he likes, but they must all have different masses. After several such divisions, Vasya cut the pie into $N$ parts. For every $N \\ge 10$, could all the parts have equal masses? (The parts cannot be joined together.)",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Is it true that the sum of the interior dihedral angles at the base of a triangular pyramid is always less than the sum of the exterior angles?",
+        "author_en": "Alexey Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are 45 pupils in a maths club, some of whom are friends. However they are divided into triples, there will be a triple in which everyone is friends with everyone else. Prove that all the pupils can be divided into triples so that in each triple at least some two are friends with each other.",
+        "author_en": "Maksim Prasolov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/45-spring-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "bd4440b179dcab64",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "1dbdd925febd7b39"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

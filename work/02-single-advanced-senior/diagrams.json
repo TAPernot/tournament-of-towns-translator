@@ -1,0 +1,21 @@
+{
+  "set_id": "02-single-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v1",
+  "figures": [
+    "a diagram drawn with text characters (<PRE>) in the HTML source",
+    "problem 5 refers to a figure ('рисун')"
+  ],
+  "diagrams": [
+    {
+      "number": 5,
+      "kind": "diagram",
+      "description": "Six marked cells form a left-aligned staircase: one cell in the top row, two in the row below, and three in the bottom row."
+    }
+  ],
+  "problems": [],
+  "request_hash": "74c32c1741666d9c",
+  "cost_usd": 0.000424175,
+  "cached": false,
+  "fake": false
+}

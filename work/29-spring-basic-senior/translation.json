@@ -1,0 +1,87 @@
+{
+  "set_id": "29-spring-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "dda94e9558f030ae",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 3: unbalanced $ signs (broken formula)"
+  ],
+  "control_flags": [],
+  "meaning_flags": [
+    "meaning check skipped: the code checks failed"
+  ],
+  "meaning_check": null,
+  "control": null,
+  "reused": {},
+  "sharing_notes": [
+    "problems [1] are shared with 29-spring-basic-junior but translated here: 29-spring-basic-junior is not translated yet"
+  ],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "There are thirty cards, each bearing a number: $a$ on ten cards, $b$ on ten others, and $c$ on the remaining ten (the numbers $a$, $b$ and $c$ are all different). It is known that for any five cards, one can choose another five cards so that the sum of the numbers on these ten cards is zero. Prove that one of the numbers $a$, $b$ and $c$ is zero.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Can the least common multiple of the integers $1, 2, 3, \\ldots, n$ be 2008 times as large as the least common multiple of the integers $1, 2, 3, \\ldots, m$?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "In triangle $ABC$, angle $A$ is a right angle, $M$ is the midpoint of $BC$, and $H$ is the foot of the altitude from vertex $A$. The line through $M$ perpendicular to $AC$ intersects the circumcircle of triangle $AMC$ a second time at $P$. Prove that segment $BP$ bisects segment $AH.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A convex polygon and a square are given. It is known that however two copies of the polygon are placed inside the square, there is a point belonging to both copies. Prove that however three copies of the polygon are placed inside the square, there is a point belonging to all three copies.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A table is given (see the figure on the right): $\\begin{array}{rrrrrrr}1&2&3&4&5&6&7\\\\7&1&2&3&4&5&6\\\\6&7&1&2&3&4&5\\\\5&6&7&1&2&3&4\\\\4&5&6&7&1&2&3\\\\3&4&5&6&7&1&2\\\\2&3&4&5&6&7&1\\end{array}$. The rows of the table can be rearranged, and the columns can also be rearranged (in any order). How many different tables can be obtained from the given table in this way?",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/29-spring-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [
+        "problem 3: unbalanced $ signs (broken formula)",
+        "meaning check skipped: the code checks failed"
+      ],
+      "request_hash": "dda94e9558f030ae",
+      "review_model": null,
+      "review_request_hash": null
+    },
+    {
+      "model": "google/gemini-2.5-flash",
+      "step": "translate",
+      "path": "work/29-spring-basic-senior/translations/google_gemini-2.5-flash__v6.json",
+      "problems_found": [
+        "could not read the reply as JSON: Invalid control character at: line 29 column 60 (char 1614)",
+        "not compared: there is no readable translation",
+        "meaning check skipped: the code checks failed"
+      ],
+      "request_hash": "63d695a682dc3f64",
+      "review_model": null,
+      "review_request_hash": null
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": true
+}

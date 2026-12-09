@@ -1,0 +1,35 @@
+{
+  "set_id": "31-fall-basic-senior",
+  "output_path": "output/senior/basic/31-fall-basic-senior.pdf",
+  "output_sha256": "282e18589625af7f60448955353a2c3afb791ad91f7c323fb8f72d146fec30d3",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 31st Tournament 2009-2010 - Autumn Round - Basic Paper (O-level), Senior: Grades 10–11 - 18 October 2009",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/31/index.php#turnir31ots",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "rulings": [],
+  "used_fallback": false,
+  "page_images": [
+    "work/31-fall-basic-senior/render/page-1.png"
+  ],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_SOproblems.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "ec7815b333af02d8",
+    "cached": true
+  },
+  "meaning_flags": []
+}

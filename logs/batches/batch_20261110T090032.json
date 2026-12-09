@@ -1,0 +1,22 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T09:00:32Z",
+  "seconds": 0.8,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.248481,
+  "sets": [
+    {
+      "set_id": "30-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/30-fall-advanced-junior.pdf",
+      "seconds": 0.8
+    }
+  ]
+}

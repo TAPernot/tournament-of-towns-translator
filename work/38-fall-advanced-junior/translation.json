@@ -1,0 +1,92 @@
+{
+  "set_id": "38-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "bc0e6a45e79a203c",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "8bc4ade64ee80e33",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/38/fall-38-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Each of 10 children was given 100 pieces of pasta on their plate. The children did not want to eat and started playing. In one move, one of the children transfers one piece of pasta from their own plate to each of the other children. After what smallest number of moves could all the plates contain different numbers of pieces of pasta?",
+        "author_en": "Nikolai Chernyatyev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "One positive integer was written in each square of an $8\\times 8$ board. It turned out that, for every way of tiling the board with dominoes, the sums of the numbers in all the dominoes are different. Could the largest number written on the board be at most 32? (A domino is a rectangle consisting of two squares.)",
+        "author_en": "Nikolai Chernyatyev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "An arbitrary triangle is divided into congruent triangles by straight lines parallel to its sides, as shown in the figure. Prove that the orthocentres of the six shaded triangles lie on one circle. (The orthocentre of a triangle is the point where its altitudes intersect.)",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A square box of chocolates is divided into 49 equal square cells. Each cell contains one chocolate, either black or white. Sasha can eat two chocolates if they are the same colour and lie in cells that are neighbours by a side or a corner. What is the greatest number of chocolates Sasha can be guaranteed to eat, however the chocolates are arranged in the box?",
+        "author_en": "Aleksandr Kuznetsov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Six positive numbers, all different, are written on three red cards and three blue cards. It is known that the cards of one colour bear the pairwise sums of some three numbers, while the cards of the other colour bear the pairwise products of those same three numbers. Is it always possible to determine these three numbers with certainty?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A regular $2n$-gon $A_1A_2\\ldots A_{2n}$ with centre $O$ is given, where $n\\ge 5$. The diagonals $A_2A_{n-1}$ and $A_3A_n$ intersect at point $F$, and $A_1A_3$ and $A_2A_{2n-2}$ intersect at point $P$. Prove that $PF=PO$.",
+        "author_en": "Maksim Timokhin",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "(a) A group of people took part in a survey consisting of 20 questions, each of which had two possible answers. After the survey, it turned out that for any 10 questions and any combination of answers to those questions, there was a person who gave exactly those answers to those questions. Must there be two people whose answers did not coincide on any question?\n(b) Solve the same problem if each question has 12 possible answers.",
+        "author_en": "Ivan Mitrofanov, Alexey Kanel-Belov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/38-fall-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "bc0e6a45e79a203c",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "8bc4ade64ee80e33"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

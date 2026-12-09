@@ -1,0 +1,35 @@
+{
+  "set_id": "36-spring-basic-junior",
+  "output_path": "pilot/junior/basic/36-spring-basic-junior.pdf",
+  "output_sha256": "f31d7f8bccff3c87d3ff3f532911aa31a46e754011b1167132d1df8bad5181d3",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 36th Tournament 2014-2015 - Spring Round - Basic Paper (O-level), Junior: Grades 8–9 - 1 March 2015",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/36/vs-36-baz-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/36-spring-basic-junior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "1d1b8ac5980ae549",
+    "cached": true
+  },
+  "meaning_flags": []
+}

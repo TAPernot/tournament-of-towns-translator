@@ -1,0 +1,44 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:56:50Z",
+  "seconds": 1.0,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.241593,
+  "sets": [
+    {
+      "set_id": "04-round1-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "diagrams": "described",
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/04-round1-advanced-senior.pdf",
+      "seconds": 0.9
+    },
+    {
+      "set_id": "02-single-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "diagrams": "described",
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/02-single-advanced-senior.pdf",
+      "seconds": 1.0
+    },
+    {
+      "set_id": "29-spring-basic-senior",
+      "status": "error",
+      "problems": [
+        "RenderError: LaTeX failed: sty))\n(atbegshi-ltx.sty)) (hxetex.def (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def)\nNo file 29-spring-basic-senior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(umsa.fd) (umsb.fd)\n! Missing $ inserted.\n<inserted text> \n                $\nl.36 \\problem{4}{[5 points]}\n                            \nNo pages of output.\nTranscript written on 29-spring-basic-senior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 104, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 77, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 398, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen, printable), render_dir, set_id)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: LaTeX failed: sty))\n(atbegshi-ltx.sty)) (hxetex.def (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def)\nNo file 29-spring-basic-senior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n(umsa.fd) (umsb.fd)\n! Missing $ inserted.\n<inserted text> \n                $\nl.36 \\problem{4}{[5 points]}\n                            \nNo pages of output.\nTranscript written on 29-spring-basic-senior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n\n"
+    }
+  ]
+}

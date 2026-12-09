@@ -1,0 +1,65 @@
+{
+  "set_id": "34-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "e869d110af7b034a",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "d19f7d67c2715dfc",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "It is known about a group of five people that Alyosha is 1 year older than Alekseev, Borya is 2 years older than Borisov, Vasya is 3 years older than Vasilyev, Grisha is 4 years older than Grigoryev, and the group also includes Dima and Dmitriev. Who is older, Dima or Dmitriev, and by how much?",
+        "author_en": "E. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Let $C(n)$ be the number of distinct prime divisors of $n$. (For example, $C(10) = 2$, $C(11) = 1$, $C(12) = 2$.) Is the number of pairs of positive integers $(a, b)$ such that $a \\ne b$ and $C(a + b) = C(a) + C(b)$ finite or infinite?",
+        "author_en": "G. K. Zhukov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A $10 \\times 10$ table is filled according to the rules of the game Minesweeper: some cells are occupied by mines, and each of the other cells is filled with the number of mines in the cells neighbouring it (by a side or a vertex). Can the sum of all the numbers in the table increase if all the “old” mines are removed, mines are placed in all the cells that were previously free of mines, and then the numbers are written again according to the rules?",
+        "author_en": "A. Yu. Evnin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A circle is tangent to the sides $AB$, $BC$, $CD$ of parallelogram $ABCD$ at points $K$, $L$, $M$, respectively. Prove that the line $KL$ bisects the altitude of the parallelogram drawn from vertex $C$ to $AB$.",
+        "author_en": "P. A. Kozhevnikov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are 20 pupils in a class. Several excursions were organised, each of which was attended by at least one pupil from this class. Prove that there is an excursion such that every pupil from this class who took part in it participated in at least $1/20$ of all the excursions.",
+        "author_en": "N. K. Vereshchagin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

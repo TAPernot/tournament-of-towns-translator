@@ -1,0 +1,79 @@
+{
+  "set_id": "31-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "6acbf7ba03ffc4b6",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "56c851ecc4e15d31",
+    "cached": true
+  },
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_JAproblems.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Milk was poured into 10 identical jugs—not necessarily equally—but each jug ended up no more than 10% full. In one operation, you may choose a jug and pour any amount of milk from it equally into the other jugs. Prove that in no more than 10 such operations, you can make the amount of milk in all the jugs equal.",
+        "author_en": "E. N. Gorinov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Misha has 1000 identical cubes, each of which has one pair of opposite faces that are white, a second pair that are blue, and a third pair that are red. He assembled a large cube measuring $10 \\times 10 \\times 10$ from them, placing the smaller cubes against one another with faces of the same colour. Prove that the large cube has a monochromatic face.",
+        "author_en": "M. V. Murashkin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Find all positive integers $a$ and $b$ such that $(a + b^2)(b + a^2)$ is an integer power of 2.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Points $P$ and $Q$ are taken on sides $BC$ and $CD$ of rhombus $ABCD$, respectively, so that $BP = CQ$. Prove that the point of intersection of the medians of triangle $APQ$ lies on diagonal $BD$ of the rhombus.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "From the weights of 1 g, 2 g, . . . , $N$ g, several (more than one) must be chosen so that their total weight is equal to the average weight of the remaining weights. Prove that\n(a) this can be done if $N + 1$ is the square of an integer;\n(b) if this can be done, then $N + 1$ is the square of an integer.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "2009 identical squares were placed on a square grid, with their sides parallel to the grid lines. Then all the cells covered by an odd number of squares were marked. Prove that the number of marked cells is at least the number of cells in one square.",
+        "author_en": "I. Pak, Yu. Rabinovich",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Olya and Maksim paid for a trip around an archipelago of 2009 islands, some of which are connected by two-way boat routes. They travel together, playing a game. First, Olya chooses the island they arrive at. Then they travel together by boat, taking turns to choose an island they have not yet visited (Maksim chooses first). Whoever cannot choose an island loses. Prove that, whatever the arrangement of routes, Olya can win, however Maksim plays.",
+        "author_en": "Folklore, proposed by A. V. Shapovalov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

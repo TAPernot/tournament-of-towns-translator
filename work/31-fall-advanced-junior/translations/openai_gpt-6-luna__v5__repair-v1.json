@@ -1,0 +1,81 @@
+{
+  "set_id": "31-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v5",
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Milk was poured into 10 identical pitchers—not necessarily in equal amounts—but each pitcher was filled to no more than 10%. In one operation, one may choose a pitcher and pour any amount of milk from it, divided equally among the other pitchers. Prove that in no more than 10 such operations, the milk can be made equally distributed among all the pitchers.",
+        "author_en": "E. N. Gorinov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Misha has 1000 identical cubes, each of which has one pair of opposite faces white, a second pair blue and a third pair red. He has assembled them into a large cube measuring $10 \\times 10 \\times 10$, placing the smaller cubes together with faces of the same colour touching. Prove that the large cube has a monochromatic face.",
+        "author_en": "M. V. Murashkin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Find all positive integers $a$ and $b$ such that $(a+b^2)(b+a^2)$ is an integer power of 2.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Points $P$ and $Q$ are taken on sides $BC$ and $CD$ of rhombus $ABCD$, respectively, so that $BP=CQ$. Prove that the centroid of triangle $APQ$ lies on diagonal $BD$ of the rhombus.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "From weights of 1 g, 2 g, ..., $N$ g, several (more than one) must be chosen so that their total weight is equal to the average weight of the remaining weights. Prove that\n(a) this can be done if $N+1$ is the square of an integer;\n(b) if this can be done, then $N+1$ is the square of an integer.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "2009 identical squares were placed on a grid, with their sides along grid lines. Then all the cells covered by an odd number of squares were marked. Prove that the number of marked cells is at least the number of cells in one square.",
+        "author_en": "I. Pak, Yu. Rabinovich",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Olya and Maxim have paid for a trip around an archipelago of 2009 islands, some of which are connected by two-way boat routes. They travel together and play a game. First, Olya chooses the island they fly to. Then they travel together by boat, taking turns to choose an island they have not yet visited (Maxim chooses first). Whoever cannot choose an island loses. Prove that, whatever the route network, Olya can win, however Maxim plays.",
+        "author_en": "Folklore, proposed by A. V. Shapovalov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "7": []
+    },
+    "cost_usd": 0.0010085,
+    "request_hash": "375763481869cb7f",
+    "cached": false
+  },
+  "repairs": [
+    {
+      "number": 7,
+      "by": "openai/gpt-6-luna",
+      "findings": [
+        "changed: \"Оля\" -> \"Olga\". The short diminutive form Оля is expanded to the full name Olga, which is a change of name form under the rules for this check."
+      ],
+      "reason": "Changed “Olga” to “Olya” to preserve the diminutive name form Оля.",
+      "before": "Olga and Maxim have paid for a trip around an archipelago of 2009 islands, some of which are connected by two-way boat routes. They travel together and play a game. First, Olga chooses the island they fly to. Then they travel together by boat, taking turns to choose an island they have not yet visited (Maxim chooses first). Whoever cannot choose an island loses. Prove that, whatever the route network, Olga can win, however Maxim plays.",
+      "after": "Olya and Maxim have paid for a trip around an archipelago of 2009 islands, some of which are connected by two-way boat routes. They travel together and play a game. First, Olya chooses the island they fly to. Then they travel together by boat, taking turns to choose an island they have not yet visited (Maxim chooses first). Whoever cannot choose an island loses. Prove that, whatever the route network, Olya can win, however Maxim plays."
+    }
+  ],
+  "disagreements": [],
+  "problem_models": {},
+  "repair_prompt_version": "v1"
+}

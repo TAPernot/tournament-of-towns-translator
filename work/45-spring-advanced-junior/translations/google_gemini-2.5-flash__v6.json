@@ -1,0 +1,81 @@
+{
+  "set_id": "45-spring-advanced-junior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0032216,
+  "request_hash": "f03fb8091e3e0b42",
+  "cached": false,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [
+    "problem 2: numbers in ours but not the official text: ['9']"
+  ],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0028291,
+    "request_hash": "aad27af7e57bc770",
+    "cached": false
+  },
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "12 children, all of different strengths, came to a PE lesson. The PE teacher divided them into two teams of 6 people 10 times, each time in a new way, and held a tug-of-war competition. Is it possible that all 10 times the competition ended in a draw (that is, the sums of the strengths of the children in the teams were equal)?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Prove that among the vertices of any convex 9-gon, it is possible to find three that form an obtuse-angled triangle, none of whose sides coincide with the sides of the 9-gon.",
+        "author_en": "Alexander Yuran",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There is a pile of 100 stones. Two players take turns. The first player takes 1 stone, then the second player takes 1 or 2 stones, then the first player takes 1, 2 or 3 stones, then the second player takes 1, 2, 3 or 4 stones, and so on. The player who takes the last stone wins. Who can guarantee a win, no matter how their opponent plays?",
+        "author_en": "Lyudmila Smirnova",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Petya has chosen a positive irreducible fraction $x = \\frac{m}{n}$. You can name a positive fraction $y$, less than 1, and Petya will name the numerator of the irreducible fraction equal to the sum $x + y$. How can you guarantee to find $x$ in two such actions?",
+        "author_en": "Maxim Didin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are 9 vertical posts in a row. Horizontal sticks are inserted in some places between neighbouring posts; no two sticks are at the same height. A beetle crawls from bottom to top; when it encounters a stick, it crawls along it to the neighbouring post and continues to crawl upwards. It is known that if the beetle starts at the bottom of the first (leftmost) post, it will finish its journey on the ninth (rightmost) post. Is it always possible to remove one stick so that the beetle ends up at the top of the fifth post? (For example, if the sticks are arranged as in the figure, the beetle will crawl along the solid line. If the third stick on the beetle's path is removed, it will then crawl along the dashed line.)",
+        "author_en": "Georgy Karavaev",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "On the circumcircle of triangle $ABC$, points $M$ and $N$ are marked as the midpoints of arcs $BAC$ and $CBA$ respectively, and points $P$ and $Q$ are marked as the midpoints of arcs $BC$ and $AC$ respectively. Circle $\\omega_1$ touches side $BC$ at point $A_1$ and the extensions of sides $AC$ and $AB$. Circle $\\omega_2$ touches side $AC$ at point $B_1$ and the extensions of sides $BA$ and $BC$. It turned out that $A_1$ lies on segment $NP$. Prove that $B_1$ lies on segment $MQ$.",
+        "author_en": "Alexey Doledenok",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A real number is written on each of 99 cards. All 99 numbers are distinct, and their total sum is irrational. A stack of 99 cards is called unsuccessful if for each $k$ from 1 to 99, the sum of the numbers on the top $k$ cards is irrational. Petya calculated how many ways there are to arrange the original cards into an unsuccessful stack. What is the smallest value he could have obtained?",
+        "author_en": "Andrey Kushnir",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

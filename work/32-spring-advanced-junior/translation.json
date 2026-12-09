@@ -1,0 +1,92 @@
+{
+  "set_id": "32-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "c8737f1461f24974",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "249222e12b3810f8",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Is it possible to divide some hexagon by a single straight line into four congruent triangles?",
+        "author_en": "N. P. Strelkova",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Lines have been drawn through the origin (including the coordinate axes) that divide the coordinate plane into angles of $1^\\circ$. Find the sum of the abscissas of the points where these lines intersect the line $y = 100 - x$.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Baron Munchausen has 50 weights. The weights of these weights are distinct positive integers not exceeding 100, and their total weight is an even number. The Baron claims that it is impossible to put some of these weights on one pan of a balance and the rest on the other pan so that the balance is in equilibrium. Could the Baron’s words be true?",
+        "author_en": "A. K. Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Prove that for every positive integer $N$, there are two pairs of positive integers such that the sums in the pairs are equal, but their products differ by a factor of exactly $N$.",
+        "author_en": "B. R. Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "An acute-angled triangle $ABC$ is given; $AA_1$ and $BB_1$ are its altitudes. Perpendiculars are dropped from $A_1$ to the sides $AC$ and $AB$, and perpendiculars are dropped from $B_1$ to the sides $BC$ and $BA$. Prove that the feet of the perpendiculars form an isosceles trapezium.",
+        "author_en": "G. Feldman",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Two ants each crawled along its own closed route on a $7 \\times 7$ board. Each crawled only along the sides of the squares on the board and visited each of the 64 vertices of the squares exactly once. What is the smallest possible number of sides along which both the first and the second ant crawled?",
+        "author_en": "A. A. Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A square table is given, with a number written in each cell. It is known that in every row of the table, the sum of the two largest numbers is $a$, and in every column of the table, the sum of the two largest numbers is $b$. Prove that $a = b$.",
+        "author_en": "R. B. Bapat",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/32-spring-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "c8737f1461f24974",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "249222e12b3810f8"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

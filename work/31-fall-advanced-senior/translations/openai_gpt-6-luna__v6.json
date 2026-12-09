@@ -1,0 +1,84 @@
+{
+  "set_id": "31-fall-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "50fd40d6fc602361",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "3a544c40d797ef07",
+    "cached": true
+  },
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_SAproblems.pdf",
+  "reused": {
+    "6": {
+      "from_set": "31-fall-advanced-junior",
+      "from_number": 7,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A group of 100 pirates played cards for gold dust, and then each worked out how much he had won or lost altogether. Each losing pirate has enough gold to pay his losses. In one operation, a pirate can either give everyone an equal amount of gold or receive an equal amount of gold from everyone. Prove that, in a finite number of such operations, it is possible to ensure that each pirate receives (in total) his winnings or pays his losses. (Of course, the total amount won equals the total amount lost.)",
+        "author_en": "E. N. Gorinov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A rectangle with unequal sides is made up of $N$ rectangular tiles (which may not all be identical). Prove that each tile can be cut into two pieces so that $N$ of the pieces can be assembled into a square, and the remaining $N$ pieces into a rectangle.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A sphere is tangent to all the edges of a tetrahedron. Join the points of tangency on each pair of non-adjacent edges. Prove that the three lines obtained intersect at a single point.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Let $[n]!$ denote the product $1\\cdot11\\cdot111\\cdots\\underbrace{11\\ldots11}_{n\\text{ ones}}$; there are $n$ factors. Prove that $[n+m]!$ is divisible by the product $[n]!\\cdot[m]!$.",
+        "author_en": "M. A. Bershtein",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A triangle $XYZ$ and a convex hexagon $ABCDEF$ are given. The sides $AB$, $CD$ and $EF$ are parallel and equal in length to the sides $XY$, $YZ$ and $ZX$, respectively. Prove that the area of the triangle whose vertices are the midpoints of the sides $BC$, $DE$ and $FA$ is no less than the area of triangle $XYZ$.",
+        "author_en": "N. Belukhov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Olya and Maksim paid for a trip around an archipelago of 2009 islands, some of which are connected by two-way boat routes. They travel together, playing a game. First, Olya chooses the island they arrive at. Then they travel together by boat, taking turns to choose an island they have not yet visited (Maksim chooses first). Whoever cannot choose an island loses. Prove that, whatever the arrangement of routes, Olya can win, however Maksim plays.",
+        "author_en": "Folklore, proposed by A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "At the entrance to a cave there is a drum, with $N$ identical-looking little barrels arranged around it at equal intervals. Inside each barrel there is a herring, either head up or head down, but it is not possible to see which way it is facing (the barrels are closed). In one move, Ali Baba chooses any set of barrels (from 1 to $N$ barrels) and turns them all over. After this, the drum spins, and when it stops, Ali Baba cannot tell which barrels have been turned over. The cave will open if, while the drum is spinning, all $N$ herrings are facing the same way. For which values of $N$ can Ali Baba open the cave in some finite number of moves?",
+        "author_en": "L. Braginsky, D. Fomin, P. Kogan",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "set_id": "45-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "43fe0a35f8713f69",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 1: unbalanced $ signs (broken formula)"
+  ],
+  "control_flags": [],
+  "meaning_flags": [
+    "meaning check skipped: the code checks failed"
+  ],
+  "meaning_check": null,
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Find all pairs of positive integers $m$ and $n$ for which $m!! = n!$. (The double factorial $m!!$ is the product of all positive integers not exceeding $m$ that have the same parity as $m$. For example, $5!! = 15$, $6!! = 48.)",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A finite collection of discs of radius 1 is placed in space. The discs may intersect one another, but none passes through the centre of another. A point light bulb is lit at the centre of each disc, shining in all directions. Could it happen that every ray of light leaving the centre of any disc hits some other disc?",
+        "author_en": "Mark Alekseev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Each cell of an $N \\times N$ table contains a number. Call a cell $C$ good if one of the cells sharing a side with $C$ contains a number 1 greater than the number in $C$, and some other cell sharing a side with $C$ contains a number 3 greater than the number in $C$. What is the greatest possible number of good cells?",
+        "author_en": "Alexander Chebotarev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Two equal circles $\\omega_1$ and $\\omega_2$ with centres $O_1$ and $O_2$ are given. Points $X$ and $Y$ are taken on the segment $O_1O_2$ so that $O_1Y = O_2X$. Points $A$ and $B$ lie on $\\omega_1$, and the line $AB$ passes through $X$. Points $C$ and $D$ lie on $\\omega_2$, and the line $CD$ passes through $Y$. Prove that there exists a circle tangent to the lines $AO_1$, $BO_1$, $CO_2$ and $DO_2$.",
+        "author_en": "Ivan Kukharchuk, Artemy Sokolov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A polynomial of degree $n > 0$ with non-zero integer coefficients is given, each of which is a root of the polynomial. Prove that this polynomial cannot have any coefficients other than 1, −1 and −2.",
+        "author_en": "Leonid Shatunov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Koschei devised a test for Ivan the Fool. He gave Ivan a magic flute that can play only two notes—C and B. To pass the test, Ivan must play a melody of 300 notes of his own choosing. But before Ivan starts playing, Koschei chooses and announces one forbidden melody of five notes, one of six notes, ..., and one of 30 notes. If at any point the last notes played form one of the forbidden melodies, the flute stops sounding. Will Ivan be able to pass the test, whatever melodies Koschei announces as forbidden?",
+        "author_en": "Viktor Kleptsyn",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Call a grid polygon a strip if it can be traversed in its entirety, starting from one of its cells and then moving only in two directions—up or to the right. Several identical strips of this kind can be inserted into one another, shifting them by the vector $(-1, 1)$. Prove that for any strip consisting of an even number of cells, there is an odd $k$ such that if we combine $k$ identical strips of this kind, inserting them successively into one another, then the resulting polygon can be divided along grid lines into two equal parts. (An example is shown in the figure.)",
+        "author_en": "Sergey Markelov, Igor Markelov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

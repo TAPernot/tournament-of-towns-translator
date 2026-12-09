@@ -1,0 +1,92 @@
+{
+  "set_id": "30-fall-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0012428,
+  "request_hash": "bc5a59e8a8c87bfc",
+  "cached": false,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0026877,
+    "request_hash": "8f3c4d6cadb63617",
+    "cached": false
+  },
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2008F_SAproblems.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A square board is divided by 7 straight lines parallel to one side of the board and 7 straight lines parallel to the other side into 64 rectangular cells, which are coloured black and white in a chequerboard pattern. The distances between neighbouring lines are not necessarily equal, so the cells may be of different sizes. It is known, however, that the ratio of the area of any white cell to the area of any black cell is no greater than 2. Find the greatest possible ratio of the total area of the white cells to the total area of the black cells.",
+        "author_en": "Yu. Chekanov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Space is divided into identical cubes. Is it true that for each of these cubes there must be another cube sharing a face with it?",
+        "author_en": "I. Bogdanov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There are $N > 2$ piles on a table, each containing one nut. Two players take turns. On each turn, a player must choose two piles whose numbers of nuts are relatively prime and combine them into one pile. The player who makes the last move wins. For each $N$, determine which player can always win, no matter how their opponent plays.",
+        "author_en": "A. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A non-isosceles trapezium $ABCD$ is given. The point $A_1$ is the intersection of the circumcircle of triangle $BCD$ with the line $AC$, other than $C$. The points $B_1$, $C_1$ and $D_1$ are defined analogously. Prove that $A_1B_1C_1D_1$ is also a trapezium.",
+        "author_en": "I. Bogdanov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "In the infinite sequence $a_1, a_2, a_3, \\ldots$, the number $a_1$ is 1, and each subsequent number $a_n$ is obtained from the preceding number $a_{n-1}$ by the following rule: if the greatest odd divisor of $n$ leaves remainder 1 when divided by 4, then $a_n = a_{n-1} + 1$; if the remainder is 3, then $a_n = a_{n-1} - 1$. Prove that every positive integer occurs infinitely many times in this sequence. (Here are the first terms of the sequence: 1, 2, 1, 2, 3, 2, 1, 2, 3, 4, 3, …)",
+        "author_en": "A. Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A polynomial $P(x)$ with real coefficients is such that the equation $P(m) + P(n) = 0$ has infinitely many solutions in integers $m$ and $n$. Prove that the graph $y = P(x)$ has a centre of symmetry.",
+        "author_en": "A. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A test consists of 30 questions, each with 2 answer options (one correct and the other incorrect). In one attempt, Vitya answers all the questions, after which he is told how many questions he answered correctly. Can Vitya act in such a way as to guarantee that he learns all the correct answers no later than\n(a) after the 29th attempt (and answers all the questions correctly on the 30th attempt);\n(b) after the 24th attempt (and answers all the questions correctly on the 25th attempt)?\n(Initially Vitya does not know any of the answers, and the test is always the same.)",
+        "author_en": "V. Kleptsyn",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/30-fall-advanced-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "bc5a59e8a8c87bfc",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "8f3c4d6cadb63617"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

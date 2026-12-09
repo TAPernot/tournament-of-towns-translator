@@ -1,0 +1,23 @@
+{
+  "set_id": "31-fall-basic-senior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v1",
+  "problems_requested": [
+    3
+  ],
+  "cost_usd": 0.0005041,
+  "cached": false,
+  "fake": false,
+  "warnings": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 3,
+        "text_en": "Do there exist positive integers $a, b, c, d$ such that $a^3 + b^3 + c^3 + d^3 = 100^{100}$?",
+        "author_en": "M. V. Murashkin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

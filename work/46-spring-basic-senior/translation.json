@@ -1,0 +1,83 @@
+{
+  "set_id": "46-spring-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "868591a3d0938b99",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "3fc25bb313972358",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/46/spring-46-O-eng-auth.pdf",
+  "reused": {
+    "3": {
+      "from_set": "46-spring-basic-junior",
+      "from_number": 4,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Find the smallest positive integer that has four distinct positive integer divisors whose sum is 2025.",
+        "author_en": "Mark Alekseev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "100 lines have been drawn in the plane, no two of which are parallel and no three of which pass through the same point. Consider all possible quadrilaterals whose sides all lie on these lines (including quadrilaterals with lines drawn inside them). Must there be as many convex quadrilaterals among them as non-convex ones?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Jugs containing juice stand in a circle; they are not necessarily all the same size. From any jug, it is permitted to pour any amount of juice (possibly none or all of it) into the neighbouring jug on the right, so that the latter does not overflow and the sweetness of the mixture in it becomes 10%. It is known that, at the initial moment, such a pouring could be made from every jug. Prove that it is possible to make several such pourings in some order (no more than one from each jug), so that the mixture in every non-empty jug has a sweetness of 10%. (Sweetness is the percentage of sugar in the mixture by weight. The sugar is always uniformly distributed throughout the jug.)",
+        "author_en": "Alexander Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A bucket was standing on a plane, with its upper base larger than its lower base. The bucket was turned upside down. Prove that the area of its visible shadow decreased. (The bucket is a right circular frustum: its bases are two discs lying in parallel planes, and the centres of the discs lie on a line perpendicular to these planes. The visible shadow is the entire shadow except for the shadow under the bucket. Assume that the sun's rays are parallel.)",
+        "author_en": "Maksim Didin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A polynomial with integer coefficients is given, and it has at least one integer root. The greatest common divisor of all its integer roots is 1. Prove that if the leading coefficient of the polynomial is 1, then the greatest common divisor of its other coefficients is also 1.",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/46-spring-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "868591a3d0938b99",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "3fc25bb313972358"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

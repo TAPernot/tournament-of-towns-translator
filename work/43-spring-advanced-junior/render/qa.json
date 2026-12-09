@@ -1,0 +1,38 @@
+{
+  "set_id": "43-spring-advanced-junior",
+  "output_path": "pilot/junior/advanced/43-spring-advanced-junior.pdf",
+  "output_sha256": "7db08bbe7e99bf0dceaedc0410110bb68f9d916ac83f5af69a74b95ab363326d",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 43rd Tournament 2021-2022 - Spring Round - Advanced Paper (A-level), Junior: Grades 8–9 - 2022",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/43/vs-43-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/43-spring-advanced-junior/render/page-1.png",
+    "work/43-spring-advanced-junior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/43/spring-43-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "8c9f870dfd498747",
+    "cached": true
+  },
+  "meaning_flags": []
+}

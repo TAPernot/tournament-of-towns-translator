@@ -1,0 +1,48 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,bottom=3.2cm,footskip=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Tournament of Towns - 30th Tournament 2008-2009 - Spring Round - Basic Paper (O-level), Senior: Grades 10–11 - 1 March 2009}, pdfsubject={Unofficial English translation of https://www.turgor.ru/en/problems/30/index.php\#turnir30vts},
+  pdfauthor={}, pdfcreator={tot-archive-agent}, pdfkeywords={}, colorlinks=true, urlcolor=black}
+% The disclosure sits at the foot of every page, so it can't spill onto a page of its own.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\parbox[t]{0.86\textwidth}{\scriptsize Unofficial English translation of the Russian original,
+  \url{https://www.turgor.ru/en/problems/30/index.php\#turnir30vts}. Problem text, authors and notes translated by a language model (openai/gpt-6-luna, prompt v6) and checked
+  automatically; numbers, points, dates and the scoring rule are taken from the source by code. Solutions are not included.}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\problem}[2]{\par\bigskip\textbf{#1.}\ \textit{#2}\ }
+\renewcommand{\author}[1]{\par\hfill\textit{#1}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Tournament of Towns}\\[3pt]
+30th Tournament, 2008–2009\\
+Spring Round --- 1 March 2009\\[3pt]
+{\large\bfseries Basic Paper (O-level), Senior: Grades 10–11}
+\end{center}
+\begin{center}\itshape The final score is based on the three problems with the best results; points for parts of the same problem are added together.\end{center}
+\problem{1}{[3 points]}
+Let $a^b$ denote $a$ raised to the power $b$. Parentheses must be inserted into the expression $7\text{\textasciicircum}7\text{\textasciicircum}7\text{\textasciicircum}7\text{\textasciicircum}7\text{\textasciicircum}7\text{\textasciicircum}7$ to specify the order of operations (there will be 5 pairs of parentheses altogether). Is it possible to insert the parentheses in two different ways so that the same number is obtained?
+\author{A. Tolpygo}
+\problem{2}{[4 points]}
+Several points are given in the plane, no three of which lie on the same straight line. Some of the points are joined by segments. It is known that every straight line that passes through none of the given points intersects an even number of segments. Prove that an even number of segments start from each point.
+\author{I. Bogdanov, G. Galperin}
+\problem{3}{[2 points]}
+For each positive integer $n$, let $O(n)$ denote its largest odd divisor. Arbitrary positive integers $x_1=a$ and $x_2=b$ are given. Construct an infinite sequence of positive integers according to the rule $x_n = O(x_{n-1} + x_{n-2})$, where $n = 3, 4, ...$. \\
+(a) Prove that, from some point onwards, all the numbers in the sequence will be equal to the same number. \\
+2 (b) How can this number be found, given the numbers $a$ and $b$?
+\author{G. Galperin}
+\problem{4}{[4 points]}
+Several zeros and ones are written in a row. Consider pairs of digits in this row (not necessarily neighbouring ones) in which the left digit is 1 and the right digit is 0. Let exactly $M$ of these pairs be such that an even number of digits (possibly none) stand between the 1 and the 0 in the pair, and exactly $N$ be such that an odd number of digits stand between the 1 and the 0 in the pair. Prove that $M \ge N$.
+\author{V. Yasinsky}
+\problem{5}{[4 points]}
+An arbitrary point $X$ is chosen inside a tetrahedron. Through each vertex of the tetrahedron, draw a straight line parallel to the segment joining $X$ to the point of intersection of the medians of the opposite face. Prove that the four straight lines obtained intersect at one point.
+\author{S. Markelov}
+
+
+\end{document}

@@ -1,0 +1,37 @@
+{
+  "set_id": "32-spring-advanced-junior",
+  "output_path": "pilot/junior/advanced/32-spring-advanced-junior.pdf",
+  "output_sha256": "e3be8bff9a2590e61989aa1789770f257e7f725cf1e0d969c3b408e661f63f71",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 32nd Tournament 2010-2011 - Spring Round - Advanced Paper (A-level), Junior: Grades 8–9 - 13 March 2011",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/32/vs32sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/32-spring-advanced-junior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "249222e12b3810f8",
+    "cached": true
+  },
+  "meaning_flags": []
+}

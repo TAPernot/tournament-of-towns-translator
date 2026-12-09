@@ -1,0 +1,38 @@
+{
+  "set_id": "48-fall-advanced-junior",
+  "output_path": "pilot/junior/advanced/48-fall-advanced-junior.pdf",
+  "output_sha256": "9de54e2eeeee39746220c16504a033fbb0601ccbf429dc5b4b4d2cce2b500f78",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 48th Tournament 2026-2027 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 18 October 2026",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/48/os-48-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/48-fall-advanced-junior/render/page-1.png",
+    "work/48-fall-advanced-junior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/48/fall-48-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "970f7367e5878ee8",
+    "cached": true
+  },
+  "meaning_flags": []
+}

@@ -1,0 +1,81 @@
+{
+  "set_id": "31-fall-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v5",
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "100 pirates played cards for gold dust, and afterwards each worked out how much he had won or lost in total. Each loser has enough gold to pay what he owes. In one operation, a pirate can either distribute gold equally among everyone or receive equal amounts of gold from everyone. Prove that, in a finite number of such operations, it is possible for each pirate to receive (in total) his winnings or pay his losses. (Of course, the total amount won equals the total amount lost.)",
+        "author_en": "E. N. Gorinov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A rectangle with unequal sides is made up of $N$ rectangular tiles (which need not be identical). Prove that each tile can be cut into two pieces so that $N$ of the pieces can be used to make a square, and the remaining $N$ pieces can be used to make a rectangle.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A sphere touches all the edges of a tetrahedron. Join the points of tangency on each pair of opposite edges. Prove that the three lines obtained are concurrent.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Let $[n]!$ denote the product $1 \\cdot 11 \\cdot 111 \\cdot \\ldots \\cdot 11\\ldots11$, with a total of $n$ factors, where the last factor has $n$ ones. Prove that the number $[n+m]!$ is divisible by the product $[n]! \\cdot [m]!$.",
+        "author_en": "M. A. Bershtein",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A triangle $XYZ$ and a convex hexagon $ABCDEF$ are given. The sides $AB$, $CD$ and $EF$ are parallel to and equal in length to the sides $XY$, $YZ$ and $ZX$, respectively. Prove that the area of the triangle whose vertices are the midpoints of the sides $BC$, $DE$ and $FA$ is at least the area of triangle $XYZ$.",
+        "author_en": "N. Belukhov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Olya and Maxim have paid for a trip around an archipelago of 2009 islands, some of which are connected by two-way boat routes. They travel together as a game. First, Olya chooses the island they fly to. Then they travel together by boat, taking turns to choose an island they have not yet visited (Maxim chooses first). Whoever cannot choose an island loses. Prove that, whatever the system of routes, Olya can win, no matter how Maxim plays.",
+        "author_en": "Folklore, suggested by A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "At the entrance to a cave there is a drum, with $N$ identical-looking barrels arranged around it at equal intervals. Inside each barrel is a herring, either head up or head down, but it is not possible to see which way it is facing (the barrels are closed). On each turn, Ali Baba chooses any set of barrels (from 1 to $N$ of them) and turns them all over. The drum then starts spinning, and when it stops, Ali Baba cannot tell which barrels have been turned over. The cave will open if, at some time while the drum is spinning, all $N$ herrings are facing the same way. For which values of $N$ can Ali Baba open the cave in a finite number of turns?",
+        "author_en": "L. Braginsky, D. Fomin, P. Kogan",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "4": []
+    },
+    "cost_usd": 0.0006189,
+    "request_hash": "fe9f4b8f3336f278",
+    "cached": false
+  },
+  "repairs": [
+    {
+      "number": 4,
+      "by": "openai/gpt-6-luna",
+      "findings": [
+        "missing: \"всего n сомножителей\". The Russian states the product has exactly n factors, while the English only says the last factor has n ones, leaving the number of factors unstated."
+      ],
+      "reason": "I added that the product has a total of $n$ factors, as stated in the Russian.",
+      "before": "Let $[n]!$ denote the product $1 \\cdot 11 \\cdot 111 \\cdot \\ldots \\cdot 11\\ldots11$, where the last factor has $n$ ones. Prove that the number $[n+m]!$ is divisible by the product $[n]! \\cdot [m]!$.",
+      "after": "Let $[n]!$ denote the product $1 \\cdot 11 \\cdot 111 \\cdot \\ldots \\cdot 11\\ldots11$, with a total of $n$ factors, where the last factor has $n$ ones. Prove that the number $[n+m]!$ is divisible by the product $[n]! \\cdot [m]!$."
+    }
+  ],
+  "disagreements": [],
+  "problem_models": {},
+  "repair_prompt_version": "v1"
+}

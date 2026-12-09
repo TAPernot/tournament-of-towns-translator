@@ -1,0 +1,65 @@
+{
+  "set_id": "41-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "1f653e9823bc19c0",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "bc9cb361571d813f",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/41/spring-41-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "The map of Quadrlandia is a square grid of $6 \\times 6$ cells. Each cell is either a kingdom or a disputed territory. There are 27 kingdoms in all, and 9 disputed territories. A disputed territory is claimed by all the neighbouring kingdoms and only by them (that is, by kingdoms whose cells share a side or a vertex with it). Could every pair of disputed territories be claimed by a different number of kingdoms?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "What is the greatest number of distinct integers that can be written in a row so that the sum of every 11 consecutive numbers is 100 or 101?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A parallelogram $APQC$ is constructed on the diagonal $AC$ of rhombus $ABCD$ so that point $B$ lies inside it and side $AP$ is equal in length to a side of the rhombus. Prove that $B$ is the point of intersection of the altitudes of triangle $DPQ$.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "An integer $n$ is such that the equation $x^2 + y^2 + z^2 - xy - yz - zx = n$ has a solution in integers $x, y, z$. Prove that the equation $x^2 + y^2 - xy = n$ then also has a solution in integers $x, y$.",
+        "author_en": "Alexander Yuran",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "On an $8 \\times 8$ board, two identical pieces stand on squares $a1$ and $c3$. Petya and Vasya take turns, with Petya going first. On their turn, a player chooses either piece and moves it either vertically upwards or horizontally to the right by any number of squares. The winner is the player who moves a piece to square $h8$. Which player can play in such a way as to always win, whatever the opponent does? Only one piece may stand on any square, and a piece cannot jump over another piece.",
+        "author_en": "Vladimir Kovalji",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

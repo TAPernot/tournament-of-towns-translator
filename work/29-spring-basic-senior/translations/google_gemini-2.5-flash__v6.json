@@ -1,0 +1,28 @@
+{
+  "set_id": "29-spring-basic-senior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "63d695a682dc3f64",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "could not read the reply as JSON: Invalid control character at: line 29 column 60 (char 1614)"
+  ],
+  "control_flags": [
+    "not compared: there is no readable translation"
+  ],
+  "meaning_flags": [
+    "meaning check skipped: the code checks failed"
+  ],
+  "meaning_check": null,
+  "control": null,
+  "reused": {},
+  "sharing_notes": [
+    "problems [1] are shared with 29-spring-basic-junior but translated here: 29-spring-basic-junior is not translated yet"
+  ],
+  "translation": {
+    "raw": "```json\n{\n \"problems\": [\n  {\n   \"number\": 1,\n   \"text_en\": \"There are thirty cards, with a number written on each: on ten cards it is $a$, on another ten it is $b$, and on the remaining ten it is $c$ (the numbers $a, b, c$ are all different). It is known that for any five cards, another five can be chosen such that the sum of the numbers on these ten cards is zero. Prove that one of the numbers $a, b, c$ is equal to zero.\",\n   \"author_en\": \"\",\n   \"translator_note\": \"\"\n  },\n  {\n   \"number\": 2,\n   \"text_en\": \"Is it possible for the least common multiple of the positive integers 1, 2, 3, ..., $n$ to be 2008 times greater than the least common multiple of the positive integers 1, 2, 3, ..., $m$?\",\n   \"author_en\": \"\",\n   \"translator_note\": \"\"\n  },\n  {\n   \"number\": 3,\n   \"text_en\": \"In triangle $ABC$, angle $A$ is a right angle. $M$ is the midpoint of $BC$, and $H$ is the foot of the altitude from vertex $A$. A line passing through point $M$ perpendicular to $AC$ intersects the circumcircle of triangle $AMC$ a second time at point $P$. Prove that segment $BP$ bisects segment $AH$.\",\n   \"author_en\": \"\",\n   \"translator_note\": \"\"\n  },\n  {\n   \"number\": 4,\n   \"text_en\": \"A convex polygon and a square are given. It is known that no matter how two copies of the polygon are placed inside the square, there will be a point belonging to both copies. Prove that no matter how three copies of the polygon are placed inside the square, there will be a point belonging to all three copies.\",\n   \"author_en\": \"\",\n   \"translator_note\": \"\"\n  },\n  {\n   \"number\": 5,\n   \"text_en\": \"A table is given (see diagram on the right).\n1 2 3 4 5 6 7\n7 1 2 3 4 5 6\n6 7 1 2 3 4 5\n5 6 7 1 2 3 4\n4 5 6 7 1 2 3\n3 4 5 6 7 1 2\n2 3 4 5 6 7 1\nYou can rearrange the rows, and you can also rearrange the columns (in any order). How many different tables can be obtained from the given table in this way?\",\n   \"author_en\": \"\",\n   \"translator_note\": \"\"\n  }\n ],\n \"notes_en\": \"\"\n}\n```"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T09:42:20Z",
+  "seconds": 3.6,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.248481,
+  "sets": [
+    {
+      "set_id": "43-fall-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/43-fall-basic-junior.pdf",
+      "seconds": 2.6
+    },
+    {
+      "set_id": "48-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/48-fall-advanced-junior.pdf",
+      "seconds": 2.7
+    },
+    {
+      "set_id": "06-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/06-spring-advanced-junior.pdf",
+      "seconds": 1.8
+    },
+    {
+      "set_id": "04-round1-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/04-round1-advanced-senior.pdf",
+      "seconds": 0.8
+    },
+    {
+      "set_id": "02-single-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "page 2 holds no problem text (only the footer)"
+      ],
+      "output_path": "pilot/senior/advanced/02-single-advanced-senior.pdf",
+      "seconds": 0.8
+    }
+  ]
+}

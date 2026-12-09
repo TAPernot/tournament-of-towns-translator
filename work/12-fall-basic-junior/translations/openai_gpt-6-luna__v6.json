@@ -1,0 +1,58 @@
+{
+  "set_id": "12-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "17ef81dab474c006",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "bcf37cec00fa7446",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Prove that if the product of two positive numbers is greater than their sum, then their sum is greater than four.",
+        "author_en": "N. Vasiliev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "The vertices of an equilateral triangle lie on the sides $AB$, $CD$ and $EF$ of a regular hexagon $ABCDEF$. Prove that they have a common centre.",
+        "author_en": "N. Sedrakyan",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Find 10 positive integers with the property that their sum is divisible by each of them.",
+        "author_en": "S. Fomin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A board measuring 100 by 100 is divided into 10000 unit squares. One of them was cut out, creating a hole. Is it possible to cover the remaining part of the board with isosceles right-angled triangles with hypotenuse length 2, so that their hypotenuses lie along the sides of the squares and their legs lie along the diagonals, and so that the triangles do not overlap one another or overhang the board?",
+        "author_en": "S. Fomin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

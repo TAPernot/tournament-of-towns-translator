@@ -1,0 +1,110 @@
+{
+  "set_id": "27-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "27d1f5efb64ba8e6",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 4: translator note: The source has an isolated “2” after the semicolon following part (a); it has been retained."
+  ],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "ab6162691099fedd",
+    "cached": true
+  },
+  "control": null,
+  "reused": {
+    "3": {
+      "from_set": "27-fall-basic-junior",
+      "from_number": 5,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Is it possible to fit two perfect cubes between consecutive perfect squares? In other words, does the inequality $n^2 < a^3 < b^3 < (n+1)^2$ have a solution in integers?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A segment of length $\\sqrt{2} + \\sqrt{3} + \\sqrt{5}$ is given. Is it possible to construct a segment of length 1 using a compass and an unmarked straightedge?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There are 6 coins, one of which is counterfeit (it differs in weight from a genuine coin, but its weight, like the weight of a genuine coin, is unknown). How can the counterfeit coin be found in 3 weighings using scales that show the total weight of the coins being weighed?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Squares are constructed externally on the sides of right-angled triangle $ABC$, with centres $D$, $E$ and $F$. Prove that the ratio of the areas of triangles $DEF$ and $ABC$ is\n(a) greater than 1; 2\n(b) no less than 2.",
+        "author_en": "",
+        "translator_note": "The source has an isolated “2” after the semicolon following part (a); it has been retained."
+      },
+      {
+        "number": 5,
+        "text_en": "A cube was lying on a plane. It was rolled several times over its edges so that it ended up again in its initial position with the same face upwards. Could the top face have rotated through 90 degrees in the process relative to its initial position? * Note. The notation $\\sqrt{2} + \\sqrt{3} + \\sqrt{5}$ means: the square root of two plus the square root of three plus the square root of five.",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "repairs": [
+    {
+      "number": 5,
+      "by": "openai/gpt-6-luna",
+      "findings": [
+        "missing: \"при этом\". The Russian asks whether the top face could have turned during the rolling process ('при этом'), while the English question does not refer to the process, so the scope of the question is slightly weakened."
+      ],
+      "reason": "I added “in the process” to reflect that the question asks whether the rotation could happen during the rolling.",
+      "before": "A cube was lying on a plane. It was rolled several times over its edges so that it ended up again in its initial position with the same face upwards. Could the top face have rotated through 90 degrees relative to its initial position? * Note. The notation $\\sqrt{2} + \\sqrt{3} + \\sqrt{5}$ means: the square root of two plus the square root of three plus the square root of five.",
+      "after": "A cube was lying on a plane. It was rolled several times over its edges so that it ended up again in its initial position with the same face upwards. Could the top face have rotated through 90 degrees in the process relative to its initial position? * Note. The notation $\\sqrt{2} + \\sqrt{3} + \\sqrt{5}$ means: the square root of two plus the square root of three plus the square root of five."
+    }
+  ],
+  "disagreements": [],
+  "problem_models": {},
+  "repair_prompt_version": "v1",
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/27-fall-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [
+        "problem 5: meaning check: missing: \"при этом\". The Russian asks whether the top face could have turned during the rolling process ('при этом'), while the English question does not refer to the process, so the scope of the question is slightly weakened."
+      ],
+      "request_hash": "27d1f5efb64ba8e6",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "ed7918eeca76cefb"
+    },
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "repair",
+      "problems": [
+        5
+      ],
+      "request_hash": "3ea7835dd5d00c9c",
+      "review_request_hash": "ab6162691099fedd",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "problems_found": []
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

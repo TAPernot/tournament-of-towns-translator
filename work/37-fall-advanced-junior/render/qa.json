@@ -1,0 +1,38 @@
+{
+  "set_id": "37-fall-advanced-junior",
+  "output_path": "pilot/junior/advanced/37-fall-advanced-junior.pdf",
+  "output_sha256": "553aac2b8a2a187c1697eb8218d3063948d18b16429f789dcbc1fbf0b466ccbe",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 37th Tournament 2015-2016 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 25 October 2015",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/37/os-37-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/37-fall-advanced-junior/render/page-1.png",
+    "work/37-fall-advanced-junior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/37/fall-37-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "8aebaf6a726ad316",
+    "cached": true
+  },
+  "meaning_flags": []
+}

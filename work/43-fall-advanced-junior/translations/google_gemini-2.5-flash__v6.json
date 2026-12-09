@@ -1,0 +1,79 @@
+{
+  "set_id": "43-fall-advanced-junior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "4458982e0f4ec7c6",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "369e1c5011a04810",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/43/fall-43-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "There are $n > 2$ distinct non-zero numbers written in a row, such that each subsequent number is greater than the previous one by the same amount. The reciprocals of these $n$ numbers were also written in a row (possibly in a different order) such that each subsequent number is greater than the previous one by the same amount (possibly different from the first case). What could $n$ be equal to?",
+        "author_en": "Alexey Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "On a table there are 8 possible horizontal $1 \\times 3$ strips made of three $1 \\times 1$ squares, each of which is either white or grey (see picture). It is allowed to move the strips in any direction by any (not necessarily integer) distances, without rotating or flipping them. Is it possible to arrange the strips on the table such that all white points form a polygon bounded by a closed non-self-intersecting polygonal line, and all grey points also form such a polygon? (The strips must not overlap.)",
+        "author_en": "Mikhail Ilyinsky",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A circle is inscribed in a right-angled triangle with hypotenuse of length 1. A straight line is drawn through its tangency points with the legs. What length of segment can the circumcircle of the original triangle cut off on this line?",
+        "author_en": "Maxim Volchkevich",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "The number 7 is written on the board. Petya and Vasya take turns appending one digit to the current number, Petya starts. A digit can be appended to the beginning of the number (except zero), to its end, or between any two digits. The player whose move makes the number on the board a perfect square wins. Can anyone guarantee a win, no matter how the opponent plays?",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Parallelogram $ABCD$ is divided by diagonal $BD$ into two equal triangles. A regular hexagon is inscribed in triangle $ABD$ such that two of its adjacent sides lie on $AB$ and $AD$, and one of its vertices lies on $BD$. A regular hexagon is inscribed in triangle $CBD$ such that two of its adjacent vertices lie on $CB$ and $CD$, and one of its sides lies on $BD$. Which of the hexagons is larger?",
+        "author_en": "Konstantin Knop",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Let $\\lfloor x \\rfloor$ denote the integer part of the number $x$ (that is, the greatest integer not exceeding $x$). Prove for any positive integers $a_1, a_2, \\dots, a_n$ the inequality $\\left\\lfloor \\frac{a_1^2}{a_2} \\right\\rfloor + \\left\\lfloor \\frac{a_2^2}{a_3} \\right\\rfloor + \\dots + \\left\\lfloor \\frac{a_n^2}{a_1} \\right\\rfloor \\ge a_1 + a_2 + \\dots + a_n$.",
+        "author_en": "Maxim Didin",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "On a table, 20 buns with sugar and 20 buns with cinnamon are laid out in a row in an arbitrary order. Malysh and Karlsson take them in turns, Malysh starts. In one move, one bun can be taken from either end. Malysh wants to end up with ten buns of each type, and Karlsson tries to prevent him. Can Malysh achieve his goal for any initial arrangement of buns, no matter how Karlsson acts?",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

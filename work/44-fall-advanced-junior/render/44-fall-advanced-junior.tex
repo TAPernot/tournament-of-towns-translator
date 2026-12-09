@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,bottom=3.2cm,footskip=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\hypersetup{pdftitle={Tournament of Towns - 44th Tournament 2022-2023 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 23 October 2022}, pdfsubject={Unofficial English translation of https://www.turgor.ru/problems/44/os-44-sl-avt.pdf},
+  pdfauthor={}, pdfcreator={tot-archive-agent}, pdfkeywords={}, colorlinks=true, urlcolor=black}
+% The disclosure sits at the foot of every page, so it can't spill onto a page of its own.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\parbox[t]{0.86\textwidth}{\scriptsize Unofficial English translation of the Russian original,
+  \url{https://www.turgor.ru/problems/44/os-44-sl-avt.pdf}. Problem text, authors and notes translated by a language model (openai/gpt-6-luna, prompt v6) and checked
+  automatically; numbers, points, dates and the scoring rule are taken from the source by code. Solutions are not included. Diagrams are copied from the Russian original.}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\problem}[2]{\par\bigskip\textbf{#1.}\ \textit{#2}\ }
+\renewcommand{\author}[1]{\par\hfill\textit{#1}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Tournament of Towns}\\[3pt]
+44th Tournament, 2022–2023\\
+Autumn Round --- 23 October 2022\\[3pt]
+{\large\bfseries Advanced Paper (A-level), Junior: Grades 8–9}
+\end{center}
+\begin{center}\itshape The final score is based on the three problems with the best results; points for parts of the same problem are added together.\end{center}
+\problem{1}{[4 points]}
+One hundred friends, including Petya and Vasya, live in several cities. Petya found the distance from his city to the city of each of the other 99 friends and added these 99 numbers. Vasya did the same. Petya got 1000 km. What is the greatest number Vasya could have got? (Treat the cities as points in the plane; if two people live in the same city, the distance between their cities is taken to be zero.)
+\author{Boris Frenkin}
+\problem{2}{[5 points: (a) 2, (b) 3]}
+A separate card was made for each of the numbers $1, 19, 199, 1999$, and so on, and that number was written on it. \\
+(a) Is it possible to choose at least three cards so that the sum of the numbers on them is a number all of whose digits, except one, are 2? \\
+(b) Suppose several cards are chosen so that the sum of the numbers on them is a number all of whose digits, except one, are 2. What could its digit that is different from 2 be?
+\author{Sergey Markelov}
+\problem{3}{[6 points]}
+Baron Munchausen claims that he drew a polygon and a point inside it so that every straight line passing through this point divides the polygon into three polygons. Could the baron be right?
+\author{Tatyana Kazitsyna}
+\problem{4}{[7 points]}
+Let $n > 1$ be an integer. A rook stands in one of the squares of an infinite white square-grid board. On each move, it moves exactly $n$ squares vertically or horizontally across the board, colouring the $n$ squares it passes over black. After making several such moves, without passing through any square twice, the rook returned to its starting square. The black squares form a closed contour. Prove that the number of white squares inside this contour leaves a remainder of 1 when divided by $n$.
+\author{Alexander Gribalko}
+\problem{5}{[9 points]}
+Triangles $XAB$, $YBC$, $ZCD$ and $TDE$ are constructed outwards on the sides of the regular nine-gon $ABCDEFGHI$. The angles $X$, $Y$, $Z$ and $T$ of these triangles are each $20^\circ$, and each of the angles $\angle XAB$, $\angle YBC$, $\angle ZCD$ and $\angle TDE$ is $20^\circ$ greater than the preceding one. Prove that the points $X$, $Y$, $Z$ and $T$ lie on one circle.
+\par\smallskip{\centering\includegraphics[width=155pt]{figure-1.pdf}\par}\smallskip
+
+\author{Egor Bakaev}
+\problem{6}{[10 points]}
+Petya added a positive integer $M$ to a positive integer $N$ and noticed that the sum of the digits of the result was the same as that of $N$. Then he added $M$ to the result again, then once more, and so on. Is he guaranteed to get, at some point, a number whose digit sum is again the same as that of $N$?
+\author{Alexander Shapovalov}
+\problem{7}{[11 points: (a) 3, (b) 8]}
+It is known that among several banknotes whose denominations are pairwise distinct positive integers, exactly $N$ are counterfeit. In one test, a detector determines the sum of the denominations of all the genuine banknotes in a set we choose. Prove that all the counterfeit banknotes can be found in $N$ tests if \\
+(a) $N = 2$; \\
+(b) $N = 3$.
+\author{Sergey Tokarev}
+
+
+\end{document}

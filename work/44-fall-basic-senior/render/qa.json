@@ -1,0 +1,38 @@
+{
+  "set_id": "44-fall-basic-senior",
+  "output_path": "pilot/senior/basic/44-fall-basic-senior.pdf",
+  "output_sha256": "c849abcd9e4782aca384dca5f794a807efee48ef3d2c05f2567333a4ec446848",
+  "status": "needs_review",
+  "problems": [
+    "page 2 holds no problem text (only the footer)"
+  ],
+  "pages": 2,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 44th Tournament 2022-2023 - Autumn Round - Basic Paper (O-level), Senior: Grades 10–11 - 9 October 2022",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/44/os-44-baz-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/44-fall-basic-senior/render/page-1.png",
+    "work/44-fall-basic-senior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/44/fall-44-O-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "2ee2435677f83676",
+    "cached": true
+  },
+  "meaning_flags": []
+}

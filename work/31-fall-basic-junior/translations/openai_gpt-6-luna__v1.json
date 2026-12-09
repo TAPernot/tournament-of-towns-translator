@@ -1,0 +1,52 @@
+{
+  "set_id": "31-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v1",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 2: numbers missing from the translation: ['10', '10']",
+    "problem 5: numbers missing from the translation: ['2000']"
+  ],
+  "control_flags": [
+    "problem 5: numbers in the official text but not ours: ['2000']"
+  ],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_JOproblems.pdf",
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Can a square be cut into 9 squares and colored so that there are 1 white square, 3 gray squares, and 5 black squares, with squares of the same color equal in size and squares of different colors unequal in size?",
+        "author_en": "N. I. Avilov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are 40 weights with masses of 1 g, 2 g, ..., 40 g. Ten weights with even masses are chosen and placed on the left pan of a balance. Then ten weights with odd masses are chosen and placed on the right pan. The balance is in equilibrium. Prove that on one of the pans there are two weights whose masses differ by 20 g.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A cardboard circle of radius 5 cm lies on a table. Petya places cardboard squares of side 5 cm outside the circle, as long as possible, subject to the following conditions:\n1) One vertex of each square lies on the boundary of the circle;\n2) The squares do not overlap;\n3) Each successive square touches the preceding square at a vertex. Determine how many squares Petya can place, and prove that the last and first squares also touch at vertices.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A seven-digit code consisting of seven different digits is called good. The safe's password is a good code. It is known that the safe will open if a good code is entered and, in at least one position, its digit matches the corresponding digit of the password. Is it possible to guarantee opening the safe in fewer than 7 attempts?",
+        "author_en": "D. V. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Two thousand people registered on a new website. Each invited 1000 people to be their friends. Two people are declared friends if and only if each invited the other to be their friend. What is the smallest number of pairs of friends that could have formed?",
+        "author_en": "A. Yu. Evnin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "set_id": "36-spring-advanced-junior",
+  "output_path": "pilot/junior/advanced/36-spring-advanced-junior.pdf",
+  "output_sha256": "2ab786b4929262ae1111204b16c25062390ac5ca1d7067e5a7e7a6a6638fd3aa",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 36th Tournament 2014-2015 - Spring Round - Advanced Paper (A-level), Junior: Grades 8–9 - 15 March 2015",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/36/vs-36-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/36-spring-advanced-junior/render/page-1.png",
+    "work/36-spring-advanced-junior/render/page-2.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b23900d9f14f69c7",
+    "cached": true
+  },
+  "meaning_flags": []
+}

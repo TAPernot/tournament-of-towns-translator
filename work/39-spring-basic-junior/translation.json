@@ -1,0 +1,78 @@
+{
+  "set_id": "39-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "757efee92ec062d5",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "729f4c8ac2c59b16",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/39/spring-39-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "6 non-attacking rooks were placed on a $6 \\times 6$ board. Then every square not occupied by a rook was coloured according to the following rule: if the rooks threatening that square are at equal distances from it, the square is coloured red, and if they are at different distances from it, it is coloured blue. Could all the unoccupied squares turn out to be\n(a) red;\n(b) blue?",
+        "author_en": "Igor Akulich",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A point $K$ was marked on the hypotenuse $AB$ of right-angled triangle $ABC$, and a point $L$ was marked on the leg $AC$, so that $AK = AC$, $BK = LC$. Segments $BL$ and $CK$ intersect at point $M$. Prove that triangle $CLM$ is isosceles.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Integers were placed in a $4 \\times 4$ square so that the sum of the numbers in each of the eight rows (rows and columns) is the same. Seven numbers are known, and the others are hidden (see figure). Can the hidden numbers be recovered from the information given:\n(a) at least one hidden number;\n(b) at least two hidden numbers?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Three positive integers are given. Each of the given numbers is divisible by the greatest common divisor of the other two. The least common multiple of each pair of the given numbers is divisible by the remaining number. Must all three numbers be equal?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "30 points were marked in the plane, no three of which lie on one straight line, and 7 red straight lines were drawn, none of which passes through any of the marked points. Could it happen that every segment joining any two marked points intersects at least one red line?",
+        "author_en": "Pavel Kozhevnikov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/39-spring-basic-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "757efee92ec062d5",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "729f4c8ac2c59b16"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

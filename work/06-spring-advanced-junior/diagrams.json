@@ -1,0 +1,20 @@
+{
+  "set_id": "06-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v1",
+  "figures": [
+    "a diagram drawn with text characters (<PRE>) in the HTML source"
+  ],
+  "diagrams": [
+    {
+      "number": 4,
+      "kind": "diagram",
+      "description": "A square divided into five rectangles: four at its corners and one in the middle. The interior boundaries form a staggered, rectangular spiral around the middle rectangle."
+    }
+  ],
+  "problems": [],
+  "request_hash": "484efcec27881851",
+  "cost_usd": 0.0,
+  "cached": true,
+  "fake": false
+}

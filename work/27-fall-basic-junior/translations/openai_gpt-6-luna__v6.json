@@ -1,0 +1,65 @@
+{
+  "set_id": "27-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "c1aa9e54268e7408",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "14f311bfad62d4d0",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A triangle $ABC$ is given. The points $M_1$, $M_2$, $M_3$ are the midpoints of the sides $AB$, $BC$ and $AC$, and the points $H_1$, $H_2$, $H_3$ are the feet of the altitudes lying on those same sides. Prove that a triangle can be formed with the segments $H_1M_2$, $H_2M_3$ and $H_3M_1$ as its sides.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A number is written at each vertex of a cube. Each number is replaced by the arithmetic mean of the numbers at the three neighbouring vertices (all the numbers are replaced simultaneously). After 10 such operations, each vertex has its original number again. Must all the original numbers have been the same?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A segment of unit length is divided into eleven segments, each of length at most $a$. For which values of $a$ can we be sure that any three of the resulting segments can form a triangle?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A chess piece can move 8 or 9 squares horizontally or vertically. It is forbidden to visit the same square twice. What is the greatest number of squares the piece can visit on a $15 \\times 15$ board? (The piece may start from any square.)",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are 6 coins, one of which is counterfeit (it differs in weight from a genuine coin, but its weight, like the weight of a genuine coin, is unknown). How can the counterfeit coin be found in 3 weighings using scales that show the total weight of the coins being weighed?",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

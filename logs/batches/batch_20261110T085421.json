@@ -1,0 +1,69 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:54:21Z",
+  "seconds": 97.4,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.241593,
+  "sets": [
+    {
+      "set_id": "43-fall-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "diagrams": "described",
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/43-fall-basic-junior.pdf",
+      "seconds": 33.0
+    },
+    {
+      "set_id": "48-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "diagrams": "described",
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/48-fall-advanced-junior.pdf",
+      "seconds": 55.6
+    },
+    {
+      "set_id": "04-round1-advanced-senior",
+      "status": "error",
+      "problems": [
+        "RenderError: maths uses commands not on the allowed list: ['overrightarrow'] in '$\\\\overrightarrow{MK_1} + \\\\overrightarrow{MK_2} + \\\\cdots + \\\\overrightarrow{MK_n}$'"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 104, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 77, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 390, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen, printable), render_dir, set_id)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: maths uses commands not on the allowed list: ['overrightarrow'] in '$\\\\overrightarrow{MK_1} + \\\\overrightarrow{MK_2} + \\\\cdots + \\\\overrightarrow{MK_n}$'\n"
+    },
+    {
+      "set_id": "02-single-advanced-senior",
+      "status": "error",
+      "problems": [
+        "RenderError: LaTeX failed: f)\nNo file 02-single-advanced-senior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n\n! LaTeX Error: There's no line here to end.\n\nSee the LaTeX manual or LaTeX Companion for explanation.\nType  H <return>  for immediate help.\n ...                                              \n                                                  \nl.26 \\\\\n       [3pt]\nNo pages of output.\nTranscript written on 02-single-advanced-senior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 104, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 77, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 390, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen, printable), render_dir, set_id)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: LaTeX failed: f)\nNo file 02-single-advanced-senior.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(color.sty (color.cfg) (xetex.def)) (nameref.sty (refcount.sty)\n(gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n\n! LaTeX Error: There's no line here to end.\n\nSee the LaTeX manual or LaTeX Companion for explanation.\nType  H <return>  for immediate help.\n ...                                              \n                                                  \nl.26 \\\\\n       [3pt]\nNo pages of output.\nTranscript written on 02-single-advanced-senior.log.\n===============================================================================\nerror: the XeTeX engine had an unrecoverable error\ncaused by: halted on potentially-recoverable error as specified\n\n"
+    },
+    {
+      "set_id": "29-spring-basic-senior",
+      "status": "error",
+      "problems": [
+        "RenderError: maths uses commands not on the allowed list: ['\\\\', 'begin', 'end'] in '$\\\\begin{array}{rrrrrrr}1&2&3&4&5&6&7\\\\\\\\7&1&2&3&4&5&6\\\\\\\\6&7&1&2&3&4&5\\\\\\\\5&6&7&1&2&3&4\\\\\\\\4&5&6&7&1&2&3\\\\\\\\3&4&5&6&7&1&2\\\\\\\\2&3&4&5&6&7&1\\\\end{array}$'"
+      ],
+      "traceback": "Traceback (most recent call last):\n  File \"harness/batch.py\", line 104, in one\n    summary = run_set(set_id, fake, output_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/batch.py\", line 77, in run_set\n    qa = render.render(set_id, output_root)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"harness/render.py\", line 390, in render\n    pdf, log = compile_pdf(build_tex(row, extracted, chosen, printable), render_dir, set_id)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nharness.render.RenderError: maths uses commands not on the allowed list: ['\\\\', 'begin', 'end'] in '$\\\\begin{array}{rrrrrrr}1&2&3&4&5&6&7\\\\\\\\7&1&2&3&4&5&6\\\\\\\\6&7&1&2&3&4&5\\\\\\\\5&6&7&1&2&3&4\\\\\\\\4&5&6&7&1&2&3\\\\\\\\3&4&5&6&7&1&2\\\\\\\\2&3&4&5&6&7&1\\\\end{array}$'\n"
+    },
+    {
+      "set_id": "12-fall-advanced-senior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 1: no author found"
+      ],
+      "seconds": 0.0
+    }
+  ]
+}

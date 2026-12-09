@@ -1,0 +1,25 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:59:53Z",
+  "seconds": 0.7,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.248481,
+  "sets": [
+    {
+      "set_id": "06-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "diagrams": "described",
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "raw LaTeX on the page (a formula did not render)"
+      ],
+      "output_path": "pilot/junior/advanced/06-spring-advanced-junior.pdf",
+      "seconds": 0.7
+    }
+  ]
+}

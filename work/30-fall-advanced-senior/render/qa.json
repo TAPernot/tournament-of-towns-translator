@@ -1,0 +1,38 @@
+{
+  "set_id": "30-fall-advanced-senior",
+  "output_path": "pilot/senior/advanced/30-fall-advanced-senior.pdf",
+  "output_sha256": "f202676d203fdd86357c6b3e3dc463fd3b7f06a7af6618dec825c1bc81828cb0",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 30th Tournament 2008-2009 - Autumn Round - Advanced Paper (A-level), Senior: Grades 10–11 - 26 October 2008",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/30/os30os.tex",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/30-fall-advanced-senior/render/page-1.png",
+    "work/30-fall-advanced-senior/render/page-2.png"
+  ],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2008F_SAproblems.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0026877,
+    "request_hash": "8f3c4d6cadb63617",
+    "cached": false
+  },
+  "meaning_flags": []
+}

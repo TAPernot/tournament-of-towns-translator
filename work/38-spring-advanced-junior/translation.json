@@ -1,0 +1,92 @@
+{
+  "set_id": "38-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "c99c87c888db0808",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "894c9f380374b814",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/38/spring-38-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "There were 10 participants in a chess tournament. In each round, the participants were split into pairs, and the two participants in each pair played one game against each other. By the end, every participant had played every other participant exactly once, and in at least half of all the games the participants were fellow townspeople (from the same town). Prove that in every round at least one game was between fellow townspeople.",
+        "author_en": "B. R. Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "(a) Is it possible to draw a polygon on squared paper and divide it into two equal parts with a cut of the shape shown in the top picture?\n(b) Solve the same problem for a cut of the shape shown in the middle picture.\n(c) Solve the same problem for a cut of the shape shown in the bottom picture. (In all parts, the cut lies inside the polygon, and only its endpoints reach the boundary. The sides of the polygon and the segments of the cut run along grid lines; the small segments are half as long as the large ones.)",
+        "author_en": "Yu. S. Markelov, a 7th-grade student",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Several positive numbers were taken, and the following sequence was constructed from them: $a_1$ is the sum of the original numbers, $a_2$ is the sum of the squares of the original numbers, $a_3$ is the sum of the cubes of the original numbers, and so on.\n(a) Could the sequence decrease up to $a_5$ ($a_1 > a_2 > a_3 > a_4 > a_5$) and then increase from $a_5$ onwards ($a_5 < a_6 < a_7 < \\dots$)?\n(b) Could the opposite happen: the sequence increases up to $a_5$, and then decreases from $a_5$ onwards?",
+        "author_en": "A. K. Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "In a convex hexagon $ABCDEF$, all the sides are equal, and also $AD = BE = CF$. Prove that a circle can be inscribed in this hexagon.",
+        "author_en": "B. A. Obukhov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The weight of each weight in a set is a non-integer number of grams. These weights can be used to balance any whole-number weight from 1 g to 40 g (the weights are placed on one pan of the balance, and the weight being measured on the other). What is the smallest number of weights in such a set?",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A grasshopper can jump along a strip of $n$ cells by 8, 9 or 10 cells in either direction. Call a positive integer $n$ jumpable if the grasshopper can start on some cell and travel along the whole strip, visiting each cell exactly once. Find at least one $n > 50$ that is not jumpable.",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Dominoes of size $1 \\times 2$ are placed without overlapping on an $8 \\times 8$ chessboard. The dominoes may extend beyond the edge of the board, but the centre of each domino must lie strictly inside the board (not on its edge). Place on the board, in this way,\n(a) at least 40 dominoes;\n(b) at least 41 dominoes;\n(c) more than 41 dominoes.",
+        "author_en": "M. A. Evdokimov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/38-spring-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "c99c87c888db0808",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "894c9f380374b814"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

@@ -1,0 +1,35 @@
+{
+  "set_id": "41-spring-basic-junior",
+  "output_path": "pilot/junior/basic/41-spring-basic-junior.pdf",
+  "output_sha256": "01eff28c51336f5877f22dbf584601ac8fb9031bf0894f2b5b7dcaa4aea476b6",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 41st Tournament 2019-2020 - Spring Round - Basic Paper (O-level), Junior: Grades 8–9 - 16 February 2020",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/41/vs-41-baz-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/41-spring-basic-junior/render/page-1.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/41/spring-41-O-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "bc9cb361571d813f",
+    "cached": true
+  },
+  "meaning_flags": []
+}

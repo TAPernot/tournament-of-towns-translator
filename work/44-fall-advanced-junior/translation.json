@@ -1,0 +1,92 @@
+{
+  "set_id": "44-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "2d670325fb065b3f",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "ce0c93384b3ff1ae",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/44/fall-44-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "One hundred friends, including Petya and Vasya, live in several cities. Petya found the distance from his city to the city of each of the other 99 friends and added these 99 numbers. Vasya did the same. Petya got 1000 km. What is the greatest number Vasya could have got? (Treat the cities as points in the plane; if two people live in the same city, the distance between their cities is taken to be zero.)",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A separate card was made for each of the numbers $1, 19, 199, 1999$, and so on, and that number was written on it.\n(a) Is it possible to choose at least three cards so that the sum of the numbers on them is a number all of whose digits, except one, are 2?\n(b) Suppose several cards are chosen so that the sum of the numbers on them is a number all of whose digits, except one, are 2. What could its digit that is different from 2 be?",
+        "author_en": "Sergey Markelov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Baron Munchausen claims that he drew a polygon and a point inside it so that every straight line passing through this point divides the polygon into three polygons. Could the baron be right?",
+        "author_en": "Tatyana Kazitsyna",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Let $n > 1$ be an integer. A rook stands in one of the squares of an infinite white square-grid board. On each move, it moves exactly $n$ squares vertically or horizontally across the board, colouring the $n$ squares it passes over black. After making several such moves, without passing through any square twice, the rook returned to its starting square. The black squares form a closed contour. Prove that the number of white squares inside this contour leaves a remainder of 1 when divided by $n$.",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Triangles $XAB$, $YBC$, $ZCD$ and $TDE$ are constructed outwards on the sides of the regular nine-gon $ABCDEFGHI$. The angles $X$, $Y$, $Z$ and $T$ of these triangles are each $20^\\circ$, and each of the angles $\\angle XAB$, $\\angle YBC$, $\\angle ZCD$ and $\\angle TDE$ is $20^\\circ$ greater than the preceding one. Prove that the points $X$, $Y$, $Z$ and $T$ lie on one circle.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Petya added a positive integer $M$ to a positive integer $N$ and noticed that the sum of the digits of the result was the same as that of $N$. Then he added $M$ to the result again, then once more, and so on. Is he guaranteed to get, at some point, a number whose digit sum is again the same as that of $N$?",
+        "author_en": "Alexander Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "It is known that among several banknotes whose denominations are pairwise distinct positive integers, exactly $N$ are counterfeit. In one test, a detector determines the sum of the denominations of all the genuine banknotes in a set we choose. Prove that all the counterfeit banknotes can be found in $N$ tests if\n(a) $N = 2$;\n(b) $N = 3$.",
+        "author_en": "Sergey Tokarev",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/44-fall-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "2d670325fb065b3f",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "ce0c93384b3ff1ae"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

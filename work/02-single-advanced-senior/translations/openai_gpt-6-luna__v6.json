@@ -1,0 +1,65 @@
+{
+  "set_id": "02-single-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "8fcdad1aeb326625",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "7ba1fc8eb46ff9aa",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "We shall say that two pyramids touch face-to-face if they have no common interior points and some face of one pyramid intersects some face of the other in a polygon. Is it possible to arrange 8 pyramids in space so that every pair touches face-to-face?",
+        "author_en": "A. Andzans, Riga",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "The game is played on an infinite plane. There are two players: one moves a single wolf counter, and the other moves K sheep counters. After the wolf moves, one of the sheep moves; then, after the wolf’s next move, one of the sheep moves again, and so on. On each move, both the wolf and the sheep may move in any direction by no more than one metre. Is it true that, for every number of sheep taking part in the game, there is an initial position such that the wolf will not catch any of the sheep?",
+        "author_en": "Folklore",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Prove that any positive real number can be represented as the sum of nine numbers whose decimal notation, for each of them, consists of the digits 0 and 7.",
+        "author_en": "E. Turkevich",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "K friends simultaneously learned K pieces of news, with each friend learning one piece of news. They began calling one another and exchanging news. Each conversation lasts 1 hour. Any number of pieces of news can be passed on in one conversation. What is the minimum number of hours needed for everyone to learn all the news? Consider three cases in this problem:\n(a) $N=64$,\n(b) $N=55$,\n(c) $N=100$.",
+        "author_en": "A. Andzans, Riga",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Six cells are marked on an infinite sheet of squared paper (see figure). Some cells contain counters. The positions of the counters may be changed according to the following rule: if the cell immediately above and the cell immediately to the right of a given counter are both empty, a counter is placed in each of these cells and the original counter is removed. The aim is to empty all six marked cells in some number of such operations. Is it possible to achieve this aim if\n(a) there are exactly 6 counters in the initial position, and they are on the marked cells;\n(b) there is exactly one counter in the initial position, and it is in the bottom-left marked cell?",
+        "author_en": "M. Kontsevich, Moscow",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

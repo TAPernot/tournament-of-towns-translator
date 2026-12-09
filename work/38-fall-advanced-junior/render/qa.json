@@ -1,0 +1,38 @@
+{
+  "set_id": "38-fall-advanced-junior",
+  "output_path": "pilot/junior/advanced/38-fall-advanced-junior.pdf",
+  "output_sha256": "7bc96eb2e093ab52c02e91a6db289e1cb6ec8e56d641d245b202daa339215406",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 38th Tournament 2016-2017 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 23 October 2016",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/38/os-38-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/38-fall-advanced-junior/render/page-1.png",
+    "work/38-fall-advanced-junior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/38/fall-38-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "8bc4ade64ee80e33",
+    "cached": true
+  },
+  "meaning_flags": []
+}

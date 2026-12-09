@@ -1,0 +1,79 @@
+{
+  "set_id": "46-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "1064b2540cf19cf4",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "c6ca65792097fe86",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/46/fall-46-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Baron Munchausen took several cards and wrote a positive integer on each one (the numbers may be repeated). The Baron claims that he used only two different digits, but when he found the sum of the numbers on each pair of cards, every digit from 1 to 9 occurred as a leading digit of one of these sums. Can the Baron's words be true?",
+        "author_en": "Maxim Didin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Petya and Vasya take turns drawing roads on a plane, with Petya going first. A road is a horizontal or vertical straight line along which one can travel in only one direction (chosen when the road is drawn). Can Vasya always act so that after each of his moves it is possible to travel, according to the rules, from any road intersection to any other, no matter how Petya acts?",
+        "author_en": "Alexander Perepechko",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "In acute triangle $ABC$, points $I$ and $O$ are the centres of the inscribed and circumscribed circles, respectively. Lines $AI$ and $CI$ meet the circumcircle of triangle $ABC$ again at points $N$ and $M$, respectively. Segments $MN$ and $BO$ intersect at point $X$. Prove that lines $XI$ and $AC$ are perpendicular.",
+        "author_en": "Fyodor Ivlev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "There are several bags of sweets for 10 children. The children start sharing the sweets among themselves. Each child, in turn, takes their share from each bag and leaves. The share is calculated as follows: divide the current number of sweets in each bag by the number of children remaining (including the child taking their share); if the division is not exact, round down to the nearest integer. Can everyone receive a different number of sweets,\n(a) if there are 8 bags in total;\n(b) if there are 9 bags in total?",
+        "author_en": "Alexey Glebov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "On each side of a convex polygon, a triangle is constructed whose third vertex is the intersection of the bisectors of the two angles of the polygon adjacent to that side. Prove that these triangles together cover the whole polygon.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Call a knight's move horizontal if it moves two squares horizontally and one square vertically, and call the other moves vertical. Place a knight on one of the squares of a $46 \\times 46$ board, and then make horizontal and vertical moves alternately. Prove that if visiting a square more than once is forbidden, no more than 2024 moves will be made.",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Two strictly increasing sequences of positive numbers are given, in each of which every term starting with the third is equal to the sum of the two preceding terms. It is known that each sequence contains at least one number that is not in the other sequence. What is the greatest possible number of common numbers in these sequences?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

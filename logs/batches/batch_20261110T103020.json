@@ -1,0 +1,22 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T10:30:20Z",
+  "seconds": 0.9,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.397656,
+  "sets": [
+    {
+      "set_id": "45-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/45-spring-advanced-junior.pdf",
+      "seconds": 0.9
+    }
+  ]
+}

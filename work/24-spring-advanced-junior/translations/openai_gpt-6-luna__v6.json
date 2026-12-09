@@ -1,0 +1,72 @@
+{
+  "set_id": "24-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "814c264ef865e53b",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "46456ade60533d43",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Vasya writes the quadratic equation $ax^2 + bx + c = 0$ on the board, where $a$, $b$ and $c$ are positive integers. After that, Petya may, if he wishes, replace one or two of the plus signs with minus signs. If both roots of the resulting equation are integers, Vasya wins; if the equation has no roots or at least one root is not an integer, Petya wins. Can Vasya choose the coefficients of the equation so that he is sure to beat Petya?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A triangle $ABC$ is given. Let $R$ be the radius of its circumcircle, $r$ the radius of its incircle, $a$ the length of its longest side, and $h$ the length of its shortest altitude. Prove that $R/r > a/h$.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "In a tournament, each of 15 teams played each of the other teams exactly once.\n(a) Prove that in at least one game, the teams that met had played a combined odd number of games in this tournament before that game.\n(b) Could there have been only one such game?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "There is a chocolate bar in the shape of an equilateral triangle with side length $n$, divided by grooves into small equal triangles with side length 1 (each side is divided into $n$ equal parts, and the division points on each pair of sides are joined by lines parallel to the third side). Two players play a game. On a turn, a player may break off a triangular piece of the chocolate bar along one of the grooves, eat it and pass the remainder to the other player. Whoever gets the last piece—a small triangle with side length 1—is the winner. A player who cannot make a move loses immediately. For each $n$, determine which player—the first player or their opponent—can play so as to always win, regardless of how the other player plays.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "What is the greatest number of cells of a $9 \\times 9$ board that can be cut along both diagonals without the board breaking into several pieces?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A trapezium with bases $AD$ and $BC$ is circumscribed about a circle, and $E$ is the point where its diagonals intersect. Prove that angle $AED$ cannot be acute.",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

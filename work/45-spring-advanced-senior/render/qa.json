@@ -1,0 +1,38 @@
+{
+  "set_id": "45-spring-advanced-senior",
+  "output_path": "pilot/senior/advanced/45-spring-advanced-senior.pdf",
+  "output_sha256": "65c072e805103f0a37d3cb6ab8c31740f19e3b6e25a2239ebfe72b68a7f8df16",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 45th Tournament 2023-2024 - Spring Round - Advanced Paper (A-level), Senior: Grades 10–11 - 10 March 2024",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/45/vs-45-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "used_fallback": true,
+  "page_images": [
+    "work/45-spring-advanced-senior/render/page-1.png",
+    "work/45-spring-advanced-senior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "10e4824404767d19",
+    "cached": true
+  },
+  "meaning_flags": []
+}

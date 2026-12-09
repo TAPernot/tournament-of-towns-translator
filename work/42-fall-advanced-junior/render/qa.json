@@ -1,0 +1,38 @@
+{
+  "set_id": "42-fall-advanced-junior",
+  "output_path": "pilot/junior/advanced/42-fall-advanced-junior.pdf",
+  "output_sha256": "d23d6d187da795e6b2016ea14938adba33e9672fc9e12ecc601ead9a9899ca91",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 42nd Tournament 2020-2021 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 25 October 2020",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/42/os-42-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/42-fall-advanced-junior/render/page-1.png",
+    "work/42-fall-advanced-junior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/42/fall-42-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "0ce1997ada8873c3",
+    "cached": true
+  },
+  "meaning_flags": []
+}

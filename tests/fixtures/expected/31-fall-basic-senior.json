@@ -1,0 +1,16 @@
+{
+  "_note": "Written by hand from the source page (31/index.php#turnir31ots), not from any tool output.",
+  "set_id": "31-fall-basic-senior",
+  "date": "2009-10-18",
+  "classes": "10-11",
+  "variant": "basic",
+  "scoring_note_contains": "по трем задачам",
+  "notes_contains": "сумма кубов",
+  "problems": [
+    {"number": 1, "points": 4, "author": "Д.В.Баранов",             "starts_with": "Семизначный код",        "numbers": ["7"]},
+    {"number": 2, "points": 4, "author": "В.В.Произволов",          "starts_with": "В пространстве расположена", "numbers": []},
+    {"number": 3, "points": 4, "author": "М.В.Мурашкин",            "starts_with": "Существуют ли такие",    "numbers": ["3", "100"]},
+    {"number": 4, "points": 4, "author": "П.А.Кожевников",          "starts_with": "На сторонах правильного 2009-угольника", "numbers": ["2009"]},
+    {"number": 5, "points": 5, "author": "И.В.Нетай, Д.В.Баранов",  "starts_with": "В стране две столицы",   "numbers": []}
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "set_id": "20-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "bce966bba2ff1539",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "261075a321a20c4c",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "There are 500 dollars in a bank. Two operations are allowed: take 300 dollars out of the bank, or put 198 dollars into it. These operations may be performed many times; however, there is no money other than the money initially in the bank. What is the largest amount that can be taken out of the bank, and how can this be done?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "$O$ is the point of intersection of the diagonals of parallelogram $ABCD$. Prove that if the circle passing through $A$, $B$ and $O$ is tangent to line $BC$, then the circle passing through $B$, $C$ and $O$ is tangent to line $CD$.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Two players are playing a game. The first writes digits from left to right in a row, arbitrarily alternating 0 and 1, until there are 1999 digits altogether. Each time the first player has written the next digit, the second player swaps two digits in the row already written (when only one digit has been written, the second player skips a turn). Can the second player always ensure that after their last turn the arrangement of digits is symmetric about the middle digit?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "$2n$ radii divide a disc into $2n$ equal sectors: $n$ blue and $n$ red, alternating in an arbitrary order. In the blue sectors, starting with one of them, write the numbers from $1$ to $n$ in the anticlockwise direction. In the red sectors, starting with one of them, write the same numbers, but in the clockwise direction. Prove that there is a semicircle in which all the numbers from $1$ to $n$ are written.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The incircle of triangle $ABC$ touches sides $AB$ and $AC$ at points $P$ and $Q$, respectively. $RS$ is a midline parallel to $AB$, and $T$ is the point of intersection of lines $PQ$ and $RS$. Prove that $T$ lies on the bisector of angle $B$ of the triangle.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A rook, moving vertically or horizontally to an adjacent square, visited all the squares of an $8 \\times 8$ chessboard in 64 moves and returned to its starting square. Prove that the number of vertical moves is not equal to the number of horizontal moves.",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

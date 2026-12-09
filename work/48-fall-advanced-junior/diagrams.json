@@ -1,0 +1,20 @@
+{
+  "set_id": "48-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v1",
+  "figures": [
+    "problem 3 refers to a figure ('рисун')"
+  ],
+  "diagrams": [
+    {
+      "number": 3,
+      "kind": "diagram",
+      "description": "A hexagon $ABCDEF$ with interior points $I$ and $J$ forming quadrilateral $AIDJ$. The six triangles outside it are marked alternately with lines and dots."
+    }
+  ],
+  "problems": [],
+  "request_hash": "13de74f87191ce8d",
+  "cost_usd": 0.00063405,
+  "cached": false,
+  "fake": false
+}

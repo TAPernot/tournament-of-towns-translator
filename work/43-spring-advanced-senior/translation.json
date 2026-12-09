@@ -1,0 +1,101 @@
+{
+  "set_id": "43-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "21834905e090e811",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "2": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "a885018642a8d548",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/43/spring-43-A-eng-auth.pdf",
+  "reused": {
+    "1": {
+      "from_set": "43-spring-advanced-junior",
+      "from_number": 3,
+      "model": "openai/gpt-6-luna"
+    },
+    "3": {
+      "from_set": "43-spring-advanced-junior",
+      "from_number": 5,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "For each of the nine positive integers $n, 2n, 3n, \\ldots, 9n$, the leftmost digit in its decimal representation was written on the board. The number $n$ was chosen so that the number of different digits among the nine digits written down was as small as possible. What is this number?",
+        "author_en": "Alexey Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "In a rectangular coordinate system (with the same scale on the $x$- and $y$-axes), the graph of the function $y=f(x)$ was drawn. Then the $y$-axis and all the marks on the $x$-axis were erased. Suggest a method for restoring the $y$-axis using a pencil, compasses and a ruler, if\n(a) $f(x)=3^x$;\n(b) $f(x)=\\log_a x$, where $a>1$ is an unknown number.",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Two triangles intersect in a hexagon, which cuts off six small triangles from them. The radii of the inscribed circles of these six triangles are equal. Prove that the radii of the inscribed circles of the two original triangles are also equal.",
+        "author_en": "Andrey Kushnir",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A rook moved across an $n \\times n$ board, visiting each square once, and each of its moves was to a square sharing a side with the previous one. The squares are numbered with the integers from 1 to $n^2$ in the order in which the rook visits them. Let $M$ be the greatest difference between the numbers of squares that share a side. What is the smallest possible value of $M$?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A polynomial of degree 2022 has integer coefficients and leading coefficient 1. What is the greatest number of roots it can have in the interval $(0,1)$?",
+        "author_en": "Alexey Kanel-Belov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A sultan gathered 300 sages and set them a challenge. He told them a list of 25 colours and said that, in the challenge, each sage would be given a cap of one of these colours to wear, and that if the number of caps of each colour were written down, all the numbers would be different. Each sage would see which cap everyone else was wearing, but would not see their own cap. Then, simultaneously, at a signal, each would have to name the colour they thought their own cap was. Can the sages agree in advance to act in such a way that they are guaranteed to have at least 150 of them name the correct colour?",
+        "author_en": "Aleksandr Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A spaceship is in a half-space at a distance $a$ from its boundary. The crew knows this, but does not know which direction to travel in to reach the boundary plane. The spaceship can fly through space along any trajectory, measuring the length of the path it has travelled, and has a sensor that gives a signal when the boundary is reached. Can the spaceship be guaranteed to reach the boundary after travelling a distance of\n(a) no more than $14a$;\n(b) no more than $13a$?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/43-spring-advanced-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "21834905e090e811",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "a885018642a8d548"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

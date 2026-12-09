@@ -1,0 +1,79 @@
+{
+  "set_id": "37-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "2f934f3b6100af12",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "8aebaf6a726ad316",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/37/fall-37-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "We shall call a grid polygon outstanding if it is not a rectangle and several copies of it can be assembled into a polygon similar to it. For example, a corner made up of 3 cells is an outstanding polygon (as can be seen in the picture on the right).\n(a) Construct an outstanding polygon made up of 4 cells.\n(b) For which $n>4$ does there exist an outstanding polygon made up of $n$ cells?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "$k$ numbers were removed from the integers from 1 to 100. Is it necessarily possible to choose $k$ different remaining numbers whose sum is 100, if\n(a) $k=9$;\n(b) $k=8$?",
+        "author_en": "Alexander Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Prove that the sum of the lengths of any two medians of an arbitrary triangle is\n(a) no greater than $3P/4$, where $P$ is the perimeter of the triangle;\n(b) no less than $3p/4$, where $p$ is the semiperimeter of the triangle.",
+        "author_en": "Lev Emelyanov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A $9\\times9$ grid square is made out of matches, with each cell having a side of one match. Petya and Vasya take turns removing one match at a time, with Petya starting. The winner is the player after whose move no complete $1\\times1$ squares remain. Who can play in such a way as to guarantee a win, whatever their opponent does?",
+        "author_en": "Alexander Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "In triangle $ABC$, the medians $AA_0$, $BB_0$, $CC_0$ intersect at point $M$. Prove that the centres of the circumcircles of triangles $MA_0B_0$, $MCB_0$, $MA_0C_0$, $MBC_0$, and point $M$ lie on one circle.",
+        "author_en": "Pavel Kozhevnikov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Petya saw several different numbers on the board and decided to make an expression whose values include all these numbers and no others. When making the expression, Petya may use any numbers, the special sign $\\pm$, as well as the usual signs $+$, $-$ and $\\times$, and parentheses. He calculates the values of the expression by choosing either $+$ or $-$ for each $\\pm$ sign, in all possible combinations. For example, if the numbers on the board were 4 and 6, the expression $5\\pm1$ would work; and if the numbers on the board were 1, 2 and 3, the expression $(2\\pm0.5)\\pm0.5$ would work. Is it possible to make the required expression if the numbers written on the board were\n(a) 1, 2, 4;\n(b) any 100 different real numbers?",
+        "author_en": "Koh, Bong-Gyun (South Korea)",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Father Frost had $n$ varieties of sweets, with $k$ pieces of each variety. He distributed all the sweets at random among $k$ presents, putting $n$ sweets in each, and gave them to $k$ children. The children decided to make things fair. Two children are willing to give each other one sweet if each receives a sweet of a variety they do not have. Is it always possible to organise a series of exchanges so that each child ends up with sweets of every variety?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

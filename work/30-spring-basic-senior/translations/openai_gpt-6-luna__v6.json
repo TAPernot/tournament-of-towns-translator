@@ -1,0 +1,72 @@
+{
+  "set_id": "30-spring-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "694501d831a1e490",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 3: translator note: The source has an unexplained “2” before (b)."
+  ],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b9457fba0ad43f4b",
+    "cached": true
+  },
+  "control": null,
+  "reused": {
+    "1": {
+      "from_set": "30-spring-basic-junior",
+      "from_number": 2,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Let $a^b$ denote $a$ raised to the power $b$. Parentheses must be inserted into the expression $7^7^7^7^7^7^7$ to specify the order of operations (there will be 5 pairs of parentheses altogether). Is it possible to insert the parentheses in two different ways so that the same number is obtained?",
+        "author_en": "A. Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Several points are given in the plane, no three of which lie on the same straight line. Some of the points are joined by segments. It is known that every straight line that passes through none of the given points intersects an even number of segments. Prove that an even number of segments start from each point.",
+        "author_en": "I. Bogdanov, G. Galperin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "For each positive integer $n$, let $O(n)$ denote its largest odd divisor. Arbitrary positive integers $x_1=a$ and $x_2=b$ are given. Construct an infinite sequence of positive integers according to the rule $x_n = O(x_{n-1} + x_{n-2})$, where $n = 3, 4, ...$.\n(a) Prove that, from some point onwards, all the numbers in the sequence will be equal to the same number.\n2 (b) How can this number be found, given the numbers $a$ and $b$?",
+        "author_en": "G. Galperin",
+        "translator_note": "The source has an unexplained “2” before (b)."
+      },
+      {
+        "number": 4,
+        "text_en": "Several zeros and ones are written in a row. Consider pairs of digits in this row (not necessarily neighbouring ones) in which the left digit is 1 and the right digit is 0. Let exactly $M$ of these pairs be such that an even number of digits (possibly none) stand between the 1 and the 0 in the pair, and exactly $N$ be such that an odd number of digits stand between the 1 and the 0 in the pair. Prove that $M \\ge N$.",
+        "author_en": "V. Yasinsky",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "An arbitrary point $X$ is chosen inside a tetrahedron. Through each vertex of the tetrahedron, draw a straight line parallel to the segment joining $X$ to the point of intersection of the medians of the opposite face. Prove that the four straight lines obtained intersect at one point.",
+        "author_en": "S. Markelov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

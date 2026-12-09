@@ -1,0 +1,65 @@
+{
+  "set_id": "46-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "88b333b43d8d5ad2",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "1dd9eedebcb0b8ec",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/46/spring-46-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "The numbers 1, 2, ..., 100 are written on a board. Then, in each move, any two numbers $a$ and $b$ such that $a \\ge b > 0$ are erased and replaced by the single number $[a/b]$. After 99 moves, one number will remain on the board. What is the greatest possible value of it? (Recall that $[x]$ is the greatest integer not exceeding $x$.)",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are $N$ pupils in a class, and several groups have formed among them. We define a pupil’s sociability to be the number of people in the largest group they belong to (if they belong to no group, their sociability is 1). It turns out that all the girls in the class have different sociabilities. What is the greatest possible number of girls in the class?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A point $K$ is taken on side $CD$ of rectangle $ABCD$. A perpendicular $BH$ is drawn from vertex $B$ to segment $AK$. It turns out that segments $AK$ and $BH$ divide the rectangle into three parts, each of which can contain an inscribed disc (see the diagram). Prove that if the discs touching side $CD$ are equal, then the third disc is equal to them too.",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Jugs containing juice stand in a circle; they are not necessarily all the same size. From any jug, it is permitted to pour any amount of juice (possibly none or all of it) into the neighbouring jug on the right, so that the latter does not overflow and the sweetness of the mixture in it becomes 10%. It is known that, at the initial moment, such a pouring could be made from every jug. Prove that it is possible to make several such pourings in some order (no more than one from each jug), so that the mixture in every non-empty jug has a sweetness of 10%. (Sweetness is the percentage of sugar in the mixture by weight. The sugar is always uniformly distributed throughout the jug.)",
+        "author_en": "Alexander Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A rectangular grid board is painted in a black-and-white chequerboard pattern and tiled with dominoes measuring $1 \\times 2$. Wherever a horizontal domino and a vertical domino share a side, there is a door. It is painted the same colour as the adjoining square of the domino that meets it along its short side. Must there be as many white doors as black doors?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

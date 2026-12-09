@@ -1,0 +1,34 @@
+{
+  "set_id": "12-fall-basic-junior",
+  "output_path": "pilot/junior/basic/12-fall-basic-junior.pdf",
+  "output_sha256": "38c16a45958dde6fb56ddfb55a0c2356289ce5b1439bebe0fc467883ae4f3caf",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 4,
+  "title": "Tournament of Towns - 12th Tournament 1990-1991 - Autumn Round - Basic Paper (O-level), Junior: Grades 8–9 - 1990",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/12/index.php#turnir12otm",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/12-fall-basic-junior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "bcf37cec00fa7446",
+    "cached": true
+  },
+  "meaning_flags": []
+}

@@ -1,0 +1,78 @@
+{
+  "set_id": "34-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "a444908a3aa701ce",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b1f350503e16994a",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A table of size $m \\times n$ is filled according to the rules of the game “Minesweeper”: mines are placed in some cells, and in each of the remaining cells the number of mines in the cells neighbouring it (by a side or a vertex) is written. Can the sum of all the numbers in the table increase if all the “old” mines are removed, mines are placed in all the cells that were previously free of mines, and then the numbers are written again according to the rules?",
+        "author_en": "A. Yu. Evnin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A convex polyhedron and a sphere are given, and the sphere intersects every edge of the polyhedron at two points. The points of intersection with the sphere divide every edge into three equal segments. Is it necessarily the case that all the faces of the polyhedron are:\n(a) congruent polygons;\n(b) regular polygons?",
+        "author_en": "G. A. Galperin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There are 20 schoolchildren in a class. Several excursions were organised, each of which was attended by at least four schoolchildren from this class. Prove that there is an excursion such that every schoolchild from this class who attended it took part in at least $1/17$ of all the excursions.",
+        "author_en": "N. K. Vereshchagin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Let $C(n)$ be the number of distinct prime divisors of $n$.\n(a) Is the number of pairs of positive integers $(a,b)$ such that $a \\ne b$ and $C(a+b)=C(a)+C(b)$ finite or infinite?\n(b) And what if, in addition, it is required that $C(a+b)>1000$?",
+        "author_en": "G. K. Zhukov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Of 239 coins that are indistinguishable in appearance, two are identical counterfeit coins, and the rest are identical genuine coins, differing from the counterfeit coins in weight. How can you determine in three weighings on a balance with two pans and no weights which is heavier, a counterfeit coin or a genuine coin? The counterfeit coins themselves do not need to be found.",
+        "author_en": "K. A. Knop",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/34-fall-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "a444908a3aa701ce",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "b1f350503e16994a"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

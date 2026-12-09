@@ -1,0 +1,104 @@
+{
+  "set_id": "45-spring-advanced-senior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "482e8eaca51e3bdc",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "10e4824404767d19",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Find all pairs of positive integers $m$ and $n$ for which $m!! = n!$. (The double factorial $m!!$ is the product of all positive integers not exceeding $m$ and having the same parity as $m$. For example, $5!! = 15$, $6!! = 48$).",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A finite set of discs of radius 1 is arranged in space. The discs may intersect each other, but they do not pass through each other's centres. A point lamp is lit at the centre of each disc, shining in all directions. Is it possible that any ray of light emanating from the centre of any disc hits some other disc?",
+        "author_en": "Mark Alekseev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A number is written in each cell of an $N \\times N$ table. We call a cell $C$ good if in one of the cells neighbouring $C$ by side, there is a number 1 greater than in $C$, and in some other cell neighbouring $C$ by side, there is a number 3 greater than in $C$. What is the greatest possible number of good cells?",
+        "author_en": "Alexander Chebotarev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Two equal circles $\\omega_1$ and $\\omega_2$ are given with centres $O_1$ and $O_2$. Points $X$ and $Y$ are taken on the segment $O_1 O_2$ such that $O_1 Y = O_2 X$. Points $A$ and $B$ lie on $\\omega_1$, and the line $AB$ passes through $X$. Points $C$ and $D$ lie on $\\omega_2$, and the line $CD$ passes through $Y$. Prove that there exists a circle tangent to the lines $AO_1$, $BO_1$, $CO_2$ and $DO_2$.",
+        "author_en": "Ivan Kukharchuk, Artemy Sokolov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A polynomial of degree $n > 0$ is given with integer non-zero coefficients, each of which is a root of the polynomial. Prove that this polynomial cannot have any coefficients other than 1, -1 and -2.",
+        "author_en": "Leonid Shatunov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Koschei devised a test for Ivan the Fool. He gave Ivan a magic pipe on which only two notes can be played — C and B. To pass the test, Ivan must play any melody of 300 notes of his choice. But before he starts playing, Koschei chooses and declares forbidden one melody of five notes, one of six notes, ..., one of 30 notes. If at any moment the last notes played form one of the forbidden melodies, the pipe stops sounding. Will Ivan be able to pass the test, no matter what melodies Koschei declares forbidden?",
+        "author_en": "Victor Kleptsyn",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "We call a striped polyomino a grid polygon that can be traversed entirely, starting from one of its cells and then moving only in two directions — up or right. Several such identical striped polyominoes can be inserted into each other by shifting by the vector $(-1, 1)$. Prove that for any striped polyomino consisting of an even number of cells, there exists such an odd $k$ that if $k$ such polyominoes are combined by inserting them sequentially into each other, the resulting polygon can be divided along grid lines into two equal parts. (An example is shown in the figure.)",
+        "author_en": "Sergey Markelov, Igor Markelov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/45-spring-advanced-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [
+        "problem 1: unbalanced $ signs (broken formula)",
+        "meaning check skipped: the code checks failed"
+      ],
+      "request_hash": "43fe0a35f8713f69",
+      "review_model": null,
+      "review_request_hash": null
+    },
+    {
+      "model": "google/gemini-2.5-flash",
+      "step": "translate",
+      "path": "work/45-spring-advanced-senior/translations/google_gemini-2.5-flash__v6.json",
+      "problems_found": [],
+      "request_hash": "482e8eaca51e3bdc",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "10e4824404767d19"
+    }
+  ],
+  "used_fallback": true,
+  "needs_review": false
+}

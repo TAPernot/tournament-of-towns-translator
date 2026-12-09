@@ -1,0 +1,442 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T09:56:28Z",
+  "seconds": 7.7,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.368014,
+  "sets": [
+    {
+      "set_id": "06-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/06-spring-advanced-junior.pdf",
+      "seconds": 1.9
+    },
+    {
+      "set_id": "07-fall-advanced-junior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 7: part points differ between heading and text: heading {'а': 3, 'б': 5}, text {'а': 3}"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "36-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/36-spring-basic-junior.pdf",
+      "seconds": 1.8
+    },
+    {
+      "set_id": "37-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/37-fall-advanced-junior.pdf",
+      "seconds": 2.0
+    },
+    {
+      "set_id": "38-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/38-fall-advanced-junior.pdf",
+      "seconds": 2.2
+    },
+    {
+      "set_id": "38-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/38-spring-advanced-junior.pdf",
+      "seconds": 2.3
+    },
+    {
+      "set_id": "39-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/39-spring-basic-junior.pdf",
+      "seconds": 2.0
+    },
+    {
+      "set_id": "41-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/junior/basic/41-spring-basic-junior.pdf",
+      "seconds": 2.2
+    },
+    {
+      "set_id": "42-fall-advanced-junior",
+      "model": "google/gemini-2.5-flash",
+      "used_fallback": true,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/42-fall-advanced-junior.pdf",
+      "seconds": 2.2
+    },
+    {
+      "set_id": "43-fall-advanced-junior",
+      "model": "google/gemini-2.5-flash",
+      "used_fallback": true,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/43-fall-advanced-junior.pdf",
+      "seconds": 1.5
+    },
+    {
+      "set_id": "43-fall-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/43-fall-basic-junior.pdf",
+      "seconds": 1.3
+    },
+    {
+      "set_id": "43-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/43-spring-advanced-junior.pdf",
+      "seconds": 1.8
+    },
+    {
+      "set_id": "44-fall-advanced-junior",
+      "model": "google/gemini-2.5-flash",
+      "used_fallback": true,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/junior/advanced/44-fall-advanced-junior.pdf",
+      "seconds": 1.8
+    },
+    {
+      "set_id": "45-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/junior/advanced/45-spring-advanced-junior.pdf",
+      "seconds": 2.0
+    },
+    {
+      "set_id": "45-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/45-spring-basic-junior.pdf",
+      "seconds": 1.9
+    },
+    {
+      "set_id": "46-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/46-fall-advanced-junior.pdf",
+      "seconds": 2.0
+    },
+    {
+      "set_id": "46-spring-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/46-spring-advanced-junior.pdf",
+      "seconds": 1.9
+    },
+    {
+      "set_id": "46-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/46-spring-basic-junior.pdf",
+      "seconds": 1.2
+    },
+    {
+      "set_id": "47-spring-basic-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/basic/47-spring-basic-junior.pdf",
+      "seconds": 1.2
+    },
+    {
+      "set_id": "48-fall-advanced-junior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/junior/advanced/48-fall-advanced-junior.pdf",
+      "seconds": 1.0
+    },
+    {
+      "set_id": "02-single-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/02-single-advanced-senior.pdf",
+      "seconds": 1.7
+    },
+    {
+      "set_id": "04-round1-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/04-round1-advanced-senior.pdf",
+      "seconds": 1.7
+    },
+    {
+      "set_id": "06-spring-basic-senior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 4: no author found",
+        "underlined symbol '/' in the source: its meaning is not converted; check the original",
+        "underlined symbol '/' in the source: its meaning is not converted; check the original"
+      ],
+      "seconds": 0.0
+    },
+    {
+      "set_id": "29-spring-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "problem 3: unbalanced $ signs (broken formula)",
+        "meaning check skipped: the code checks failed",
+        "could not be rendered: LaTeX failed: sty))\n(atbegshi-ltx.sty)) (hxetex.def (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def"
+      ],
+      "seconds": 0.6
+    },
+    {
+      "set_id": "43-fall-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        2
+      ],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/basic/43-fall-basic-senior.pdf",
+      "seconds": 1.6
+    },
+    {
+      "set_id": "43-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        1,
+        3
+      ],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/43-spring-advanced-senior.pdf",
+      "seconds": 2.0
+    },
+    {
+      "set_id": "44-fall-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "page 2 holds no problem text (only the footer)"
+      ],
+      "output_path": "pilot/senior/basic/44-fall-basic-senior.pdf",
+      "seconds": 1.9
+    },
+    {
+      "set_id": "45-spring-advanced-senior",
+      "model": "google/gemini-2.5-flash",
+      "used_fallback": true,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/45-spring-advanced-senior.pdf",
+      "seconds": 2.0
+    },
+    {
+      "set_id": "45-spring-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/senior/basic/45-spring-basic-senior.pdf",
+      "seconds": 2.2
+    },
+    {
+      "set_id": "46-fall-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [
+        1
+      ],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/senior/advanced/46-fall-advanced-senior.pdf",
+      "seconds": 1.5
+    },
+    {
+      "set_id": "46-fall-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "problem 3: numbers not on the page: ['5']"
+      ],
+      "output_path": "pilot/senior/basic/46-fall-basic-senior.pdf",
+      "seconds": 1.1
+    },
+    {
+      "set_id": "46-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "raw LaTeX on the page (a formula did not render)"
+      ],
+      "output_path": "pilot/senior/advanced/46-spring-advanced-senior.pdf",
+      "seconds": 1.2
+    },
+    {
+      "set_id": "46-spring-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        3
+      ],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/basic/46-spring-basic-senior.pdf",
+      "seconds": 1.0
+    },
+    {
+      "set_id": "47-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "done",
+      "stage": "render",
+      "problems": [],
+      "output_path": "pilot/senior/advanced/47-spring-advanced-senior.pdf",
+      "seconds": 1.0
+    }
+  ]
+}

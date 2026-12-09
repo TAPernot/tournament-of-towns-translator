@@ -1,0 +1,35 @@
+{
+  "set_id": "34-fall-basic-senior",
+  "output_path": "pilot/senior/basic/34-fall-basic-senior.pdf",
+  "output_sha256": "97c8f3e5cec8b6c3aa286b27f4e24a43b34fe184b363976c69fcf52ecf54ec56",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 34th Tournament 2012-2013 - Autumn Round - Basic Paper (O-level), Senior: Grades 10–11 - 7 October 2012",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/34/os34baz-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/34-fall-basic-senior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b1f350503e16994a",
+    "cached": true
+  },
+  "meaning_flags": []
+}

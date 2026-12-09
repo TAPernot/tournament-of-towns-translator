@@ -1,0 +1,27 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:12:32Z",
+  "seconds": 0.8,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.207295,
+  "sets": [
+    {
+      "set_id": "32-spring-advanced-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [
+        1,
+        6
+      ],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "the translation itself was marked needs_review"
+      ],
+      "output_path": "pilot/senior/advanced/32-spring-advanced-senior.pdf",
+      "seconds": 0.8
+    }
+  ]
+}

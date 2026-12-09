@@ -1,0 +1,47 @@
+{
+  "set_id": "46-fall-advanced-senior",
+  "output_path": "pilot/senior/advanced/46-fall-advanced-senior.pdf",
+  "output_sha256": "9af5ddd0f082dd90e890e7d0d6a8e0b881a2582ef8a8b4fba028b84dcf4c6449",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 46th Tournament 2024-2025 - Autumn Round - Advanced Paper (A-level), Senior: Grades 10–11 - 20 October 2024",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/46/os-46-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "rulings": [
+    {
+      "number": 7,
+      "by": "anthropic/claude-sonnet-5.5",
+      "prompt_version": "v1",
+      "verdict": "translation_ok",
+      "reason": "\"(с перекрытиями)\" means the napkins are placed with overlaps, so \"overlapping one another\" matches it and adds no condition.",
+      "findings": [
+        "changed: \"(с перекрытиями)\" -> \"overlapping one another\". The Russian says overlaps are permitted, while the English states that the napkins overlap one another, which asserts a feature of the arrangement the original does not require."
+      ],
+      "translator_reply": "kept its English: The Russian parenthetical says the napkins are placed with overlaps, so “overlapping one another” does not add a condition.",
+      "before": "Several identical napkins in the shape of unit discs are placed on a table, overlapping one another. Is it always possible to drive several point-like nails into the table so that all the napkins are pinned down, with the same number of nails in each? (Driving nails into the boundaries of the discs is forbidden.)",
+      "after": "Several identical napkins in the shape of unit discs are placed on a table, overlapping one another. Is it always possible to drive several point-like nails into the table so that all the napkins are pinned down, with the same number of nails in each? (Driving nails into the boundaries of the discs is forbidden.)"
+    }
+  ],
+  "used_fallback": false,
+  "page_images": [
+    "work/46-fall-advanced-senior/render/page-1.png",
+    "work/46-fall-advanced-senior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/46/fall-46-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "073cf4fdb63d64ed",
+    "cached": true
+  },
+  "meaning_flags": []
+}

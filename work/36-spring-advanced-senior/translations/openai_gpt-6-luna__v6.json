@@ -1,0 +1,88 @@
+{
+  "set_id": "36-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "ef2dc45561997366",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "2": [],
+      "3": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b4dbd76468b1aafb",
+    "cached": true
+  },
+  "control": null,
+  "reused": {
+    "1": {
+      "from_set": "36-spring-advanced-junior",
+      "from_number": 3,
+      "model": "openai/gpt-6-luna"
+    },
+    "4": {
+      "from_set": "36-spring-advanced-junior",
+      "from_number": 6,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "(a) The positive integers $x$, $x^2$ and $x^3$ begin with the same digit. Must this digit be 1?\n(b) The same question for the positive integers $x$, $x^2$, $x^3$, ..., $x^{2015}$.",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "On the base $BC$ of the isosceles triangle $ABC$, a point $X$ is marked, and points $P$ and $Q$ are marked on sides $AB$ and $AC$, respectively, in such a way that $APXQ$ is a parallelogram. Prove that the point $Y$, which is the reflection of $X$ across the line $PQ$, lies on the circumcircle of triangle $ABC$.",
+        "author_en": "F. A. Ivlev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "(a) Numbers are entered in a $2 \\times n$ table (where $n > 2$). The sums in all the columns are distinct. Prove that the numbers in the table can be rearranged so that the sums in the columns are distinct and the sums in the rows are distinct.\n(b) Numbers are entered in a $100 \\times 100$ table. The sums in all the columns are distinct. Is it always possible to rearrange the numbers in the table so that the sums in the columns are distinct and the sums in the rows are distinct?",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Inside a circle there is a convex equilateral $N$-gon. Each of its sides is extended in both directions until it intersects the circle, producing two new segments lying outside the polygon. Then some of the $2N$ segments obtained are coloured red, and the rest are coloured blue. Prove that these segments can be coloured so that the total length of the red segments equals the total length of the blue segments.",
+        "author_en": "Folklore, suggested by G. A. Galperin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Do there exist two polynomials with integer coefficients such that each of them has a coefficient whose absolute value is greater than 2015, but all the coefficients of their product have absolute values at most 1?",
+        "author_en": "A. Ya. Kanel-Belov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "The Emperor invited 2015 wizards, good and evil, to a feast. The wizards know who is good and who is evil, but the Emperor does not. A good wizard always tells the truth, while an evil wizard says whatever they like. At the feast, the Emperor first gives each wizard a slip of paper with a question (requiring a “yes” or “no” answer); then the wizards answer, and after all the answers the Emperor banishes one of them. The wizard leaves through an enchanted door, and the Emperor learns whether they were good or evil. After this, the Emperor again gives each of the remaining wizards a slip of paper with a question, banishes one of them again, and so on, until the Emperor decides to stop (this is possible after any set of answers, and after stopping the Emperor may banish no one). Prove that the Emperor can banish all the evil wizards while banishing at most one good wizard.",
+        "author_en": "I. V. Mitrofanov",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "It is well known that if a quadrilateral has both an inscribed circle and a circumscribed circle, and their centres coincide, then the quadrilateral is a square. Is the analogous statement in space true: if a cuboid has both an inscribed sphere and a circumscribed sphere, and their centres coincide, then the cuboid is a cube? (A cuboid is a polyhedron with 6 quadrilateral faces and 3 edges meeting at each vertex.)",
+        "author_en": "M. A. Evdokimov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

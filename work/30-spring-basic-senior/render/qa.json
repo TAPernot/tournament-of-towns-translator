@@ -1,0 +1,34 @@
+{
+  "set_id": "30-spring-basic-senior",
+  "output_path": "pilot/senior/basic/30-spring-basic-senior.pdf",
+  "output_sha256": "db5016d847f1b982d967282497acee4f6d48bb12b891c9680bfff16179429b23",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 30th Tournament 2008-2009 - Spring Round - Basic Paper (O-level), Senior: Grades 10–11 - 1 March 2009",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/30/index.php#turnir30vts",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/30-spring-basic-senior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b9457fba0ad43f4b",
+    "cached": true
+  },
+  "meaning_flags": []
+}

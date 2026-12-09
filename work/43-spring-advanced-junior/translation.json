@@ -1,0 +1,92 @@
+{
+  "set_id": "43-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "e5c130edc068ae48",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "8c9f870dfd498747",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/43/spring-43-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Find the largest positive integer $n$ with the following property: for every prime number $p$ greater than 2 and less than $n$, the difference $n-p$ is also prime.",
+        "author_en": "Igor Akulich",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Prove that three copies of half the size can be cut out of any convex quadrilateral. (In each copy, the corresponding angles are equal to those of the original, and the corresponding sides are half the length of those of the original.)",
+        "author_en": "Aleksandr Yuran",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "For each of the nine positive integers $n, 2n, 3n, \\ldots, 9n$, the leftmost digit in its decimal representation was written on the board. The number $n$ was chosen so that the number of different digits among the nine digits written down was as small as possible. What is this number?",
+        "author_en": "Alexey Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Several cells (not necessarily neighbouring ones) in a white $100 \\times 100$ grid are coloured black. In every row or column that contains black cells, their number is odd, so one of the cells is the middle one by count. All black cells that are in the middle of their rows lie in different columns. All black cells that are in the middle of their columns lie in different rows.\n(a) Prove that there is a cell that is in the middle of both its row and its column.\n(b) Must every cell that is in the middle of its row also be in the middle of its column?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Two triangles intersect in a hexagon, which cuts off six small triangles from them. The radii of the inscribed circles of these six triangles are equal. Prove that the radii of the inscribed circles of the two original triangles are also equal.",
+        "author_en": "Andrey Kushnir",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "7 gold, 7 silver and 7 bronze medals were made for a tournament. All medals made of the same metal must weigh the same, and medals made of different metals must have different masses. But one of all the medals turned out to be non-standard—it had an incorrect mass. A non-standard gold medal can weigh only less than a standard gold medal, a bronze one only more than a standard bronze medal, while a silver one may differ in weight from a standard silver medal in either direction. Is it possible to find the non-standard medal in three weighings on a balance with pans, without weights?",
+        "author_en": "Aleksandr Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A convex polygon $M$ is drawn in the plane, and a prime number $p$ is given. It turns out that there are exactly $p$ ways to partition polygon $M$ into equilateral triangles with side length 1 and squares with side length 1. Prove that the length of one of the sides of polygon $M$ is $p-1$.",
+        "author_en": "Nikolay Belukhov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/43-spring-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "e5c130edc068ae48",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "8c9f870dfd498747"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

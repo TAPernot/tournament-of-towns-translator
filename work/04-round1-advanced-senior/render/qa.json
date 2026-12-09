@@ -1,0 +1,35 @@
+{
+  "set_id": "04-round1-advanced-senior",
+  "output_path": "pilot/senior/advanced/04-round1-advanced-senior.pdf",
+  "output_sha256": "ceeeb80e6b819394811e0ac86fee6f5cc2e7bc62d6659e4848fdf8991628e0c3",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 4th Tournament 1982-1983 - Round 1 - Advanced Paper (A-level), Senior: Grades 9–10",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/04/index.php#tur1s",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/04-round1-advanced-senior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "7a4ac1664d684368",
+    "cached": true
+  },
+  "meaning_flags": []
+}

@@ -1,0 +1,79 @@
+{
+  "set_id": "46-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "f2daf199a3cefd0a",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "aafcc7949f684eef",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/46/spring-46-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Does there exist a positive number $x > 1$ such that\n\\[\n\\{x\\} > \\{x^2\\} > \\{x^3\\} > \\dots > \\{x^{100}\\}?\n\\]\n(Here, $\\{x\\}$ is the fractional part of $x$, that is, the difference between $x$ and the greatest integer not exceeding $x$.)",
+        "author_en": "Alexey Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Two triangular pyramids with common base $ABC$ are given. Their vertices $S$ and $R$ lie on opposite sides of the plane $ABC$. It turns out that the edges $SA$, $SB$ and $SC$ of the first pyramid are parallel, respectively, to the faces $BCR$, $ACR$ and $ABR$ of the second pyramid. Prove that the volume of one of these pyramids is twice the volume of the other.",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Is it possible to place infinitely many chess knights on an infinite chessboard, with at most one knight in each square, so that each knight attacks exactly 5 others? (Recall that a chess knight attacks 8 squares, as shown in the diagram.)",
+        "author_en": "Alexander Terteryan",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "In a country whose currency is the tugrik, only banknotes of two integer denominations are in circulation. Both the buyer and the seller have sufficiently many banknotes of each denomination, but for any payment they can use no more than $k$ banknotes altogether (including change). It is known that in this way it is possible to make a payment of any integer amount from 1 to $n$ tugriks. What is the greatest possible value of $n$ (in terms of $k$)?",
+        "author_en": "Alexander Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The altitudes $AA_1$, $BB_1$, $CC_1$ of an acute-angled triangle $ABC$ intersect at $H$. The bisectors of angles $B$ and $C$ of triangle $BHC$ intersect the segments $CH$ and $BH$ at $X$ and $Y$, respectively. Let the measure of angle $XA_1Y$ be $\\alpha$. Define $\\beta$ and $\\gamma$ in the same way. Find the value of the sum $\\alpha + \\beta + \\gamma$.",
+        "author_en": "Alexey Doledenok",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Baron Munchausen claims that there exist a polynomial $f(x)$ with integer coefficients and positive integers $m$ and $n$ such that $f(m)$ is not divisible by $n$, but $f(p^k)$ is divisible by $n$ for every prime $p$ and every positive integer $k$. Is the Baron mistaken?",
+        "author_en": "Alexey Volostnov, Stanislav Grishin",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Petya colours each square of a $2m \\times 2n$ board black or white so that the squares of each colour form a polygon. Vasya then tiles the board with dominoes (rectangles made up of two squares). Petya aims to have as many two-coloured dominoes as possible, while Vasya aims to have as few as possible. What is the greatest number of two-coloured dominoes that Petya can guarantee, no matter how Vasya acts? (Recall that the boundary of a polygon is a closed polygonal line with no self-intersections.)",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

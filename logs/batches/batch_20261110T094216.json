@@ -1,0 +1,39 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T09:42:16Z",
+  "seconds": 0.0,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.248481,
+  "sets": [
+    {
+      "set_id": "43-fall-basic-junior",
+      "status": "skipped (already done)"
+    },
+    {
+      "set_id": "48-fall-advanced-junior",
+      "status": "skipped (already done)"
+    },
+    {
+      "set_id": "04-round1-advanced-senior",
+      "status": "skipped (already done)"
+    },
+    {
+      "set_id": "02-single-advanced-senior",
+      "status": "skipped (already done)"
+    },
+    {
+      "set_id": "06-spring-advanced-junior",
+      "status": "skipped (already done)"
+    },
+    {
+      "set_id": "07-fall-advanced-junior",
+      "status": "needs_review",
+      "stage": "extract",
+      "problems": [
+        "problem 7: part points differ between heading and text: heading {'а': 3, 'б': 5}, text {'а': 3}"
+      ],
+      "seconds": 0.0
+    }
+  ]
+}

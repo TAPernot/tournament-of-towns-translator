@@ -1,0 +1,67 @@
+{
+  "set_id": "45-spring-basic-senior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "8c15d78f8b756894",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [
+    "problem 5: numbers in ours but not the official text: ['2']"
+  ],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "a3579a15941eb07c",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/45/spring-45-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "In a sequence of real numbers $a_1, a_2, \\dots$, each number, starting from the third, is equal to the semi-sum of the two preceding ones. Prove that all parabolas of the form $y = x^2 + a_n x + a_{n+1}$ (where $n = 1, 2, 3, \\dots$) have a common point.",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "An arbitrary rectangle is divided into right-angled triangles as shown in the figure below. A square is inscribed in each triangle, with one side lying on the hypotenuse. Which is greater: the area of the largest square or the sum of the areas of the other three squares?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "If Vasya divides a pie or a piece of pie into two parts, he always makes them equal in mass. If he divides it into a larger number of parts, he can make them any masses he likes, but they must all be of different masses. In several such divisions, Vasya cut the pie into $N$ parts. Is it possible for all parts to be equal in mass for every $N \\ge 10$? (Parts cannot be combined.)",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Is it true that the sum of the internal dihedral angles at the base of a triangular pyramid is always less than the sum of the external ones?",
+        "author_en": "A. Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are 45 schoolchildren in a mathematics club; some of them are friends. No matter how they are divided into triples, in some triple all three will be friends with each other. Prove that all schoolchildren can be divided into triples such that in each triple at least two of them are friends with each other.",
+        "author_en": "Maxim Prasolov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

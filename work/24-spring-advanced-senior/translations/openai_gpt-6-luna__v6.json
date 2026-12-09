@@ -1,0 +1,79 @@
+{
+  "set_id": "24-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "bc12d299f9b3c5f8",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "cbd336707ef153ec",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A triangular pyramid $ABCD$ is given. Let $R$ be the radius of its circumsphere, $r$ the radius of its insphere, $a$ the length of its longest edge, and $h$ the length of its shortest altitude (to some face). Prove that $R/r > a/h$.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A polynomial $P(x)$ with real coefficients is given. An infinite sequence of distinct positive integers $a_1, a_2, a_3, \\ldots$ satisfies $P(a_1)=0$, $P(a_2)=a_1$, $P(a_3)=a_2$, and so on. What degree can $P(x)$ have?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Is it possible to cover the surface of a cube with three triangles, with no gaps or overlaps?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A right-angled triangle $ABC$ with hypotenuse $AB$ is inscribed in a circle. Let $K$ be the midpoint of the arc $BC$ that does not contain $A$, and let $N$ be the midpoint of the segment $AC$. Let $M$ be the point where the ray $KN$ meets the circle. Tangents to the circle are drawn at $A$ and $C$, and they intersect at $E$. Prove that $\\angle EMK$ is a right angle.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Boris has thought of an integer greater than 100. Kira names an integer $d$ greater than 1. If Boris's number is divisible by $d$, Kira wins; otherwise, Boris subtracts $d$ from his number, and the game continues. Kira is forbidden to name numbers that have already been named earlier. When Boris's number becomes negative, Kira loses. Can Kira act in such a way as to be certain to beat Boris?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Each cell of a $4 \\times 4$ table contains a “+” or “−” sign. It is permitted to simultaneously change the signs in any cell and in all the cells sharing a side with it to the opposite signs. How many different tables can be obtained by applying such operations repeatedly?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Several points are marked inside a square and joined by segments to one another and to the vertices of the square, so that the segments do not intersect one another anywhere except at their endpoints. As a result, the square is divided into triangles, with all the marked points at vertices of triangles and none of them on the sides of triangles. For each marked point and each vertex of the square, the number of segments drawn from it is counted. Could it happen that all these numbers are even?",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

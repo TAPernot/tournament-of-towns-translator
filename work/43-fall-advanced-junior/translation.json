@@ -1,0 +1,92 @@
+{
+  "set_id": "43-fall-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "66bfbfb173d67880",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "979a85dd54042caf",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/43/fall-43-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A row contains $n > 2$ distinct non-zero numbers, with each number after the first greater than the preceding one by the same amount. The reciprocals of these $n$ numbers can also be written in a row (possibly in a different order) so that each number after the first is greater than the preceding one by the same amount (possibly different from the amount in the first case). What could $n$ be?",
+        "author_en": "Alexey Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are 8 possible horizontal strips, each $1 \\times 3$ and made up of three $1 \\times 1$ squares, each of which is either white or grey (see the figure), lying on a table. The strips may be moved in any directions and by any distances (not necessarily whole numbers), without rotating or turning them over. Is it possible to arrange the strips on the table so that all the white dots form a polygon bounded by a closed non-self-intersecting polygonal line, and all the grey dots do too? (The strips must not overlap.)",
+        "author_en": "Mikhail Ilyinsky",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A circle is inscribed in a right-angled triangle with hypotenuse of length 1. A line is drawn through the points where it touches the two legs. What length segment can the circle circumscribed about the original triangle cut off on this line?",
+        "author_en": "Maxim Volchkevich",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "The number 7 is written on a board. Petya and Vasya take turns adding one digit to the current number, with Petya starting. A digit may be added at the beginning of the number (but not 0), at its end, or between any two digits. The player whose move makes the number on the board a perfect square wins. Can either player guarantee a win, whatever their opponent does?",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The parallelogram $ABCD$ is divided by the diagonal $BD$ into two equal triangles. A regular hexagon is inscribed in triangle $ABD$ so that two of its adjacent sides lie on $AB$ and $AD$, and one of its vertices lies on $BD$. A regular hexagon is inscribed in triangle $CBD$ so that two of its adjacent vertices lie on $CB$ and $CD$, and one of its sides lies on $BD$. Which hexagon is larger?",
+        "author_en": "Konstantin Knop",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Let $\\lfloor x \\rfloor$ denote the integer part of $x$ (that is, the greatest integer not exceeding $x$). Prove that for any positive integers $a_1, a_2, \\ldots, a_n$, the inequality $\\left\\lfloor \\frac{a_1^2}{a_2} \\right\\rfloor + \\left\\lfloor \\frac{a_2^2}{a_3} \\right\\rfloor + \\cdots + \\left\\lfloor \\frac{a_n^2}{a_1} \\right\\rfloor \\ge a_1 + a_2 + \\cdots + a_n$ holds.",
+        "author_en": "Maxim Didin",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "There are 20 sugar buns and 20 cinnamon buns lying in a row on a table, in any order. Malysh and Karlson take turns taking them, with Malysh starting. On each turn, a player may take one bun from either end. Malysh wants to end up with ten buns of each kind, while Karlson tries to stop him. Can Malysh achieve his goal for every initial arrangement of the buns, whatever Karlson does?",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/43-fall-advanced-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "66bfbfb173d67880",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "979a85dd54042caf"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

@@ -1,0 +1,35 @@
+{
+  "set_id": "27-fall-basic-junior",
+  "output_path": "pilot/junior/basic/27-fall-basic-junior.pdf",
+  "output_sha256": "90d8ec0441a144b1a39a7799974303ba09e647d936e3318be29ffd23035453c5",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 27th Tournament 2005-2006 - Autumn Round - Basic Paper (O-level), Junior: Grades 8–9 - 16 October 2005",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/27/index.php#turnir27otm",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/27-fall-basic-junior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "14f311bfad62d4d0",
+    "cached": true
+  },
+  "meaning_flags": []
+}

@@ -1,0 +1,78 @@
+{
+  "set_id": "43-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "705ac3929389b7e3",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "dca008202d64db93",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/43/fall-43-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "The Tournament of Towns is held once a year. At present, the year in which the autumn round is held is divisible by the tournament number: $2021 : 43 = 47$. How many more times will humanity be able to witness this amazing phenomenon?",
+        "author_en": "Alexey Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A cube is given. Three planes parallel to its faces divided it into 8 parallelepipeds. They were painted in a checkerboard pattern. The volumes of the black parallelepipeds turned out to be 1, 6, 8 and 12. Find the volumes of the white parallelepipeds.",
+        "author_en": "Oleg Smirnov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A pirate has five bags of coins, with 30 coins in each. He knows that one bag contains gold coins, another contains silver coins, a third contains bronze coins, and each of the two remaining bags contains equal numbers of gold, silver and bronze coins. He may take out any number of coins from any of the bags at the same time and see what kind of coins they are (the coins are taken out only once). What is the smallest number of coins he must take out to be certain of finding out the contents of at least one bag?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A convex $n$-gon ($n > 4$) has the following property: if a diagonal cuts off a triangle from it, then that triangle is isosceles. Prove that among any four sides of this $n$-gon, there are at least two equal sides.",
+        "author_en": "Maxim Didin",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "20 chess players took part in a tournament. Each played every other player once with White and once with Black. Must there be two chess players such that one of them won at least as many games with White and at least as many games with Black as the other?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/43-fall-basic-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "705ac3929389b7e3",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "dca008202d64db93"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

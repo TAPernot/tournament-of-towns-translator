@@ -1,0 +1,17 @@
+{
+  "set_id": "31-fall-basic-senior",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt_version": "v2",
+  "problems_requested": "all",
+  "cost_usd": 0.00250725,
+  "cached": false,
+  "fake": false,
+  "warnings": [
+    "could not read the reply as JSON: the model returned no text (it may have used its whole token allowance on reasoning)"
+  ],
+  "control_flags": [],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_SOproblems.pdf",
+  "translation": {
+    "raw": ""
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "set_id": "06-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "7c3ec41b88e6bddd",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "403a871b2b0f8115",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "$a$, $b$ and $c$ are the side lengths of a triangle, and $\\Gamma$ is the measure of the angle opposite the side $c$. Prove that $c$ is at least $(a+b)\\sin(\\Gamma/2)$.",
+        "author_en": "Folklore",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "The integer part of a number $A$ is defined to be the greatest integer not exceeding $A$; the notation is $[A]$. The fractional part of $A$ is defined to be $A-[A]$; the notation is $\\{A\\}$.\\n(a) Give an example of a positive $A$ such that $\\{A\\}+\\{1/A\\}=1$.\\n(b) Can such an $A$ be a rational number?",
+        "author_en": "I. Varge, Romania",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There are 32 pupils in a class. 33 clubs were organised, each consisting of three pupils, and no two clubs have the same membership. Prove that there are two clubs that intersect in exactly one pupil.",
+        "author_en": "Folklore",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A square is divided into five rectangles so that the four corners of the square are corners of four rectangles whose areas are equal to one another, and the fifth rectangle has no points in common with the sides of the square. Prove that this fifth rectangle is a square.",
+        "author_en": "V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The digits 0, 1, 2, 3, ..., 9 must be entered in some order in a 10 by 10 table so that each digit occurs 10 times.\\n(a) Is it possible to do this so that no row and no column contains more than four different digits?\\n(b) Prove that there is a row or a column in which at least four different numbers occur.",
+        "author_en": "L. D. Kurlyandchik",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "set_id": "41-spring-basic-junior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "eb7a2f630467b4ea",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 5: numbers missing from the translation: ['1', '3', '4', '5', '6', '7', '8']"
+  ],
+  "control_flags": [
+    "problem 5: numbers in the official text but not ours: ['4', '5', '6', '7']"
+  ],
+  "meaning_flags": [
+    "meaning check skipped: the code checks failed"
+  ],
+  "meaning_check": null,
+  "control": "https://www.turgor.ru/en/problems/41/spring-41-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "The map of Quadrland is a $6 \\times 6$ square grid. Each cell is either a kingdom or a disputed territory. There are 27 kingdoms in total, and 9 disputed territories. A disputed territory is claimed by all neighbouring kingdoms and only by them (i.e. cells adjacent to the disputed territory by side or vertex). Is it possible that every two disputed territories are claimed by a different number of kingdoms?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "What is the maximum number of different integers that can be written in a row such that the sum of every 11 consecutive numbers is equal to 100 or 101?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A parallelogram $APQC$ is constructed on the diagonal $AC$ of rhombus $ABCD$ such that point $B$ lies inside it, and side $AP$ is equal to the side of the rhombus. Prove that $B$ is the orthocentre of triangle $DPQ$.",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "An integer $n$ is such that the equation $x^2 + y^2 + z^2 - xy - yz - zx = n$ has a solution in integers $x, y, z$. Prove that then the equation $x^2 + y^2 - xy = n$ also has a solution in integers $x, y$.",
+        "author_en": "Alexander Yuran",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are two identical counters on an $8 \\times 8$ board in cells a1 and c3. Petya and Vasya take turns moving, Petya starts. On their turn, a player chooses any counter and moves it either vertically upwards or horizontally to the right by any number of cells. The player who moves a counter to cell h8 wins. Which player can act so as to always win, no matter how the opponent plays? Only one counter can be in a cell; it is not allowed to jump over a counter.",
+        "author_en": "Vladimir Kovaldzhi",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "set_id": "04-round1-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "de3dfe43d952d5b0",
+  "cached": true,
+  "fake": false,
+  "warnings": [
+    "problem 1: translator note: The source gives no equality sign or other relation between the two displayed sums."
+  ],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "7a4ac1664d684368",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Prove, for every positive integer $n>1$, the equality: $[n^{1/2}] + [n^{1/3}] + \\cdots + [n^{1/n}]\\ [\\log_2 n] + [\\log_3 n] + \\cdots + [\\log_n n]$. (Here $[x]$ denotes the integer part of $x$.)",
+        "author_en": "V. V. Kisil",
+        "translator_note": "The source gives no equality sign or other relation between the two displayed sums."
+      },
+      {
+        "number": 2,
+        "text_en": "Does there exist a polyhedron (not necessarily convex) whose complete list of edges is: AB, AC, BC, BD, CD, DE, EF, EG, FG, FH, GH, AH? (The diagram shows the arrangement of the edges.)",
+        "author_en": "Folklore",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A strip of paper has 60 symbols, “x” and “o”, written consecutively on it. The strip is cut into pieces in which the symbols are arranged symmetrically. For example: o, xx, oxxxxo, xox, ... .\n(a) Prove that there is a way of cutting it into no more than 24 pieces.\n(b) Give an example of an arrangement of symbols for which it is impossible to obtain fewer than 15 pieces.\n(c) (?) Try to improve the bound.",
+        "author_en": "Folklore",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "(a) Perpendiculars $MK_1, MK_2, \\ldots, MK_n$ are drawn from an arbitrary point $M$ inside a regular $n$-gon to its sides (or their extensions). Prove that the sum of the vectors $\\overrightarrow{MK_1} + \\overrightarrow{MK_2} + \\cdots + \\overrightarrow{MK_n}$ is equal to $\\frac{n}{2}\\overrightarrow{MO}$ ($O$ is the centre of the $n$-gon).\n(b) Prove that the sum of the vectors drawn from any point $M$ inside a regular tetrahedron, perpendicular to its faces, is equal to $\\frac{4}{3}\\overrightarrow{MO}$, where $O$ is the centre of the tetrahedron. (14 points for each part, 20 points for both parts.)",
+        "author_en": "V. V. Prasolov, Moscow",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The plan of the Martian metro is a closed self-intersecting line, with at most one self-intersection occurring at any point. Prove that a tunnel with this plan can be dug so that the train passes alternately under and over the line it intersects.",
+        "author_en": "Folklore",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

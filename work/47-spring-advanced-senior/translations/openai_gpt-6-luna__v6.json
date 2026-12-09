@@ -1,0 +1,79 @@
+{
+  "set_id": "47-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "0abfefc7688261ba",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "80dd75c8a12b1564",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Each face of a regular octahedron (see figure) is divided along its midlines into equilateral triangles (32 identical small equilateral triangles in total). What is the greatest number of these triangles that can be coloured so that no two coloured triangles have a common vertex?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are two hundred balls in one hundred colours, two balls of each colour. The host has distributed them arbitrarily among one hundred boxes, with two balls in each box; the player does not know which balls are where. On each turn, the player points to any two boxes, after which the host, without the player noticing, chooses one ball from each of these boxes and swaps them. If at some point each box contains balls of different colours, the player wins a prize. Can the player act so as to guarantee winning a prize, no matter how the host swaps the balls?",
+        "author_en": "Nikolai Chernyatyev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "In a convex quadrilateral $ABCD$, the sides $AB$ and $BC$ are equal, and $L$ is the intersection point of its diagonals. The circumcircle of triangle $ABD$ meets the side $BC$ at $Y$, and the circumcircle of triangle $BCD$ meets the side $AB$ at $X$. Prove that the angles $\\angle XLA$ and $\\angle YLC$ are equal.",
+        "author_en": "Fyodor Nilov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A set of $k$ consecutive positive integers is called unsuccessful if it is impossible to choose a prime divisor of each of these integers so that no two of the chosen divisors are the same. Is the number of unsuccessful sets of $k$ consecutive positive integers finite for every positive integer $k$?",
+        "author_en": "Yuri Bogomolov, Aleksandr Terteryan",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Does there exist a convex pentagon with the following property: for every point on its boundary, there is a square inscribed in the pentagon for which that point is one of the vertices? (A square is considered inscribed if all its vertices lie on the boundary of the pentagon.)",
+        "author_en": "Egor Morozov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "There are $2n$ rooks on a $2n\\times 2n$ chessboard ($n$ is a positive integer). Prove that one can choose either $n$ rows or $n$ columns and remove all the rooks in the chosen rows or columns so that the remaining rooks do not attack one another.",
+        "author_en": "Vitaly Gribennik, Mikhail Savvateev",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "Petya has thought of a polynomial $P(x)$ with real coefficients. On each turn, Vasya can name any polynomial $Q(x)$ with real coefficients, and Petya must reply with: • whether the maximum value of $P+Q$ is attained and, if so, what that value is; • whether the minimum value of $P+Q$ is attained and, if so, what that value is. Prove that Vasya can ask questions one after another so that at some point he stops asking them and names a number $t$ such that $|P(2026)-t|<10^{-100}$.",
+        "author_en": "Leonid Shatunov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

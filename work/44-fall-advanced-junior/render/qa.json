@@ -1,0 +1,38 @@
+{
+  "set_id": "44-fall-advanced-junior",
+  "output_path": "pilot/junior/advanced/44-fall-advanced-junior.pdf",
+  "output_sha256": "8accfc6dc24de7686ac693a5b44eb49a7b535d6111c37f45592e61641a2ea19c",
+  "status": "done",
+  "problems": [],
+  "pages": 2,
+  "problems_on_page": 7,
+  "title": "Tournament of Towns - 44th Tournament 2022-2023 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 23 October 2022",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/44/os-44-sl-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/44-fall-advanced-junior/render/page-1.png",
+    "work/44-fall-advanced-junior/render/page-2.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/44/fall-44-A-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "ce0c93384b3ff1ae",
+    "cached": true
+  },
+  "meaning_flags": []
+}

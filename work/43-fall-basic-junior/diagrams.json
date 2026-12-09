@@ -1,0 +1,20 @@
+{
+  "set_id": "43-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v1",
+  "figures": [
+    "2 image(s) on the PDF page(s)"
+  ],
+  "diagrams": [
+    {
+      "number": 2,
+      "kind": "diagram",
+      "description": "A cube divided into 8 parallelepipeds, shaded alternately gray and white in a checkerboard pattern."
+    }
+  ],
+  "problems": [],
+  "request_hash": "96d4c9180c395422",
+  "cost_usd": 0.000408425,
+  "cached": false,
+  "fake": false
+}

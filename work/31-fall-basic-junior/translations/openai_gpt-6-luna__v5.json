@@ -1,0 +1,48 @@
+{
+  "set_id": "31-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v5",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "db3a13ce33f4491b",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_JOproblems.pdf",
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Can a square be cut into 9 squares and coloured so that there are 1 white square, 3 grey squares and 5 black squares, with squares of the same colour being equal and squares of different colours being unequal?",
+        "author_en": "N. I. Avilov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are 40 weights with masses 1 g, 2 g, ..., 40 g. Ten weights with even masses were chosen and placed on the left pan of a balance. Then 10 weights with odd masses were chosen and placed on the right pan. The balance was in equilibrium. Prove that on one of the pans there are two weights whose masses differ by 20 g.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A cardboard disc of radius 5 cm lies on a table. Petya places cardboard squares of side 5 cm against the outside of the disc, as long as possible, so that the following conditions are satisfied:\n1) one vertex of each square lies on the boundary of the disc;\n2) the squares do not overlap;\n3) each successive square touches the previous one at a vertex.\nDetermine how many squares Petya can place, and prove that the last and first squares also touch at a vertex.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A seven-digit code consisting of seven different digits is called good. The safe's password is a good code. It is known that the safe will open if a good code is entered and, in at least one position, its digit matches the corresponding digit of the password. Is it possible to guarantee that the safe can be opened in fewer than 7 attempts?",
+        "author_en": "D. V. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "2000 people registered on a new website. Each invited 1000 people to be their friends. Two people are declared friends if and only if each invited the other to be their friend. What is the smallest number of pairs of friends that could have formed?",
+        "author_en": "A. Yu. Evnin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

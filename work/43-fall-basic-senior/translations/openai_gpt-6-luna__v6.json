@@ -1,0 +1,70 @@
+{
+  "set_id": "43-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "13671e05c9297703",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "e898c14b2601c9bf",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/43/fall-43-O-eng-auth.pdf",
+  "reused": {
+    "2": {
+      "from_set": "43-fall-basic-junior",
+      "from_number": 2,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "We call a positive integer $k$ interesting if the product of the first $k$ prime numbers is divisible by $k$ (for example, the product of the first two prime numbers is $2 \\cdot 3 = 6$, and 2 is an interesting number). What is the greatest possible number of consecutive interesting numbers?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A cube is given. Three planes parallel to its faces divided it into 8 parallelepipeds. They were painted in a checkerboard pattern. The volumes of the black parallelepipeds turned out to be 1, 6, 8 and 12. Find the volumes of the white parallelepipeds.",
+        "author_en": "Oleg Smirnov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "In a white $2021 \\times 2021$ square grid, two squares are to be coloured black. After that, every minute, all squares that share a side with at least one square already coloured black are coloured black simultaneously. Vanya chose the two initial squares so that the whole grid would be coloured as quickly as possible. How many minutes did it take for the grid to be coloured?",
+        "author_en": "Ivan Yashchenko",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A segment $AB$ is given. Points $X$, $Y$, $Z$ in space are chosen so that $ABX$ is an equilateral triangle and $ABYZ$ is a square. Prove that the orthocentres of all triangles $XYZ$ obtained in this way lie on a certain fixed circle.",
+        "author_en": "Alexander Matveev",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "The segment $[0;1]$ is given. At each move, it is permitted to divide any of the available segments into two new segments by a point, and to write on the board the product of the lengths of these two new segments. Prove that at no point will the sum of the numbers on the board exceed $1/2$.",
+        "author_en": "Mikhail Lukin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

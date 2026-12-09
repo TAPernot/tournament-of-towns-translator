@@ -1,0 +1,65 @@
+{
+  "set_id": "31-fall-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "a75b2aedcc1a2bc8",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "77631a517543fc70",
+    "cached": true
+  },
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_JOproblems.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Can a square be cut into 9 squares and coloured so that there are 1 white square, 3 grey squares and 5 black squares, with squares of the same colour equal in size and squares of different colours unequal in size?",
+        "author_en": "N. I. Avilov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "There are 40 weights with masses 1 g, 2 g, ... , 40 g. 10 weights of even mass were chosen and placed on the left-hand pan of a balance. Then 10 weights of odd mass were chosen and placed on the right-hand pan. The balance was in equilibrium. Prove that one of the pans contains two weights whose masses differ by 20 g.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "A cardboard disc of radius 5 cm is lying on a table. Petya places cardboard squares of side 5 cm against the outside of the disc, continuing for as long as possible, so that the following conditions are satisfied:\n1) one of the vertices of each square lies on the boundary of the disc;\n2) the squares do not overlap;\n3) each successive square touches the preceding one at a vertex of each square.\nDetermine how many squares Petya can place, and prove that the last and first squares will also touch one another at a vertex of each square.",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A seven-digit code consisting of seven different digits is called good. The safe's password is a good code. It is known that the safe will open if a good code is entered and the digit in the code matches the corresponding digit in the password in at least one position. Is it possible to guarantee opening the safe in fewer than 7 attempts?",
+        "author_en": "D. V. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "2000 people registered on a new website. Each invited 1000 people to be their friends. Two people are declared friends if and only if each of them invited the other to be their friend. What is the smallest number of pairs of friends that could have formed?",
+        "author_en": "A. Yu. Evnin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

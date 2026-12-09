@@ -1,0 +1,79 @@
+{
+  "set_id": "46-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "70af9ae94c8ea997",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "78c92dcd5cdc36e1",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/46/spring-46-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "The teacher named two different non-zero digits. Kolya wants to form a seven-digit number divisible by 7 whose decimal representation contains no digits other than these two. Can Kolya always do this, whatever two digits the teacher names?",
+        "author_en": "Alexey Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Several cells in a $2025 \\times 2025$ square are marked. In one move, Kirill can find the number of marked cells in any grid-aligned square with side length less than 2025 inside the original square. What is the smallest number of moves that is guaranteed to be enough to find the number of marked cells in the whole square?",
+        "author_en": "Kirill Nikitin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "In triangle $ABC$, which has a right angle at $C$, the altitude $CH$ is drawn. A circle passing through $C$ and $H$ intersects the segments $AC$, $CB$ and $BH$ again at $Q$, $P$ and $R$, respectively. The segments $HP$ and $CR$ intersect at $T$. Which is greater: the area of triangle $CPT$ or the sum of the areas of triangles $CQH$ and $HTR$?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "There are $2N$ real numbers. It is known that, however they are divided into two groups of $N$ numbers, the product of the numbers in the first group differs from the product of the numbers in the second group by no more than 2. Is it true that, however these numbers are arranged in a circle, there will be two neighbouring numbers that differ by no more than 2, if\n(a) $N=50$;\n(b) $N=25$?",
+        "author_en": "Ilya Bogdanov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There are 15 coins that are indistinguishable by sight. It is known that one of them weighs 1 g, two weigh 2 g each, three weigh 3 g each, four weigh 4 g each, and five weigh 5 g each. The coins have corresponding labels indicating their masses. How can one check in two weighings on a balance, without weights, whether all the labels are correct? (It is not necessary to determine exactly which labels are correct and which are not.)",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "An equilateral triangle is cut into white and black triangles. It is known that all the white triangles are right-angled and congruent to one another, while all the black triangles are isosceles and also congruent to one another. Are all the angles necessarily multiples of $30^\\circ$\n(a) in the white triangles;\n(b) in the black triangles?",
+        "author_en": "Alexey Zaslavsky",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A woman takes a piece of meat out of the fridge, and kittens gather around her. Once a minute, the woman cuts off a piece of meat and feeds it to one of the kittens (of her choice), with each piece having to be the same fraction of the piece from which it is cut. After some time, the woman puts the leftover meat back in the fridge. Can the woman feed the kittens equal amounts of meat if there are\n(a) two kittens;\n(b) three kittens?",
+        "author_en": "Andrey Kushnir",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

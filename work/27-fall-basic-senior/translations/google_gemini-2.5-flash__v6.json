@@ -1,0 +1,63 @@
+{
+  "set_id": "27-fall-basic-senior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0014377,
+  "request_hash": "d07390d17a73b8b1",
+  "cached": false,
+  "fake": false,
+  "warnings": [
+    "problem 1: mentions a solution, hint or answer",
+    "problem 4: numbers missing from the translation: ['2']"
+  ],
+  "control_flags": [],
+  "meaning_flags": [
+    "meaning check skipped: the code checks failed"
+  ],
+  "meaning_check": null,
+  "control": null,
+  "reused": {
+    "3": {
+      "from_set": "27-fall-basic-junior",
+      "from_number": 5,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Is it possible to fit two perfect cubes between neighbouring perfect squares? In other words, does the inequality $n^2 < a^3 < b^3 < (n+1)^2$ have a solution in integers?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A segment of length $\\sqrt{2} + \\sqrt{3} + \\sqrt{5}$ is given. Is it possible to construct a segment of length 1 using a compass and an unmarked straightedge?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "There are 6 coins, one of which is counterfeit (it differs in weight from a genuine coin, but its weight, like the weight of a genuine coin, is unknown). How can the counterfeit coin be found in 3 weighings using scales that show the total weight of the coins being weighed?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Squares with centres $D$, $E$, $F$ are constructed externally on the sides of a right-angled triangle $ABC$. Prove that the ratio of the areas of triangles $DEF$ and $ABC$ is\n(a) greater than 1; \n(b) not less than 2.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A cube lay on a plane. It was rolled several times (over its edges) such that the cube returned to its original position with the same face upwards. Could the top face have rotated by 90 degrees relative to its initial position? * Note. The notation $\\sqrt{2} + \\sqrt{3} + \\sqrt{5}$ means: square root of two plus square root of three plus square root of five.",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

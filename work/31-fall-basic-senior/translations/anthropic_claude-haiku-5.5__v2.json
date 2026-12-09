@@ -1,0 +1,47 @@
+{
+  "set_id": "31-fall-basic-senior",
+  "model": "anthropic/claude-haiku-5.5",
+  "prompt_version": "v2",
+  "problems_requested": "all",
+  "cost_usd": 0.0014568,
+  "cached": false,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_SOproblems.pdf",
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A seven-digit code consisting of seven different digits is called good. The password of a safe is a good code. It is known that the safe will open if a good code is entered and, in some position, the digit of the code coincides with the digit of the password in that same position. Is it possible to guarantee opening the safe in fewer than 7 attempts?",
+        "author_en": "D. V. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "In space there is a closed six-link polygonal line $ABCDEF$, whose opposite links are parallel ($AB \\parallel DE$, $BC \\parallel EF$ and $CD \\parallel FA$). Here $AB \\ne DE$. Prove that all the links of the polygonal line lie in one plane.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Do there exist positive integers $a$, $b$, $c$, $d$ such that $a^3 + b^3 + c^3 + d^3 = 100^{100}$?",
+        "author_en": "M. V. Murashkin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "On the sides of a regular 2009-gon, one point has been marked on each side. These points are the vertices of a 2009-gon of area $S$. Each of the marked points has been reflected in the midpoint of the side on which it lies. Prove that the 2009-gon with vertices at the reflected points also has area $S$.",
+        "author_en": "P. A. Kozhevnikov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "In a country there are two capitals and several cities, some of which are connected by roads. Some of the roads are toll roads. It is known that on any path from the southern capital to the northern capital there are at least ten toll roads. Prove that all the toll roads can be distributed among ten companies so that on any path from the southern capital to the northern capital there are roads of each of the companies.",
+        "author_en": "I. V. Netay, D. V. Baranov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": "Note: $a^3 + b^3 + c^3 + d^3 = 100^{100}?$ means that the sum of the cubes of the numbers $a$, $b$, $c$, $d$ is equal to 100 to the power of 100."
+  }
+}

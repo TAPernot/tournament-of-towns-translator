@@ -1,0 +1,78 @@
+{
+  "set_id": "30-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "e85e782c7aa7b151",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "56daff8fef102f5c",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "All the diagonals of a convex 2009-gon are drawn. A straight line intersects the 2009-gon but does not pass through any of its vertices. Prove that the line intersects an even number of diagonals.",
+        "author_en": "G. Galperin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Let $a^b$ denote $a$ raised to the power $b$. Parentheses must be inserted into the expression $7^7^7^7^7^7^7$ to specify the order of operations (there will be 5 pairs of parentheses altogether). Is it possible to insert the parentheses in two different ways so that the same number is obtained?",
+        "author_en": "A. Tolpygo",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Volodya wants to make a set of cubes all of the same size and write one digit on each face of each cube, so that any 30-digit number can be made using these cubes. What is the smallest number of cubes he will need? (The digits 6 and 9 do not turn into each other when the cubes are turned over.)",
+        "author_en": "V. Zamyatin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A positive integer was increased by 10%, and the result was again a positive integer. Could the sum of its digits have decreased by exactly 10%?",
+        "author_en": "A. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "In rhombus $ABCD$, $\\angle A = 120$ degrees. Points $M$ and $N$ are taken on sides $BC$ and $CD$ so that $\\angle NAM = 30$ degrees. Prove that the centre of the circle circumscribed about triangle $NAM$ lies on a diagonal of the rhombus.",
+        "author_en": "R. Zhenodarov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/30-spring-basic-junior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "e85e782c7aa7b151",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "56daff8fef102f5c"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

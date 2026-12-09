@@ -1,0 +1,35 @@
+{
+  "set_id": "43-fall-basic-junior",
+  "output_path": "pilot/junior/basic/43-fall-basic-junior.pdf",
+  "output_sha256": "a78efb583381432bfe78be96e64f35d7bbde494d736144883bd5e7606c4ab942",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 43rd Tournament 2021-2022 - Autumn Round - Basic Paper (O-level), Junior: Grades 8–9 - 10 October 2021",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/43/os-43-baz-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/43-fall-basic-junior/render/page-1.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/43/fall-43-O-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "dca008202d64db93",
+    "cached": true
+  },
+  "meaning_flags": []
+}

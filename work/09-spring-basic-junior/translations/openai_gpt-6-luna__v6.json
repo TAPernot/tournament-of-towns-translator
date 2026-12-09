@@ -1,0 +1,58 @@
+{
+  "set_id": "09-spring-basic-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "a02e53ead2f6b332",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "5ad2135f288ab1e3",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "Kolya and Vasya each received 20 marks in January. Kolya received as many fives as Vasya received fours, as many fours as Vasya received threes, as many threes as Vasya received twos, and as many twos as Vasya received fives. Their average marks for January were the same. How many twos did Kolya receive in January?",
+        "author_en": "S. Fomin",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A convex quadrilateral $ABCD$ is given. Its diagonal $AC$ bisects the midline $MN$ ($M$ is the midpoint of $BC$, and $N$ is the midpoint of $AD$). Prove that triangles $ABC$ and $ACD$ have equal areas.",
+        "author_en": "Folklore",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "(a) The vertices of a regular 10-gon are coloured alternately black and white. Two players play the following game. They take turns drawing a segment joining two vertices of the same colour. These segments must have no points in common (not even endpoints) with any segments drawn earlier. The player who makes the last move wins. Who wins if both play optimally: the player who starts or their partner?\n(b) The same question for a 12-gon.",
+        "author_en": "V. Ivanov",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "The numbers from 1 to 64 are written in the squares of a chessboard (the first row is numbered from left to right with the numbers from 1 to 8, the second from 9 to 16, and so on). Plus signs are placed before some of the numbers and minus signs before the rest, so that each row and each column has 4 plus signs and 4 minus signs. Prove that the sum of all the numbers is 0.",
+        "author_en": "Folklore",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

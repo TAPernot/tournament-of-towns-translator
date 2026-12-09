@@ -1,0 +1,79 @@
+{
+  "set_id": "36-spring-advanced-junior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "b3ebd1ef68ce8ffe",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "b23900d9f14f69c7",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A point $E$ is marked inside parallelogram $ABCD$ so that $CD=CE$. Prove that segment $DE$ is perpendicular to the segment joining the midpoints of $AE$ and $BC$.",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A secret base is surrounded by a transparent, winding fence in the shape of a non-convex polygon, with a swamp outside. A straight power line with 36 poles runs through the swamp; some of the poles are outside the base and some are inside it. The power line does not pass through any vertices of the fence. A spy walks around the base on the outside, along the fence, with the fence always on his right. Each time he finds himself on the power line, he counts how many poles there are in total to his left (he can see them all). By the time he has walked all the way around the fence, he has counted 2015 poles altogether. How many poles are inside the base?",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "(a) The positive integers $x$, $x^2$ and $x^3$ begin with the same digit. Must this digit be 1?\n(b) The same question for the positive integers $x$, $x^2$, $x^3$, ..., $x^{2015}$.",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "Each side of a certain polygon has the following property: the line containing that side also contains at least one more vertex of the polygon. Is it possible for the number of vertices of this polygon\n(a) to be no greater than nine;\n(b) to be no greater than eight?",
+        "author_en": "E. V. Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "(a) Numbers are written in a $2 \\times n$ table (where $n>2$). The sums in all the columns are different. Prove that the numbers can be rearranged in the table so that the sums in the columns are different and the sums in the rows are different.\n(b) Numbers are written in a $10 \\times 10$ table. The sums in all the columns are different. Is it always possible to rearrange the numbers in the table so that the sums in the columns are different and the sums in the rows are different?",
+        "author_en": "A. V. Shapovalov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "Inside a circle there is a convex equilateral $N$-gon. Each of its sides is extended in both directions until it intersects the circle, producing two new segments lying outside the polygon. Then some of the $2N$ segments obtained are coloured red, and the rest are coloured blue. Prove that these segments can be coloured so that the total length of the red segments equals the total length of the blue segments.",
+        "author_en": "Folklore, suggested by G. A. Galperin",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "The Emperor invited 2015 wizards, good and evil, to a celebration. The wizards know who is good and who is evil, but the Emperor does not. A good wizard always tells the truth, while an evil wizard says whatever he likes. At the celebration, the Emperor asks each wizard one question, in any order he likes (requiring a “yes” or “no” answer), listens to the answer, and then expels one wizard. The wizard leaves through an enchanted door, and the Emperor finds out whether he was good or evil. After this, the Emperor again asks each of the remaining wizards one question, expels one wizard again, and so on, until the Emperor decides to stop (he may do this after any of the answers, and after stopping he may expel nobody). Prove that the Emperor can expel all the evil wizards while expelling no more than one good wizard.",
+        "author_en": "I. V. Mitrofanov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

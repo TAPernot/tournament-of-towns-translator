@@ -1,0 +1,7 @@
+index_url,round,variant,level,scope,reason
+https://www.turgor.ru/en/problems/09/index.php#turnir9tm,spring,basic,,,"9th Tournament 'training round' (Тренировочный тур, 21 Feb 1988) a month before the main spring round; from the 10th Tournament the same slot is called the spring 'training variant' (тренировочный вариант), which is basic"
+https://www.turgor.ru/en/problems/09/index.php#turnir9ts,spring,basic,,,"9th Tournament 'training round' (Тренировочный тур, 21 Feb 1988) a month before the main spring round; from the 10th Tournament the same slot is called the spring 'training variant' (тренировочный вариант), which is basic"
+https://www.turgor.ru/en/problems/10/index.php#turnir10vm1vm,,,,excluded,"Moscow-only alternative paper ('Первый вариант (для москвичей)', 7-8 classes) on the same day as the main spring paper; regional variant, the main paper fills this slot"
+https://www.turgor.ru/en/problems/01/index.php,,,,ambiguous,"'Three Cities Olympiad' (Kyiv, Moscow, Riga), spring 1980: one paper with a class range on each problem (e.g. 8-10), not split into junior/senior or basic/advanced; splitting it would mean inventing a structure the source doesn't have"
+https://www.turgor.ru/en/problems/04/index.php#tur2lm,,,,,"variant 'Л' (easy) consists of the first three problems of variant 'Т' (hard) plus problems 4л and 5л; extraction must combine them"
+https://www.turgor.ru/en/problems/04/index.php#tur2ls,,,,,"variant 'Л' (easy) consists of the first three problems of variant 'Т' (hard) plus problems 4л and 5л; extraction must combine them"

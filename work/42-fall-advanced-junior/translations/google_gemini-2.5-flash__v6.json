@@ -1,0 +1,79 @@
+{
+  "set_id": "42-fall-advanced-junior",
+  "model": "google/gemini-2.5-flash",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "5f43f83a17f22848",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "008209b1fa7d4aaa",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/42/fall-42-A-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "For every convex quadrilateral, is it possible to find a circle that intersects each of its sides at two interior points?",
+        "author_en": "Alexander Perepechko",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "We call a pair of distinct positive integers successful if their arithmetic mean (half-sum) and geometric mean (square root of their product) are positive integers. Is it true that for every successful pair there exists another successful pair with the same arithmetic mean? (Note: pairs $(a, b)$ and $(b, a)$ are considered the same.)",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Petya and Vasya play the following game. In each turn, Petya names some integer, and Vasya writes on the board either the named number, or the sum of this number and all previously written numbers. Will Petya always be able to ensure that at some point there are among the numbers written on the board\na) at least one hundred numbers 5?\nb) at least one hundred numbers 10?",
+        "author_en": "Andrey Arzhantsev",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A pentomino \"cross\" consists of five $1 \\times 1$ squares (four squares are adjacent by side to the fifth). Is it possible to cut nine such crosses from an $8 \\times 8$ chessboard, not necessarily along the grid lines? (The figure shows how three crosses can be cut.)",
+        "author_en": "Alexander Gribalko",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "Do there exist 100 distinct positive integers such that the cube of one of them is equal to the sum of the cubes of the others?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "There are $n$ gnomes sitting at each of two round tables. Each gnome is friends only with their neighbours at the table to their left and right. A good wizard wants to seat the gnomes at one round table so that every two neighbouring gnomes are friends with each other. He has the opportunity to make $2n$ pairs of gnomes friends (gnomes in a pair can be from the same table or from different tables), but after this, an evil wizard will make $n$ pairs of gnomes from these $2n$ pairs quarrel. For which $n$ can the good wizard achieve his goal, no matter how the evil wizard acts?",
+        "author_en": "Mikhail Svyatlovsky",
+        "translator_note": ""
+      },
+      {
+        "number": 7,
+        "text_en": "A convex quadrilateral $ABCD$ has the property that no triangle can be formed from any three of its sides. Prove that\na) one of the angles of this quadrilateral is not greater than $60^\\circ$;\nb) one of the angles of this quadrilateral is not less than $120^\\circ$.",
+        "author_en": "Maxim Didin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

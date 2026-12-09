@@ -1,0 +1,80 @@
+{
+  "set_id": "46-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "1f9b0537b71a1cf3",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "081c8ce0cfdfa43a",
+    "cached": true
+  },
+  "control": "https://www.turgor.ru/en/problems/46/fall-46-O-eng-auth.pdf",
+  "reused": {},
+  "sharing_notes": [
+    "problems [1] are shared with 46-fall-basic-junior but translated here: 46-fall-basic-junior is not translated yet"
+  ],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A row contains 100 stones: black, white, black, white, ..., black, white. In one operation, either two black stones with only white stones between them are chosen and all these white stones are recoloured black, or two white stones with only black stones between them are chosen and all these black stones are recoloured white. Is it possible, after several such operations, to obtain a row in which the first 50 stones are black and the next 50 are white?",
+        "author_en": "Egor Bakaev",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Two polynomials with real coefficients have leading coefficient 1. Each polynomial has odd degree, equal to the number of its distinct real roots. The product of the values of the first polynomial at the roots of the second is 2024. Find the product of the values of the second polynomial at the roots of the first.",
+        "author_en": "Sergey Yanzhinov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Five positive integers are written in a row. Each of them, except the first, is the smallest positive integer that does not divide the preceding one. Can all five numbers be different?",
+        "author_en": "Boris Frenkin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "In an equilateral triangle $ABC$, the segments $ED$ and $GF$ are drawn so that two equilateral triangles, $ADE$ and $GFC$, with side lengths 1 and 100, respectively, are formed (the points $E$ and $G$ lie on the side $AC$). The segments $EF$ and $DG$ intersect at the point $O$, and the angle $EOG$ is $120^\\circ$. What is the side length of triangle $ABC$?",
+        "author_en": "Mikhail Evdokimov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "There is a balance with two pans and no weights, and two piles of stones of unknown masses, with 10 stones in each pile. Any number of weighings may be carried out, but no more than 9 stones may be placed on each pan. Is it always possible to find out which pile is heavier, or to establish that their masses are equal?",
+        "author_en": "Sergey Dorichenko",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/46-fall-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "1f9b0537b71a1cf3",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "081c8ce0cfdfa43a"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

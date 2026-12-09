@@ -1,0 +1,71 @@
+{
+  "set_id": "12-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "6aa738bd6eee6aeb",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "62a46575afb2278d",
+    "cached": true
+  },
+  "control": null,
+  "reused": {},
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "The numbers from 1 to $n^{2}$ are placed arbitrarily in the cells of an $n \\times n$ board. Prove that there are two neighbouring cells (having a common vertex or a common side) whose numbers differ by at least $n+1$.",
+        "author_en": "N. Sedrakyan, Yerevan",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "Three infinite families of equally spaced parallel lines divide the plane into equilateral triangles with side length 1. Let $M$ be the set of all their vertices. Let $A$ and $B$ be two vertices of the same triangle. It is permitted to rotate the plane through $120^{\\circ}$ about any vertex in $M$. Is it possible to map point $A$ to point $B$ by means of several such transformations?",
+        "author_en": "N. Vasiliev",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Two identical, perfectly accurate clocks hang on a wall. One shows Moscow time, and the other shows local time. The minimum distance between the tips of their hour hands is $m$, and the maximum distance is $M$. Find the distance between the centres of the clocks.",
+        "author_en": "S. Fomin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "We have at our disposal “bricks” whose shape is obtained as follows: three more unit cubes are attached to one unit cube along three of its faces that have a common vertex, so that the faces being glued together coincide completely. Is it possible to build a rectangular parallelepiped measuring $11 \\times 12 \\times 13$ from these “bricks”?",
+        "author_en": "S. Fomin",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  },
+  "attempts": [
+    {
+      "model": "openai/gpt-6-luna",
+      "step": "translate",
+      "path": "work/12-fall-basic-senior/translations/openai_gpt-6-luna__v6.json",
+      "problems_found": [],
+      "request_hash": "6aa738bd6eee6aeb",
+      "review_model": "anthropic/claude-haiku-5.5",
+      "review_request_hash": "62a46575afb2278d"
+    }
+  ],
+  "used_fallback": false,
+  "needs_review": false
+}

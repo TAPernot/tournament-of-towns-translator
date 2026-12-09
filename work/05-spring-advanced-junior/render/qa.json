@@ -1,0 +1,35 @@
+{
+  "set_id": "05-spring-advanced-junior",
+  "output_path": "pilot/junior/advanced/05-spring-advanced-junior.pdf",
+  "output_sha256": "f5d14e21de8bfd3ef8b6673661bfc2eeed4c4499f1468ced079f491f91b6922a",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 5th Tournament 1983-1984 - Spring Round - Advanced Paper (A-level), Junior: Grades 6–8 - 8 April 1984",
+  "subject": "Unofficial English translation of https://www.turgor.ru/en/problems/05/index.php#turnir5vom",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/05-spring-advanced-junior/render/page-1.png"
+  ],
+  "control": null,
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "d97f5ed36f62a9c7",
+    "cached": true
+  },
+  "meaning_flags": []
+}

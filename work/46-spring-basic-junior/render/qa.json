@@ -1,0 +1,35 @@
+{
+  "set_id": "46-spring-basic-junior",
+  "output_path": "pilot/junior/basic/46-spring-basic-junior.pdf",
+  "output_sha256": "3bb73e04dbc9fc957974a5cf9cf59102b2fb7b29d33d7a7c87fffcf86f6fe2ce",
+  "status": "done",
+  "problems": [],
+  "pages": 1,
+  "problems_on_page": 5,
+  "title": "Tournament of Towns - 46th Tournament 2024-2025 - Spring Round - Basic Paper (O-level), Junior: Grades 8–9 - 2 March 2025",
+  "subject": "Unofficial English translation of https://www.turgor.ru/problems/46/vs-46-baz-avt.pdf",
+  "overfull_lines_pt": [],
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "used_fallback": false,
+  "page_images": [
+    "work/46-spring-basic-junior/render/page-1.png"
+  ],
+  "control": "https://www.turgor.ru/en/problems/46/spring-46-O-eng-auth.pdf",
+  "control_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "1dd9eedebcb0b8ec",
+    "cached": true
+  },
+  "meaning_flags": []
+}

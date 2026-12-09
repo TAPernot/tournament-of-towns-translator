@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,bottom=3.2cm,footskip=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Tournament of Towns - 30th Tournament 2008-2009 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 26 October 2008}, pdfsubject={Unofficial English translation of https://www.turgor.ru/en/problems/30/os30os.tex},
+  pdfauthor={}, pdfcreator={tot-archive-agent}, pdfkeywords={}, colorlinks=true, urlcolor=black}
+% The disclosure sits at the foot of every page, so it can't spill onto a page of its own.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\parbox[t]{0.86\textwidth}{\scriptsize Unofficial English translation of the Russian original,
+  \url{https://www.turgor.ru/en/problems/30/os30os.tex}. Problem text, authors and notes translated by a language model (openai/gpt-6-luna, prompt v6) and checked
+  automatically; numbers, points, dates and the scoring rule are taken from the source by code. Solutions are not included.}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\problem}[2]{\par\bigskip\textbf{#1.}\ \textit{#2}\ }
+\renewcommand{\author}[1]{\par\hfill\textit{#1}}
+\newcommand{\diagram}[1]{\par\textit{Diagram:} #1}
+\begin{document}
+\begin{center}
+{\Large\bfseries Tournament of Towns}\\[3pt]
+30th Tournament, 2008–2009\\
+Autumn Round --- 26 October 2008\\[3pt]
+{\large\bfseries Advanced Paper (A-level), Junior: Grades 8–9}
+\end{center}
+\begin{center}\itshape The final score is based on the three problems with the best results; points for parts of the same problem are added together.\end{center}
+\problem{1}{[4 points]}
+There are 100 queens placed on a $100 \times 100$ chessboard, no two of which attack each other. Prove that each corner $50 \times 50$ square contains at least one queen.
+\author{A. Gribalko}
+\problem{2}{[6 points]}
+There are 4 stones, each weighing a whole number of grams. There is a balance with a pointer that shows which of its two pans is heavier and by how many grams. Is it possible to find out how much each of the stones weighs in 4 weighings, if the balance may be wrong by 1 gram in one of these weighings?
+\author{D. Baranov}
+\problem{3}{[6 points]}
+Seryozha drew triangle $ABC$ and drew its median $AD$. He then told Ilya the length of the median $AD$ in this triangle and the length of the side $AC$. Using this information, Ilya proved the following statement: angle $CAB$ is obtuse, and angle $DAB$ is acute. Find the ratio $AD/AC$ (and prove Ilya’s statement for every triangle with this ratio).
+\author{I. Bogdanov}
+\problem{4}{[6 points]}
+Baron Munchausen said that he had a map of the country of Oz with five towns. Every pair of towns is connected by a road that does not pass through any other town. Each road intersects at most one other road on the map (and does so at most once). The roads are coloured yellow or red (according to the colour of the bricks with which they are paved), and as one goes around each town (along its perimeter), the colours of the roads leading out of it alternate. Could the baron’s words be true?
+\author{A. Gribalko}
+\problem{5}{[8 points]}
+Positive numbers $a_1, a_2, \ldots, a_n$ are given. It is known that $a_1 + a_2 + \ldots + a_n \leq \frac{1}{2}$. Prove that $(1 + a_1) \cdot (1 + a_2) \cdot \ldots \cdot (1 + a_n) < 2$.
+\author{S. Slobodnik}
+\problem{6}{[9 points]}
+On sides $AC$ and $BC$ of a non-isosceles triangle $ABC$, isosceles triangles $AB'C$ and $CA'B$ are constructed externally, with these sides as their bases and with equal base angles, each equal to $\varphi$. The perpendicular from vertex $C$ to segment $A'B'$ intersects the perpendicular bisector of segment $AB$ at point $C_1$. Find angle $AC_1B$.
+\author{A. Zaslavsky}
+\problem{7}{[10 points: (a) 5, (b) 5]}
+In the infinite sequence $a_1, a_2, a_3, \ldots$, the number $a_1$ is equal to 1, and each subsequent number $a_n$ is obtained from the preceding number $a_{n-1}$ by the following rule: if the greatest odd divisor of $n$ leaves remainder 1 when divided by 4, then $a_n = a_{n-1} + 1$; if the remainder is 3, then $a_n = a_{n-1} - 1$. Prove that in this sequence \\
+(a) the number 1 occurs infinitely many times; \\
+(b) every positive integer occurs infinitely many times. \\
+(Here are the first terms of this sequence: 1, 2, 1, 2, 3, 2, 1, 2, 3, 4, 3, …)
+\author{A. Zaslavsky}
+
+
+\end{document}

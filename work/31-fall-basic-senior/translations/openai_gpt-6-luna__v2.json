@@ -1,0 +1,47 @@
+{
+  "set_id": "31-fall-basic-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v2",
+  "problems_requested": "all",
+  "cost_usd": 0.000791175,
+  "cached": false,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2009F_SOproblems.pdf",
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "A 7-digit code consisting of 7 different digits is called good. The safe's password is a good code. It is known that the safe will open if a good code is entered and, in at least one position, its digit matches the corresponding digit of the password. Is it possible to guarantee opening the safe in fewer than 7 attempts?",
+        "author_en": "D. V. Baranov",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "A closed polygonal line $ABCDEF$ with 6 segments lies in space, and its opposite segments are parallel ($AB \\parallel DE$, $BC \\parallel EF$ and $CD \\parallel FA$). Also, $AB \\ne DE$. Prove that all the segments of the polygonal line lie in one plane.",
+        "author_en": "V. V. Proizvolov",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Do there exist positive integers $a$, $b$, $c$ and $d$ such that $a^3 + b^3 + c^3 + d^3 = 100^{100}$?",
+        "author_en": "M. V. Murashkin",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "A point is marked on each side of a regular 2009-gon. These points are the vertices of a 2009-gon of area $S$. Each marked point is reflected about the midpoint of the side on which it lies. Prove that the 2009-gon whose vertices are the reflected points also has area $S$.",
+        "author_en": "P. A. Kozhevnikov",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "A country has 2 capitals and several cities, some of which are connected by roads. Some of the roads are toll roads. It is known that every route from the southern capital to the northern capital contains at least 10 toll roads. Prove that all the toll roads can be assigned to 10 companies so that every route from the southern capital to the northern capital contains roads belonging to each of the companies.",
+        "author_en": "I. V. Netay, D. V. Baranov",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": "Note: Does $a^3 + b^3 + c^3 + d^3 = 100^{100}$ mean that the sum of the cubes of the numbers $a$, $b$, $c$ and $d$ equals 100 to the power 100?"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "set_id": "20-spring-advanced-senior",
+  "model": "openai/gpt-6-luna",
+  "prompt_version": "v6",
+  "problems_requested": "all",
+  "cost_usd": 0.0,
+  "request_hash": "ab812f6574ec0cf4",
+  "cached": true,
+  "fake": false,
+  "warnings": [],
+  "control_flags": [],
+  "meaning_flags": [],
+  "meaning_check": {
+    "model": "anthropic/claude-haiku-5.5",
+    "prompt_version": "v2",
+    "issues": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "5": []
+    },
+    "cost_usd": 0.0,
+    "request_hash": "fd778506d3f46f02",
+    "cached": true
+  },
+  "control": null,
+  "reused": {
+    "4": {
+      "from_set": "20-spring-advanced-junior",
+      "from_number": 4,
+      "model": "openai/gpt-6-luna"
+    },
+    "6": {
+      "from_set": "20-spring-advanced-junior",
+      "from_number": 6,
+      "model": "openai/gpt-6-luna"
+    }
+  },
+  "sharing_notes": [],
+  "translation": {
+    "problems": [
+      {
+        "number": 1,
+        "text_en": "An object shaped like a convex polyhedron is floating in the sea. Could it happen that 90% of its volume is below the water level, while more than half of its surface is above the water level?",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 2,
+        "text_en": "$ABCD$ is a convex quadrilateral inscribed in a circle with centre $O$. The circumcircles of triangles $ABO$ and $CDO$ intersect again at point $F$. Prove that the circle passing through points $A$, $F$ and $D$ also passes through the point of intersection of segments $AC$ and $BD$.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 3,
+        "text_en": "Find all pairs of integers $(x,y)$ for which the following condition holds: the numbers $x^3+y$ and $x+y^3$ are divisible by $x^2+y^2$.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 4,
+        "text_en": "$2n$ radii divide a disc into $2n$ equal sectors: $n$ blue and $n$ red, alternating in an arbitrary order. In the blue sectors, starting with one of them, write the numbers from $1$ to $n$ in the anticlockwise direction. In the red sectors, starting with one of them, write the same numbers, but in the clockwise direction. Prove that there is a semicircle in which all the numbers from $1$ to $n$ are written.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 5,
+        "text_en": "For each non-negative integer $i$, define the number $M(i)$ as follows: write $i$ in binary; if the number of ones in this representation is even, then $M(i)=0$, and if it is odd, then $M(i)=1$ (the first terms of this sequence are $0,1,1,0,1,0,0,1,\\ldots$).\n(a) Consider the finite sequence $M(0), M(1), \\ldots, M(1000)$. Prove that the number of terms of this sequence that are equal to their right-hand neighbour is at least 320.\n(b) Consider the finite sequence $M(0), M(1), \\ldots, M(1000000)$. Prove that the number of terms of this sequence for which $M(i)=M(i+7)$ is at least 450000.",
+        "author_en": "",
+        "translator_note": ""
+      },
+      {
+        "number": 6,
+        "text_en": "A rook, moving vertically or horizontally to an adjacent square, visited all the squares of an $8 \\times 8$ chessboard in 64 moves and returned to its starting square. Prove that the number of vertical moves is not equal to the number of horizontal moves.",
+        "author_en": "",
+        "translator_note": ""
+      }
+    ],
+    "notes_en": ""
+  }
+}

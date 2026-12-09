@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,bottom=3.2cm,footskip=1.6cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\hypersetup{pdftitle={Tournament of Towns - 37th Tournament 2015-2016 - Autumn Round - Advanced Paper (A-level), Junior: Grades 8–9 - 25 October 2015}, pdfsubject={Unofficial English translation of https://www.turgor.ru/problems/37/os-37-sl-avt.pdf},
+  pdfauthor={}, pdfcreator={tot-archive-agent}, pdfkeywords={}, colorlinks=true, urlcolor=black}
+% The disclosure sits at the foot of every page, so it can't spill onto a page of its own.
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\parbox[t]{0.86\textwidth}{\scriptsize Unofficial English translation of the Russian original,
+  \url{https://www.turgor.ru/problems/37/os-37-sl-avt.pdf}. Problem text, authors and notes translated by a language model (openai/gpt-6-luna, prompt v6) and checked
+  automatically; numbers, points, dates and the scoring rule are taken from the source by code. Solutions are not included. Diagrams are copied from the Russian original.}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\problem}[2]{\par\bigskip\textbf{#1.}\ \textit{#2}\ }
+\renewcommand{\author}[1]{\par\hfill\textit{#1}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Tournament of Towns}\\[3pt]
+37th Tournament, 2015–2016\\
+Autumn Round --- 25 October 2015\\[3pt]
+{\large\bfseries Advanced Paper (A-level), Junior: Grades 8–9}
+\end{center}
+\begin{center}\itshape The final score is based on the three problems with the best results; points for parts of the same problem are added together.\end{center}
+\problem{1}{[5 points: (a) 2, (b) 3]}
+We shall call a grid polygon outstanding if it is not a rectangle and several copies of it can be assembled into a polygon similar to it. For example, a corner made up of 3 cells is an outstanding polygon (as can be seen in the picture on the right). \\
+(a) Construct an outstanding polygon made up of 4 cells. \\
+(b) For which $n>4$ does there exist an outstanding polygon made up of $n$ cells?
+\par\smallskip{\centering\includegraphics[width=70pt]{figure-1.pdf}\par}\smallskip
+
+\author{Egor Bakaev}
+\problem{2}{[6 points: (a) 2, (b) 4]}
+$k$ numbers were removed from the integers from 1 to 100. Is it necessarily possible to choose $k$ different remaining numbers whose sum is 100, if \\
+(a) $k=9$; \\
+(b) $k=8$?
+\author{Alexander Shapovalov}
+\problem{3}{[8 points: (a) 3, (b) 5]}
+Prove that the sum of the lengths of any two medians of an arbitrary triangle is \\
+(a) no greater than $3P/4$, where $P$ is the perimeter of the triangle; \\
+(b) no less than $3p/4$, where $p$ is the semiperimeter of the triangle.
+\author{Lev Emelyanov}
+\problem{4}{[8 points]}
+A $9\times9$ grid square is made out of matches, with each cell having a side of one match. Petya and Vasya take turns removing one match at a time, with Petya starting. The winner is the player after whose move no complete $1\times1$ squares remain. Who can play in such a way as to guarantee a win, whatever their opponent does?
+\author{Alexander Shapovalov}
+\problem{5}{[8 points]}
+In triangle $ABC$, the medians $AA_0$, $BB_0$, $CC_0$ intersect at point $M$. Prove that the centres of the circumcircles of triangles $MA_0B_0$, $MCB_0$, $MA_0C_0$, $MBC_0$, and point $M$ lie on one circle.
+\author{Pavel Kozhevnikov}
+\problem{6}{[10 points: (a) 3, (b) 7]}
+Petya saw several different numbers on the board and decided to make an expression whose values include all these numbers and no others. When making the expression, Petya may use any numbers, the special sign $\pm$, as well as the usual signs $+$, $-$ and $\times$, and parentheses. He calculates the values of the expression by choosing either $+$ or $-$ for each $\pm$ sign, in all possible combinations. For example, if the numbers on the board were 4 and 6, the expression $5\pm1$ would work; and if the numbers on the board were 1, 2 and 3, the expression $(2\pm0.5)\pm0.5$ would work. Is it possible to make the required expression if the numbers written on the board were \\
+(a) 1, 2, 4; \\
+(b) any 100 different real numbers?
+\author{Koh, Bong-Gyun (South Korea)}
+\problem{7}{[10 points]}
+Father Frost had $n$ varieties of sweets, with $k$ pieces of each variety. He distributed all the sweets at random among $k$ presents, putting $n$ sweets in each, and gave them to $k$ children. The children decided to make things fair. Two children are willing to give each other one sweet if each receives a sweet of a variety they do not have. Is it always possible to organise a series of exchanges so that each child ends up with sweets of every variety?
+\author{Mikhail Evdokimov}
+
+
+\end{document}

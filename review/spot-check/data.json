@@ -1,0 +1,51 @@
+{
+ "30-fall-advanced-junior": {
+  "ru": {
+   "number": 5,
+   "points": 8,
+   "author_ru": "С.Слободник",
+   "text_ru": "Даны положительные числа a1 , a2 , …, an . Известно, что a1 + a2 + . . . + an ≤ 12 . Докажите, что (1 + a1 ) · (1 + a2 ) · . . . · (1 + an ) < 2."
+  },
+  "en": {
+   "number": 5,
+   "text_en": "Positive numbers $a_1, a_2, \\ldots, a_n$ are given. It is known that $a_1 + a_2 + \\ldots + a_n \\leq \\frac{1}{2}$. Prove that $(1 + a_1) \\cdot (1 + a_2) \\cdot \\ldots \\cdot (1 + a_n) < 2$.",
+   "author_en": "S. Slobodnik",
+   "translator_note": ""
+  },
+  "off": "Let a1, . . . , an be a sequence of positive numbers, so that a1 + a2 + · · · + an ≤ 1/2. Prove that (1 + a1)(1 + a2) . . .(1 + an) < 2.",
+  "control": "https://www.math.toronto.edu/oz/turgor/archives/TT2008F_JAproblems.pdf",
+  "model": "openai/gpt-6-luna",
+  "source": null,
+  "src_img": [
+   "30-fall-advanced-junior-p5-russian.png"
+  ],
+  "our_img": [
+   "30-fall-advanced-junior-p5-ours-1.png"
+  ]
+ },
+ "44-fall-advanced-junior": {
+  "ru": {
+   "number": 5,
+   "points": 9,
+   "author_ru": "Егор Бакаев",
+   "text_ru": "На сторонах правильного девятиугольника ABCDEF GHI во внешнюю сторону построили треугольники XAB, Y BC, ZCD и T DE. Известно, что углы X, Y , Z, T этих треугольников равны 20◦ каждый, а среди углов XAB, Y BC, ZCD и T DE каждый следующий на 20◦ больше предыдущего. Докажите, что точки X, Y , Z, T лежат на одной окружности."
+  },
+  "en": {
+   "number": 5,
+   "text_en": "Triangles $XAB$, $YBC$, $ZCD$ and $TDE$ are constructed outwards on the sides of the regular nine-gon $ABCDEFGHI$. The angles $X$, $Y$, $Z$ and $T$ of these triangles are each $20^\\circ$, and each of the angles $\\angle XAB$, $\\angle YBC$, $\\angle ZCD$ and $\\angle TDE$ is $20^\\circ$ greater than the preceding one. Prove that the points $X$, $Y$, $Z$ and $T$ lie on one circle.",
+   "author_en": "Egor Bakaev",
+   "translator_note": ""
+  },
+  "off": "On the sides of a regular nonagon ABCDEF GHI the X triangles XAB, Y BC, ZCD and T DE are constructed ◦ 20 outside the nonagon. Given that the angles X, Y , Z, T A ◦ Y I B 20 ◦ of these triangles are 20 each. Among the angles XAB, Y BC, ZCD, and T DE each next angle is 20◦ greater H C than the one listed before it. Prove that the points X, G D 20 ◦ Z Y , Z, T lie on the same circle. F E ◦ Egor Bakaev 20 T",
+  "control": "https://www.turgor.ru/en/problems/44/fall-44-A-eng-auth.pdf",
+  "model": "openai/gpt-6-luna",
+  "source": null,
+  "src_img": [
+   "44-fall-advanced-junior-p5-russian.png"
+  ],
+  "our_img": [
+   "44-fall-advanced-junior-p5-ours-1.png",
+   "44-fall-advanced-junior-p5-ours-2.png"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "output_root": "pilot",
+  "started": "2026-11-10T08:57:12Z",
+  "seconds": 0.3,
+  "workers": 8,
+  "fake": false,
+  "spent_usd_total": 0.241593,
+  "sets": [
+    {
+      "set_id": "29-spring-basic-senior",
+      "model": "openai/gpt-6-luna",
+      "used_fallback": false,
+      "repaired": [],
+      "reused": [],
+      "status": "needs_review",
+      "stage": "render",
+      "problems": [
+        "problem 3: unbalanced $ signs (broken formula)",
+        "meaning check skipped: the code checks failed",
+        "could not be rendered: LaTeX failed: sty))\n(atbegshi-ltx.sty)) (hxetex.def (stringenc.sty) (rerunfilecheck.sty\n(atveryend-ltx.sty) (uniquecounter.sty))) (l3backend-xetex.def"
+      ],
+      "seconds": 0.3
+    }
+  ]
+}
